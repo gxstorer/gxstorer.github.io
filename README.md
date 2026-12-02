@@ -1,7 +1,7 @@
 # gxstorer.github.io
 
 Source for Grant X. Storer's personal website, built with [Quarto](https://quarto.org)
-and hosted on GitHub Pages (same setup as Stephen Pitts' spittssj.github.io).
+and hosted on GitHub Pages.
 
 ## Layout
 
