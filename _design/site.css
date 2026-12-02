@@ -115,3 +115,10 @@ main h2 .anchorjs-link { display: none; }
 .callout-note .callout-icon::before, .callout-note .callout-toggle::before { filter: none; }
 .callout .callout-header { background: transparent !important; }
 .callout .callout-title-container { font-family: "IBM Plex Mono", monospace; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* Justified body text. Hyphenation keeps word spacing even. */
+main p, main li, .hero-lede {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
