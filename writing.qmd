@@ -23,14 +23,10 @@ can already dramatically change the trajectory of your financial future.
 
 This book has four parts:
 
-(1) *The Value of Growth* 
-(compounding, the stock market, risk, investment strategies)
-(2) *The Value of Resources* 
-(debt, credit cards, budgeting, insurance) 
-(3) *The Value of Potential* 
-(Perpetual Value Theory)
-(4) *The Value of Care* 
-(responsible investing, community development banking, making an impact).
+1. *The Value of Growth* (compounding, the stock market, risk, investment strategies)
+2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
+3. *The Value of Potential* (Perpetual Value Theory)
+4. *The Value of Care* (responsible investing, community development banking, making an impact)
 
 [Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
 :::
