@@ -20,7 +20,6 @@ On March 26th, 2018, I opened an investing account with Betterment and made an a
 
 Why did I put \$240 (\$20 x 12 months) into an investing account, and only donate \$12 instead of just donating the whole \$240? Because I’m playing the long game. It is part of a larger theory I’ve working for the past year in what I’ve been calling “Perpetual Value” which is that if you continually add to an account that is growing in value, you can pull of small portions of the fund to fuel other initiatives while the growth rate in the fund will replenish the balance, making the fund not only self-sustaining, but growing exponentially as well. You can read this concept more in depth here: <https://grantxstorer.com/microfoundations/>  
 
-![](https://lh4.googleusercontent.com/Vvd5lHGy_ZPpK1SR7wLE62uy_7HK-rqCgLbI2T_JY_XaFzHmrGsedMpRIyNbeXFEhOlCh-qyHoPHQ5Xfx-cgzYp_if5PefrTrR8ZFNukRy5Sgb8PCD3upYJqgjOl3OcYiOTojhci)
 
 To keep things simple, just look at what happens in a simplified model where I decide to give \$20 per month every month over the next 15 years. Assuming I could generate a 10% stable growth over this time, by the time we get to year 15, I would have contributed \$3,600 of my own money to the investment account. The interesting thing however, is look at the total donations at the bottom-right of the table, it says to-date I would have donated \$1,935.30. On top of that, the fund balance I have is \$5,174.34. This means that I’ve already given over half of all the money I invested into this account, and yet, the account balance is 140% the size of what I’ve invested.  
 
@@ -46,6 +45,5 @@ As time progresses, the distribution of what is being donated should increasingl
 
 This graph demonstrates how investment growth slowly progresses to become the primary source of a donation over the 50 year period:  
 
-![](https://lh3.googleusercontent.com/Sn7vqj-jt61M5nAf7cT6sOpFH_foqFxMu9Duu54PdqTk2kh03H4Iiqtucr5iL7KQV48xBppaHaf7-0T-rxKZWrssZxNsTafCZzVL1fFXQlc7CaTN-ROjVx8aRoAFgQWhFgvlZT8C)
 
 It’s a tiny start, but it’s exciting to emerge from the theoretical and into the real world. I made a \$12 donation today, but if there is validity to this model, I can risk putting more of my resources dedicated to impact investing through this model, which would further expand my capacity to make a positive impact.
