@@ -15,7 +15,7 @@ title: "Writing"
 Longer-form work in progress, plus the archive of my old blog.
 
 ::: {.entry}
-**The Value of Your Life** \ 
+**The Value of Your Life**\ 
 Everything You Need to Know About Managing Your Money and How to Start Investing \
 [Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
 
@@ -26,7 +26,8 @@ questions on how to manage your money? Do you wish when asking how do you possib
 escape living paycheck-to-paycheck that you got an answer more than just "Cut your
 credit cards up"? In this book, I set out to not be a Money 101 class that 
 explains the confusing financial jargon, but rather help you understand how to
-actually apply these concepts. Because managing your finances is overwhelming,
+actually apply these concepts.\
+Managing your finances is overwhelming,
 and investing is intimidating; it is so much easier to spend until your bank 
 account starts getting friendly with the number 0. We know we're supposed to 
 invest for the future, but there is so much to learn and to manage that it's 
@@ -60,7 +61,7 @@ quotas; and costs of production through the Cobb-Douglas production function.
 :::
 
 ::: {.entry}
-**[The Value of Your Life (blog archive)](blog/index.qmd)**
+**The Value of Your Life Blog**
 [2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
 
 
