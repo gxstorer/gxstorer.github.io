@@ -1,0 +1,78 @@
+---
+aliases:
+  - "/tutorials.html"
+title: "Tutorials"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+Guides and templates I wish I'd had when starting empirical research.
+Everything is free to use and adapt.
+
+## LaTeX
+
+::: {.card-grid}
+::: {}
+#### [LaTeX Tutorials](https://github.com/gxstorer/LaTeX-Tutorials)
+A library of small examples that break down document elements one at a time,
+so you can see exactly how each command changes the compiled output.
+:::
+::: {}
+#### [GitHub + Overleaf workflow](https://github.com/gxstorer/GitHub_Overleaf_Demonstration)
+How to keep an Overleaf paper in sync with a GitHub repository so co-authors
+and code live in one place.
+:::
+:::
+
+## Stata
+
+::: {.card-grid}
+::: {}
+#### [Research project template](https://github.com/gxstorer/project_template)
+A ready-to-clone project skeleton with organized folders, master do-file, and
+LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
+:::
+::: {}
+#### [Do-file templates](https://github.com/gxstorer/STATA)
+Reusable do-file starters for cleaning, analysis, and table export.
+:::
+::: {}
+#### Stata → LaTeX automation
+Do-files that write complete LaTeX tables for both papers and Beamer slides,
+export figures as vector and raster images, and keep local output in sync with
+the draft on Overleaf. <!-- TODO: link your "page of examples" from the CV -->
+:::
+:::
+
+## Research design
+
+::: {.card-grid}
+::: {}
+#### Organizing a reproducible project
+Folder structure, naming conventions, and a one-command build from raw data
+to final PDF. <!-- TODO: write up, or link to the project_template README -->
+:::
+::: {}
+#### Field experiments with KoboToolbox
+How I built a household survey plus a lab-in-the-field experiment (3 randomized
+games × 60 rounds) in KoboToolbox, with paper backups to catch entry errors, and
+prototyped it first in Google Sheets.
+<!-- TODO: link README-ODK or a write-up -->
+:::
+:::
+
+## Geospatial
+
+::: {.card-grid}
+::: {}
+#### Google Earth Engine: forest change on coffee farms
+Spectral Mixture Analysis, NDFI, and NDVI with Landsat 5 imagery, applied to
+coffee leaf rust in Chiapas. <!-- TODO: public link -->
+:::
+:::

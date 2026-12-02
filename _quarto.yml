@@ -1,9 +1,12 @@
+# ─────────────────────────────────────────────────────────────
+# SITE SETTINGS: the menu, footer, and design files.
+# To add a page to the menu, copy one of the "- href" pairs below.
+# ─────────────────────────────────────────────────────────────
 project:
   type: website
-  output-dir: docs          # GitHub Pages serves from /docs on the main branch
+  output-dir: _site         # built automatically by GitHub; never edit _site
   resources:
     - CNAME
-    - files/
 
 website:
   title: "Grant X. Storer"
@@ -13,17 +16,17 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: research.qmd
+      - href: research/index.qmd
         text: Research
-      - href: teaching.qmd
+      - href: teaching/index.qmd
         text: Teaching
-      - href: projects.qmd
+      - href: projects/index.qmd
         text: Projects
-      - href: tutorials.qmd
+      - href: tutorials/index.qmd
         text: Tutorials
-      - href: writing.qmd
+      - href: writing/index.qmd
         text: Writing
-      - href: cv.qmd
+      - href: cv/index.qmd
         text: CV
     right:
       - icon: github
@@ -39,10 +42,10 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, theme-light.scss]
-      dark: [cosmo, theme-dark.scss]
+      light: [cosmo, _design/theme-light.scss]
+      dark: [cosmo, _design/theme-dark.scss]
     respect-user-color-scheme: true
-    css: site.css
+    css: _design/site.css
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

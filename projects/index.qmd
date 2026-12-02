@@ -1,0 +1,102 @@
+---
+aliases:
+  - "/projects.html"
+title: "Projects"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+Side projects where I apply economics, accounting, and a lot of spreadsheets
+to everyday questions.
+
+## Personal finance
+
+::: {.entry}
+**Perpetual Value Theory**
+
+A framework I developed for structuring savings so that money keeps producing
+value, for you and for causes you care about, indefinitely. It includes tiered
+savings accounts, a nonprofit version, and a one-year experiment on my own
+finances.
+
+Perpetual Value Theory is now Part III of my book,
+[*The Value of Your Life*](../writing/index.qmd).
+
+[2018–2019 · framework and self-experiment]{.meta}
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Related posts (13)
+| Date | Post |
+|---|---|
+| Aug 2018 | [Perpetual Value Theory: Introduction](../writing/blog/posts/perpetual-funding-theory-introduction/index.qmd) |
+| Aug 2018 | [Perpetual Value Theory: Concept Demonstration](../writing/blog/posts/perpetual-funding-theory-concept-demonstration/index.qmd) |
+| Sep 2018 | [Perpetual Value Theory: The Life Cycle of Money](../writing/blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.qmd) |
+| Sep 2018 | [Methods of Perpetual Value Investing](../writing/blog/posts/methods-of-perpetual-value-investing/index.qmd) |
+| Sep 2018 | [Perpetual Value vs. Conventional Investing](../writing/blog/posts/perpetual-funding-vs-conventional-investing/index.qmd) |
+| Sep 2018 | [Running Start Fund Part 1: Introduction](../writing/blog/posts/running-start-fund-part-1-introduction/index.qmd) |
+| Sep 2018 | [Running Start Fund Part 2: Concept Demo](../writing/blog/posts/running-start-fund-part-2-concept-demo/index.qmd) |
+| Sep 2018 | [Microfoundations](../writing/blog/posts/microfoundations/index.qmd) |
+| Oct 2018 | [Perpetual Value for Nonprofits](../writing/blog/posts/perpetual-value-for-nonprofits/index.qmd) |
+| Oct 2018 | [The Impact Community Fund: A Concept for Sustainable Giving](../writing/blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.qmd) |
+| Jan 2019 | [How To Be Lazy & Save The World: With Microfoundations](../writing/blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.qmd) |
+| Apr 2019 | [Microfoundations in Action](../writing/blog/posts/microfoundations-in-action/index.qmd) |
+| Jul 2019 | [First Shoes, Then Financial Independence: Perpetual Value Year 1 Results](../writing/blog/posts/perpetual-value-year-1-results/index.qmd) |
+:::
+:::
+
+::: {.entry}
+**All Weather Antifragile Portfolio**
+
+My model portfolio: 90% built on the All Weather idea of balancing risk across
+economic regimes (ESG equities, nominal and inflation-protected Treasuries,
+green bonds, gold, and commodities), and 10% in tail-risk hedges designed to
+pay off if that model breaks. Each of the 13 ETFs is listed with its risk
+weight, portfolio weight, and the conditions it performs well and poorly in.
+
+[Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
+
+[This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
+:::
+
+## Macroeconomic analysis
+
+::: {.entry}
+**Economic Indicators Dashboard**
+
+Is the median US household holding its standard of living together with second
+jobs and revolving credit, while producers capture a rising share of the surplus?
+This dashboard tests that question link by link: prices outrunning real income,
+producers capturing the gap, labor and credit substituted in (including
+buy-now-pay-later), and tripwires that would signal a break. Each indicator is
+pulled from public data series such as FRED and scored as supporting or
+countering the hypothesis.
+
+[Ongoing · Google Sheets · public data]{.meta}
+<!-- LINK PENDING: set sheet sharing to Viewer, then add
+[Open the dashboard](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing) -->
+:::
+
+## Personal health analysis
+
+::: {.entry}
+**Life Database**
+
+A personal data project that pairs daily sleep and activity data with
+subjective daily scores, to see what actually moves the needle. A companion
+iOS app is in progress.
+
+[Ongoing · Google Sheets, Swift]{.meta}
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Related posts (1)
+| Date | Post |
+|---|---|
+| Aug 2015 | [Sleep: Quantified](../writing/blog/posts/sleep-quantified/index.qmd) |
+:::
+:::

@@ -1,0 +1,66 @@
+---
+aliases:
+  - "/writing.html"
+title: "Writing"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+Longer-form work in progress, plus the archive of my old blog.
+
+::: {.entry}
+**The Value of Your Life - Everything You Need to Know About Managing Your Money and How to Start Investing**
+
+Have you ever wished someone could sit down with you, and just answer all your
+questions on how to manage your money? Do you wish when asking how do you possibly
+escape living paycheck-to-paycheck that you got an answer more than just "Cut your
+credit cards up"? In this book, I set out to not be a Money 101 class that 
+explains the confusing financial jargon, but rather help you understand how to
+actually apply these concepts. Because managing your finances is overwhelming,
+and investing is intimidating; it is so much easier to spend until your bank 
+account starts getting friendly with the number 0. We know we're supposed to 
+invest for the future, but there is so much to learn and to manage that it's 
+hard to know where to even start. You're not alone, and you don't have to remain there
+either. Earning more money is always a great solution, but that's not always readily
+available to us. In the meantime, let me show you how a few small but critical changes
+can already dramatically change the trajectory of your financial future. 
+
+This book has four parts:
+
+1. *The Value of Growth* (compounding, the stock market, risk, investment strategies)
+2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
+3. *The Value of Potential* (Perpetual Value Theory)
+4. *The Value of Care* (responsible investing, community development banking, making an impact)
+
+[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
+:::
+
+::: {.entry}
+**Knowledge Logging: Economics**
+
+A principles-of-microeconomics textbook I'm writing in plain language, built
+around everyday choices: the true price of college, choosing between iPhones,
+twelve eggs versus a pound of apples. It works through each idea in words,
+then in algebra and graphs, with worked calculations throughout.
+
+Covers utility and opportunity cost; comparative advantage; supply, demand, and
+elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
+quotas; and costs of production through the Cobb-Douglas production function.
+
+[Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
+:::
+
+::: {.entry}
+**[The Value of Your Life (blog archive)](blog/index.qmd)**
+
+Ninety-one posts from 2014 to 2022 on coffee and travel, personal finance
+experiments, effective giving, and philosophy.
+
+[2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
+:::

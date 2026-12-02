@@ -1,67 +1,81 @@
-# gxstorer.github.io
+# grantxstorer.com
 
-Source for Grant X. Storer's personal website, built with [Quarto](https://quarto.org)
-and hosted on GitHub Pages.
+Source for my personal website. Every folder below is a page on the site,
+and each page's words live in that folder's **`index.qmd`** file.
+Edit the file, commit, and the site rebuilds and publishes itself in about
+2 minutes. You can watch progress under the **Actions** tab.
 
-## Layout
+## Where to edit what
 
-| File | Page |
+| On the website | Edit this file | Its downloads go in |
+|---|---|---|
+| **Home** (bio, photo, "Now", field-site tag) | [`index.qmd`](index.qmd) | [`images/`](images) |
+| **Research** | [`research/index.qmd`](research/index.qmd) | `research/files/` |
+| **Teaching** | [`teaching/index.qmd`](teaching/index.qmd) | `teaching/files/` |
+| **Projects** | [`projects/index.qmd`](projects/index.qmd) | [`projects/files/`](projects/files) |
+| **Tutorials** | [`tutorials/index.qmd`](tutorials/index.qmd) | `tutorials/files/` |
+| **Writing** | [`writing/index.qmd`](writing/index.qmd) | [`writing/files/`](writing/files) |
+| ↳ **Blog** (archive page) | [`writing/blog/index.qmd`](writing/blog/index.qmd) | |
+| ↳ each old blog post | `writing/blog/posts/<post-name>/index.qmd` | same folder as the post |
+| **CV** | [`cv/index.qmd`](cv/index.qmd) | `cv/files/` |
+
+```
+gxstorer.github.io/
+├── index.qmd               Home page
+├── images/                 Profile photo
+├── research/index.qmd
+├── teaching/index.qmd
+├── projects/
+│   ├── index.qmd
+│   └── files/              Portfolio PDF
+├── tutorials/index.qmd
+├── writing/
+│   ├── index.qmd           Writing landing page
+│   ├── files/              Book draft PDF
+│   └── blog/
+│       ├── index.qmd       Blog archive page
+│       └── posts/          91 old posts
+├── cv/index.qmd
+│
+├── _quarto.yml             Menu, footer, site title
+├── _design/                Colors, fonts, layout (rarely touched)
+├── _github-profile/        Text for my GitHub profile page
+├── scripts/                One-time WordPress import script
+└── .github/workflows/      The auto-publish robot (never needs editing)
+```
+
+## Common edits
+
+**Change the words on a page.** Open its `index.qmd`, click the pencil icon on
+GitHub (or edit in GitHub Desktop), change the text, and commit.
+
+**Add or replace a PDF.** Upload it into that page's `files/` folder, then link
+to it from the page as `[Read it (PDF)](files/my-file.pdf)`. To update a file
+later, upload a new one with the *same name* and the link keeps working.
+Use names without spaces.
+
+**Add a page to the menu.** Create a new folder with an `index.qmd`, then add it
+to the `navbar` list in `_quarto.yml`.
+
+**Formatting cheat sheet**
+
+| You type | You get |
 |---|---|
-| `index.qmd` | Home / about (profile photo + bio + recent papers) |
-| `research.qmd` | Papers, working papers, fieldwork |
-| `projects.qmd` | Personal finance, macro, health data, philosophy |
-| `tutorials.qmd` | LaTeX, Stata, research design |
-| `writing.qmd` | Blog archive (auto-lists everything in `blog/posts/`) |
-| `scripts/migrate_wordpress.py` | One-time import of the old WordPress blog |
-| `_github-profile/README.md` | Your GitHub profile README (separate repo, see step 5) |
+| `**bold**` | **bold** |
+| `*italic*` | *italic* |
+| `[text](https://…)` | a link |
+| `## Heading` | a section heading |
+| `- item` | a bullet |
+| a blank line | a new paragraph |
 
-Search the files for `TODO` to find the spots that need your input
-(headshot, CV, email, LinkedIn, current role, abstracts).
+Lines starting with `:::` are layout boxes (cards, entries). Leave them in
+matching pairs and edit the text between them.
 
-## Setup, step by step
+## If something goes wrong
 
-**1. Install tools.** [Quarto](https://quarto.org/docs/get-started/) and
-[pandoc](https://pandoc.org/installing.html), then `pip install requests beautifulsoup4`.
+If the site doesn't update, open the **Actions** tab. A red ✗ means the build
+failed. Click it to see which file and line caused the problem, which is usually a
+missing `:::`. Fix it and commit again. The live site keeps the last
+good version until then.
 
-**2. Create the repo.** On GitHub, create a public repo named exactly
-`gxstorer.github.io`, and push this folder to it.
-
-**3. Import the blog (before cancelling WordPress).**
-
-```bash
-python scripts/migrate_wordpress.py
-```
-
-This writes all 91 posts to `blog/posts/<slug>/` with images, removes the
-spam links that were injected into several posts, and adds a redirect from each
-old URL. Skim a few posts, especially the ones the script flags.
-
-Also export a full backup from WordPress (*Tools → Export → All content*) and
-keep the XML somewhere safe (Google Drive is good for that).
-
-**4. Build and publish.**
-
-```bash
-quarto render        # outputs to docs/
-git add . && git commit -m "Build site" && git push
-```
-
-On GitHub: *Settings → Pages → Build from branch → `main` / `/docs`*.
-The site is now live at https://gxstorer.github.io.
-
-**5. Profile README.** Create a second public repo named `gxstorer`
-(same as your username), copy `_github-profile/README.md` into it,
-and it shows at the top of github.com/gxstorer. Pin your best repos there too.
-
-**6. Move the domain (last).** Once the site looks right:
-
-1. Add a file named `CNAME` at the repo root containing `grantxstorer.com`, re-render, push.
-2. At your domain registrar, point DNS to GitHub Pages
-   (A records 185.199.108.153, .109.153, .110.153, .111.153 and a `www` CNAME to
-   `gxstorer.github.io`). Check GitHub's current docs for these values.
-3. In *Settings → Pages*, tick **Enforce HTTPS** once the certificate is issued.
-4. Now cancel the WordPress hosting, but **keep paying for the domain name
-   itself**. That's what keeps old links working.
-
-Old links like `grantxstorer.com/de-la-gente/` will then land on the
-migrated post automatically.
+Built with [Quarto](https://quarto.org) and hosted on GitHub Pages.

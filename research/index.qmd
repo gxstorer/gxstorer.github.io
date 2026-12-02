@@ -1,0 +1,94 @@
+---
+aliases:
+  - "/research.html"
+title: "Research"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+My work studies how smallholder coffee producers engage with markets,
+cooperatives, and complementary livelihoods, mostly in Chiapas, Mexico.
+I use lab-in-the-field experiments, original household surveys, and
+satellite imagery.
+
+## Published
+
+::: {.entry}
+**Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
+
+With Stephen Pitts and Chris M. Boyd
+
+[*Agricultural Economics*, 2025 · [Journal version](https://doi.org/10.1111/agec.70051) · [Replication package](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
+
+<!-- TODO: 2–3 sentence plain-language abstract -->
+
+[coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}
+:::
+
+## Working papers
+
+::: {.entry}
+**Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
+
+With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
+
+[Under review]{.meta}
+
+[beekeeping]{.tag}[food security]{.tag}[income diversification]{.tag}
+:::
+
+## Thesis
+
+::: {.entry}
+**Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food Insecurity Exposure in Mexico**
+
+MS thesis, University of San Francisco · Accepted with honors
+
+[2023 · [PDF (USF Repository)](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)]{.meta}
+:::
+
+## Presentations
+
+- Agricultural & Applied Economics Association (AAEA) Annual Meeting, July 2023
+- University of San Francisco, Department of Economics, May 2023
+
+## Fieldwork
+
+**Chiapas, Mexico (2022).** Over three trips, I helped run a lab-in-the-field
+experiment and household survey with 275 indigenous Tzeltal coffee producers,
+working with the Capeltic cooperative. I designed the household survey in
+KoboToolbox (ODK), managed data collection and cleaning, and managed the budget
+and reporting for a $25,000 research grant from the University of Minnesota's
+Center for International Food and Agricultural Policy (CIFAP).
+
+The experiment had three randomly ordered games of 60 rounds each, giving
+180 observations per participant. Because many participants have limited
+literacy and primarily speak Tseltal, I designed color-coded profit tables so
+enumerators could explain each game's possible outcomes clearly. Before fielding
+it, I built a working prototype of the experiment entirely in Google Sheets.
+
+Write-up: [The Value of Relationships: Lessons Learned While Working With Tzeltal
+Mayan Coffee Farmers](../writing/blog/posts/the-value-of-relationships-chiapas-coffee-trip/index.qmd)
+
+## Geospatial work
+
+**Coffee leaf rust and forest cover in Chiapas.** A Google Earth Engine project
+using Landsat 5 imagery from 2015–2016 to compare deforestation and degradation
+on coffee farms affected by coffee leaf rust in the Chiapas highlands. I used
+Spectral Mixture Analysis to build a Normalized Difference Fraction Index (NDFI)
+and compared it with changes in NDVI.
+<!-- TODO: link the GEE script or a write-up; the current link requires a Google sign-in -->
+
+## Research assistance
+
+**Inter-American Development Bank (2023–2024).** Pre-doctoral research assistant.
+Built LaTeX tables and figures from Stata, moved working projects from Scientific
+WorkPlace to Overleaf, wrote a project tutorial for syncing Stata output into
+papers, and obtained U.S. Census Bureau clearance to work with Title 13 and 26
+restricted data.

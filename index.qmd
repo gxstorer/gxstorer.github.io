@@ -3,6 +3,14 @@ pagetitle: "Grant X. Storer"
 page-layout: full
 ---
 
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
 ::: {.hero}
 ::: {.hero-text}
 [Applied development economist]{.eyebrow}
@@ -16,8 +24,8 @@ manage seasonal risk, and diversify their income, using field experiments and
 household surveys in Chiapas, Mexico.]{.hero-lede}
 
 ::: {.hero-links}
-[Research](research.qmd){.primary}
-[CV](cv.qmd)
+[Research](research/index.qmd){.primary}
+[CV](cv/index.qmd)
 [LinkedIn](https://www.linkedin.com/in/gxstorer/)
 [GitHub](https://github.com/gxstorer)
 [gxstorer@gmail.com](mailto:gxstorer@gmail.com)
@@ -48,7 +56,7 @@ with [Stephen Pitts SJ](https://spittssj.github.io) and Chris Boyd.
 
 Outside research I build and write about personal finance, macroeconomic data,
 personal health analytics, and philosophy, and I publish
-[tutorials](tutorials.qmd) for researchers getting started with LaTeX and Stata.
+[tutorials](tutorials/index.qmd) for researchers getting started with LaTeX and Stata.
 
 ## Selected research
 
@@ -68,7 +76,7 @@ With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
 [Under review]{.meta}
 :::
 
-[All research →](research.qmd)
+[All research →](research/index.qmd)
 :::
 
 ::: {}
@@ -109,27 +117,27 @@ Year
 
 ::: {.card-grid}
 ::: {}
-#### [Research](research.qmd)
+#### [Research](research/index.qmd)
 Papers, thesis, fieldwork, and satellite imagery of coffee farms.
 :::
 ::: {}
-#### [Teaching](teaching.qmd)
+#### [Teaching](teaching/index.qmd)
 Principles of Microeconomics; Natural Resource Economics & Development Policy.
 :::
 ::: {}
-#### [Projects](projects.qmd)
+#### [Projects](projects/index.qmd)
 Personal finance, macro dashboards, and health data.
 :::
 ::: {}
-#### [Tutorials](tutorials.qmd)
+#### [Tutorials](tutorials/index.qmd)
 LaTeX, Stata-to-LaTeX automation, KoboToolbox, and Earth Engine.
 :::
 ::: {}
-#### [Writing](writing.qmd)
+#### [Writing](writing/index.qmd)
 A book draft, an economics textbook, and my blog archive.
 :::
 ::: {}
-#### [CV](cv.qmd)
+#### [CV](cv/index.qmd)
 Education, experience, honors, and presentations.
 :::
 :::
