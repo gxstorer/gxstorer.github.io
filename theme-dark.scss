@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+// Dark: the canopy at dusk.
+$body-bg: #111914;
+$body-color: #e4ebe3;
+$primary: #e3585d;
+$link-color: #ee7b7f;
+$navbar-bg: #111914;
+$navbar-fg: #cfe0d2;
+$navbar-hl: #e3585d;
+$footer-bg: #111914;
+$border-color: #2a3a2f;
+$font-family-sans-serif: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+/*-- scss:rules --*/
+:root {
+  --bg: #111914;
+  --surface: #17221b;
+  --ink: #e4ebe3;
+  --muted: #9caea0;
+  --canopy: #9ccaa8;
+  --cherry: #e3585d;
+  --line: #2a3a2f;
+  --tag: #1d2b22;
+}

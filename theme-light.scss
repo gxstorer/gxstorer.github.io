@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+// Concept: shade-grown canopy greens, a ripe-cherry accent, export-sack stencil type.
+$body-bg: #f5f7f2;        // leaf-tinted paper
+$body-color: #1b211d;     // ink
+$primary: #b02a30;        // ripe coffee cherry
+$link-color: #8f1f25;
+$navbar-bg: #f5f7f2;
+$navbar-fg: #1f3d2b;
+$navbar-hl: #b02a30;
+$footer-bg: #f5f7f2;
+$border-color: #dbe2d8;
+$font-family-sans-serif: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+/*-- scss:rules --*/
+:root {
+  --bg: #f5f7f2;
+  --surface: #ffffff;
+  --ink: #1b211d;
+  --muted: #5b6a5f;
+  --canopy: #1f3d2b;
+  --cherry: #b02a30;
+  --line: #dbe2d8;
+  --tag: #e8eee4;
+}

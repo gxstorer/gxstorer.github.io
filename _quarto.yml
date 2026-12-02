@@ -39,8 +39,10 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, styles.scss]
-    mainfont: "Source Sans Pro"
+      light: [cosmo, theme-light.scss]
+      dark: [cosmo, theme-dark.scss]
+    respect-user-color-scheme: true
+    css: site.css
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

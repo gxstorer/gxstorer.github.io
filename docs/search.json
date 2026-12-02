@@ -2,23 +2,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Grant X. Storer",
+    "title": "Grant X.Storer",
     "section": "",
-    "text": "Welcome! I’m an applied development economist with an accounting background. My research focuses on coffee: how smallholder producers in Latin America sell their harvest, manage seasonal risk, and diversify their income.\nI currently work as a Staff Accountant at the YMCA of Greater Seattle and teach as an Adjunct Professor of Economics at Seattle Pacific University. Before that I was a Pre-Doctoral Research Assistant at the Inter-American Development Bank.\nI hold an MS in International and Development Economics from the University of San Francisco (2023), where my thesis was accepted with honors, and a BA from Seattle Pacific University in Development Economics, Social Enterprise, and Accounting.\nIn 2022 I ran a lab-in-the-field experiment and household survey with 275 Tzeltal Mayan coffee producers in Chiapas, Mexico, in partnership with the Capeltic cooperative. That fieldwork led to a paper in Agricultural Economics and my thesis on honey production as a buffer against food insecurity. I collaborate with Stephen Pitts SJ and Chris Boyd.\nCoffee isn’t only research for me: I spent four years as a barista and assistant roaster at Caffe Ladro in Seattle before graduate school.\nI work in Stata, R, and LaTeX, and use Google Earth Engine and ArcGIS for geospatial work. Outside of research I build and write about personal finance, macroeconomic data, personal health analytics, and philosophy, and I publish tutorials for researchers starting out with LaTeX and Stata."
+    "text": "Development economist · Coffee\n\nI study how smallholder coffee producers in Latin America sell their harvest, manage seasonal risk, and diversify their income, using field experiments and household surveys in Chiapas, Mexico.\n\nResearch CV LinkedIn GitHub gxstorer@gmail.com\n\n\n\n\nOn a coffee farmShade-grown, under banana and canopy trees"
   },
   {
-    "objectID": "index.html#recent-papers",
-    "href": "index.html#recent-papers",
-    "title": "Grant X. Storer",
-    "section": "Recent papers",
-    "text": "Recent papers\nUnpacking Side-Selling: Experimental Evidence from Rural Mexico (with Stephen Pitts and Chris M. Boyd). Agricultural Economics, 2025. Journal version · Replication\nSweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico (with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). Under review.\nAll research →"
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Grant X.Storer",
+    "section": "About",
+    "text": "About\nI’m an applied development economist with an accounting background. I hold an MS in International and Development Economics from the University of San Francisco (2023), where my thesis on honey production as insurance against food insecurity was accepted with honors, and a BA in Development Economics, Social Enterprise, and Accounting from Seattle Pacific University.\nCoffee was a job before it was research: I spent four years as a barista and assistant roaster at Caffe Ladro in Seattle before graduate school. I collaborate with Stephen Pitts SJ and Chris Boyd.\nOutside research I build and write about personal finance, macroeconomic data, personal health analytics, and philosophy, and I publish tutorials for researchers getting started with LaTeX and Stata."
   },
   {
-    "objectID": "index.html#whats-here",
-    "href": "index.html#whats-here",
-    "title": "Grant X. Storer",
-    "section": "What’s here",
-    "text": "What’s here\n\n\nResearch\nPapers, my MS thesis, fieldwork, and geospatial projects on coffee in Chiapas.\n\n\nTeaching\nPrinciples of Microeconomics and Natural Resource Economics & Development Policy.\n\n\nProjects\nPersonal finance models, macro dashboards, health-data analysis, and philosophy notes.\n\n\nTutorials\nLaTeX, Stata-to-LaTeX automation, survey design, and research templates.\n\n\nWriting\nMy blog archive (2014–2022): coffee travels, “Perpetual Value,” effective giving, and more.\n\n\nCV\nEducation, experience, honors, and presentations."
+    "objectID": "index.html#selected-research",
+    "href": "index.html#selected-research",
+    "title": "Grant X.Storer",
+    "section": "Selected research",
+    "text": "Selected research\n\nUnpacking Side-Selling: Experimental Evidence from Rural Mexico\nWith Stephen Pitts and Chris M. Boyd\nAgricultural Economics, 2025 · Paper · Replication\n\n\nSweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico\nWith Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd\nUnder review\n\nAll research →"
+  },
+  {
+    "objectID": "index.html#now",
+    "href": "index.html#now",
+    "title": "Grant X.Storer",
+    "section": "Now",
+    "text": "Now\n\n\nWorkStaff Accountant, YMCA of Greater Seattle\nTeachingAdjunct Professor of Economics, Seattle Pacific University\nPreviouslyPre-Doctoral Research Assistant, Inter-American Development Bank\nBased inSeattle, Washington\n\n\n\nField site · Chiapas\n\nRegion\n\nChiapas highlands, Mexico\n\nPartner\n\nCapeltic coffee cooperative\n\nProducers\n\n275 Tzeltal Mayan households\n\nDesign\n\nLab-in-the-field games, 3 × 60 rounds\n\nFunding\n\n$25,000, UMN CIFAP\n\nYear\n\n2022"
+  },
+  {
+    "objectID": "index.html#explore",
+    "href": "index.html#explore",
+    "title": "Grant X.Storer",
+    "section": "Explore",
+    "text": "Explore\n\n\nResearch\nPapers, thesis, fieldwork, and satellite imagery of coffee farms.\n\n\nTeaching\nPrinciples of Microeconomics; Natural Resource Economics & Development Policy.\n\n\nProjects\nPersonal finance, macro dashboards, health data, and philosophy.\n\n\nTutorials\nLaTeX, Stata-to-LaTeX automation, KoboToolbox, and Earth Engine.\n\n\nWriting\nBlog archive, 2014–2022: coffee travels, Perpetual Value, effective giving.\n\n\nCV\nEducation, experience, honors, and presentations."
   },
   {
     "objectID": "writing.html",
@@ -158,21 +172,21 @@
     "href": "research.html#published",
     "title": "Research",
     "section": "Published",
-    "text": "Published\nUnpacking Side-Selling: Experimental Evidence from Rural Mexico (with Stephen Pitts and Chris M. Boyd). Agricultural Economics, 2025. Journal version · Replication package\ncoffeecooperativeslab-in-the-field"
+    "text": "Published\n\nUnpacking Side-Selling: Experimental Evidence from Rural Mexico\nWith Stephen Pitts and Chris M. Boyd\nAgricultural Economics, 2025 · Journal version · Replication package\n\ncoffeecooperativeslab-in-the-field"
   },
   {
     "objectID": "research.html#working-papers",
     "href": "research.html#working-papers",
     "title": "Research",
     "section": "Working papers",
-    "text": "Working papers\nSweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico (with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). Under review.\nbeekeepingfood securityincome diversification"
+    "text": "Working papers\n\nSweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico\nWith Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd\nUnder review\nbeekeepingfood securityincome diversification"
   },
   {
     "objectID": "research.html#thesis",
     "href": "research.html#thesis",
     "title": "Research",
     "section": "Thesis",
-    "text": "Thesis\nSweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food Insecurity Exposure in Mexico. MS thesis, University of San Francisco, 2023. Accepted with honors. PDF (USF Repository)"
+    "text": "Thesis\n\nSweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food Insecurity Exposure in Mexico\nMS thesis, University of San Francisco · Accepted with honors\n2023 · PDF (USF Repository)"
   },
   {
     "objectID": "research.html#presentations",

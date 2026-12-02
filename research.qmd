@@ -9,28 +9,39 @@ satellite imagery.
 
 ## Published
 
+::: {.entry}
 **Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
-(with Stephen Pitts and Chris M. Boyd). *Agricultural Economics*, 2025.
-<br><span class="paper-meta">[Journal version](https://doi.org/10.1111/agec.70051) ·
-[Replication package](https://github.com/spittssj/ChiapasExperimentReplication)</span>
 
-<span class="tag">coffee</span><span class="tag">cooperatives</span><span class="tag">lab-in-the-field</span>
+With Stephen Pitts and Chris M. Boyd
+
+[*Agricultural Economics*, 2025 · [Journal version](https://doi.org/10.1111/agec.70051) · [Replication package](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
 
 <!-- TODO: 2–3 sentence plain-language abstract -->
 
+[coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}
+:::
+
 ## Working papers
 
+::: {.entry}
 **Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
-(with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). Under review.
 
-<span class="tag">beekeeping</span><span class="tag">food security</span><span class="tag">income diversification</span>
+With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
+
+[Under review]{.meta}
+
+[beekeeping]{.tag}[food security]{.tag}[income diversification]{.tag}
+:::
 
 ## Thesis
 
-**Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer
-Food Insecurity Exposure in Mexico.** MS thesis, University of San Francisco, 2023.
-Accepted with honors.
-<br><span class="paper-meta">[PDF (USF Repository)](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)</span>
+::: {.entry}
+**Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food Insecurity Exposure in Mexico**
+
+MS thesis, University of San Francisco · Accepted with honors
+
+[2023 · [PDF (USF Repository)](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)]{.meta}
+:::
 
 ## Presentations
 
