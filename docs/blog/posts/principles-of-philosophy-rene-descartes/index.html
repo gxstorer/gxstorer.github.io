@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2019-08-20">
+<meta name="description" content="After taking a two year break, I’m back to studying philosophy! Which this one is very personal to me, because Descartes has been my all-time favorite philosopher, and I’ve been waiting years to write">
+
+<title>Principles of Philosophy #4: Rene Descartes – Grant X. Storer</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-1aade651d60f74f8345f3e780193973b.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-3463ae9b2174cc7775b88b49ea23799c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-1aade651d60f74f8345f3e780193973b.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-418cab89c243d754750ce69164949e6b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-e2f00b25aa4399be3d73dd8bfb6f44a6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-418cab89c243d754750ce69164949e6b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../../../site.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Grant X. Storer</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../tutorials.html"> 
+<span class="menu-text">Tutorials</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/gxstorer"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/gxstorer/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Principles of Philosophy #4: Rene Descartes</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">Knowledge Logging</div>
+    <div class="quarto-category">Principles of Philosophy</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    After taking a two year break, I’m back to studying philosophy! Which this one is very personal to me, because Descartes has been my all-time favorite philosopher, and I’ve been waiting years to write
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">August 20, 2019</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Originally published on 2019-08-20 at grantxstorer.com.</em> After taking a two year break, I’m back to studying philosophy! Which this one is very personal to me, because Descartes has been my all-time favorite philosopher, and I’ve been waiting years to write this.&nbsp;</p>
+<section id="why-i-study-philosophy." class="level2">
+<h2 class="anchored" data-anchor-id="why-i-study-philosophy.">Why I study Philosophy.</h2>
+<p>I had this idea a while back that I think it would be very useful to go back and deeply study a handful of philosophers. I had taken a philosophy course in college and absolutely loved it. But I soon realized that I only had a recall understanding of these philosophers and not an active understanding of them. If someone were to ask me “What were Plato’s ideas?” “What was The Republic about?”, I realized I couldn’t actually answer those questions. That was when I had the idea of going back and studying the philosophers, but study until I actually understood their ideas. I wanted to build an arsenal of different lenses of how to look at reality.</p>
+<p>I wanted this arsenal, because I’ve come to realize how circular logic plagues much of our guiding principles and beliefs. We make decisions that make sense in our head, but we haven’t put the work into the principle that is guiding that decision. Rather, our decisions are based on our selfish desires or a passed down rule that we’ve never properly educated ourselves on the parameters of such a principle. This lack of observation makes us prone to serious error, and even with good intentions to cause great harm to others. I wanted to be able to help others, and minimize the intentional and unintentional harm I cause others.</p>
+<p>This background is actually relevant for this post, as I was inadvertently applying a Cartesian rationale here, which I’ll explain more later.&nbsp;</p>
+<p>This post is broken up into three categories:</p>
+<ul>
+<li>Short Summaries</li>
+<li>Expanded Thoughts</li>
+<li>Application</li>
+</ul>
+<p>a short summary section that presents the short answers that are basically the Sparknotes version of the post. Then the main post that breaks down the concepts in a more guided educational narrative to better understand the concepts. Then finally an application section to show how these principles can be used in everyday life.</p>
+</section>
+<section id="short-summaries" class="level2">
+<h2 class="anchored" data-anchor-id="short-summaries">&nbsp;Short Summaries:</h2>
+<section id="who-was-rene-descartes" class="level4">
+<h4 class="anchored" data-anchor-id="who-was-rene-descartes"><strong>Who was Rene Descartes? </strong></h4>
+<p><img src="ren-dscartes-2.jpg" class="img-fluid"></p>
+<p>Rene Descartes was a French philosopher and mathematician, who lived from 1596 to 1650. He is regarded as the philosopher who ushered western thought from ancient philosophy to the modern era of philosophy through his works in Meditations on First Philosophy and Discourse on the Method. His most famous phrase is: “Cogito ergo sum.” Which means: I think, therefore I am.</p>
+</section>
+<section id="what-is-cogito-ergo-sum" class="level4">
+<h4 class="anchored" data-anchor-id="what-is-cogito-ergo-sum">What is Cogito Ergo Sum?</h4>
+<p>“I think, therefore I am.” it’s a statement he made in his book “Meditations on First Philosophy.” In this book, he was trying to find true knowledge that was purely self-evident and not subject to belief. He wiped the slate clean of all reality, due to the possibility that he might be living in something like The Matrix, where nothing he observes is actually real; there might be some evil being that is deceiving him or maybe it’s all one huge dream. But then he realized no matter what, in order to be deceived, he must exist in some capacity. He doesn’t know if he really has a body or anything else, but he must exist as some form of thinking thing since he does have thoughts, and thoughts can’t exist without there being a thinker.</p>
+</section>
+<section id="what-were-his-mathematical-contributions" class="level4">
+<h4 class="anchored" data-anchor-id="what-were-his-mathematical-contributions">What Were His Mathematical Contributions?</h4>
+<p>His most famous invention is what is now called the Cartesian Coordinates. He discovered that you could link geometry to algebra through a visualized two dimensional plane (can be three dimensional as well). This is what all graphing calculators are based on. He also was the first to use exponential notations in form of powers on numbers and variables, such as 10^3 being a substitute for 10 x 10 x 10.&nbsp;</p>
+<p><img src="1200px-Cartesian-coordinate-system.svg_.png" class="img-fluid"></p>
+</section>
+<section id="what-is-mind-body-dualism" class="level4">
+<h4 class="anchored" data-anchor-id="what-is-mind-body-dualism">What is Mind-Body Dualism?</h4>
+<p>In Descartes’s meditations, he concluded that he was a thinking thing, and this was distinctly different than the physical body he observed in the mirror. The “he” that was reflecting on his own thoughts must not be a physical thing, and is separate from the physical body. If his mind is not physical, then maybe the mind is just another word for soul, in that the mind and soul are the same thing.</p>
+</section>
+</section>
+<section id="expanded-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="expanded-thoughts">Expanded Thoughts:</h2>
+<section id="early-life" class="level3">
+<h3 class="anchored" data-anchor-id="early-life">Early Life:</h3>
+<p>Rene Descartes was born in 1596 in Haye en Touraine, France, which has now been renamed after him as the city of Descartes. His mother died soon after he was born, and his father was a lawyer that was part of the French Parlement of Brittany. He received a high quality education, but became disgruntled with his level of knowledge after graduating, since he felt like he was left with more questions than answers. In somewhat a Socratic mindset, he became acutely aware of his lack of knowledge, primarily in identifying how guiding principles that were handed down to him were still prone to error.&nbsp;</p>
+<p>He then concluded that if he was going to gain the level of knowledge he desired, he wasn’t going to find it in a classroom, in a passive form where a collective group of individuals give him incomplete sets of principles. Rather, he was going to take an active role in learning and let his interaction with the world be his classroom. So he joined the army as a volunteer engineer as his ticket to travel across Europe.&nbsp;</p>
+</section>
+<section id="the-olympica." class="level3">
+<h3 class="anchored" data-anchor-id="the-olympica.">The Olympica.</h3>
+<p>On November 10th, 1619, Descartes (now 23 years old) was stationed in Bavaria when he had a series of dreams that changed his life. (Note, this was recorded in a book that Descartes wrote, called Les Olympiques, but no copies have survived. This story is survived by the biographer Adrien Baillet who wrote a biography of Descartes in 1691).&nbsp;</p>
+<section id="dream-1" class="level4">
+<h4 class="anchored" data-anchor-id="dream-1">Dream 1:</h4>
+<p>He dreamt that he was walking down a street when he is confronted by ghosts that frighten him. He turns to run away, but he for some unknown reason his right leg is hurting and walks with a limp. He’s embarrassed that he walks with a limp and tries to play it off. He then sees a college church and thinks that he might find a remedy there, all the while the ghosts are gone but there’s now a heavy wind that is blowing against him. He is later greeted by a friend, who asks him if he could carry a melon from a foreign country to another person. The wind dies down and everyone is walking normally while he still walks with a limp.</p>
+</section>
+<section id="dream-2" class="level4">
+<h4 class="anchored" data-anchor-id="dream-2">Dream 2:</h4>
+<p>This dream is very brief, in that when he doses off again, he hears an explosive sound that he perceives as thunder and lightning that jolts him back awake.&nbsp;</p>
+</section>
+<section id="dream-3" class="level4">
+<h4 class="anchored" data-anchor-id="dream-3">Dream 3:&nbsp;</h4>
+<p>He’s seated at a table with two books in front of him, the first is a dictionary, and the other is a poetry anthology. He starts reading the poetry when he comes across the verse “Which path in life will I choose?” Suddenly a man appears and present him with another poem that has the verse “What is and is not.” Descartes recognizes that verse and says he just saw that somewhere in the poetry book. But when he can’t find it he then opens the dictionary, which he discovers there are pages missing.</p>
+</section>
+<section id="dream-interpretations" class="level4">
+<h4 class="anchored" data-anchor-id="dream-interpretations">Dream Interpretations</h4>
+<p>Descartes took these series of dreams as divine intervention, and quickly set out to discover what they mean.&nbsp;</p>
+<p>The first dream is vivid, but not deep. Mostly Descartes concludes the wind was just an evil genie, which is why God didn’t allow him to be blown away when he set out for the church. If I was to play armchair psychologist, I see the limp as is lack of knowledge, and how he tries to overcompensate it against the pressures of reality. He is self-conscious of it and tries to play it off, and observes that no one else seems to be struggling.&nbsp;</p>
+<p>The second dream Descartes took to be almost a literal struck by God, and the Spirit of Truth was now within him.&nbsp;</p>
+<p>The most significant dream to Descartes was the third, in that the two verses carry a lot of meaning to him. The first verse he read, “Which path in life will I choose?” is quite self-explanatory, he sees this as that he’s in a critical moment in his life that is going to shape the trajectory of his future. This path that he must choose is then presented to him in the second verse, “What is and is not.” It is his role to discover what is true, and what is not. He must seek true knowledge.</p>
+</section>
+</section>
+<section id="discourse-on-method" class="level3">
+<h3 class="anchored" data-anchor-id="discourse-on-method"><strong>Discourse on Method</strong></h3>
+<p>18 years after he found his calling in life, he wrote his most famous book “Discourse on Method.” It preceded three other publishings that year, and the Discourse was meant to be more of a preface to explain his rationale for the concepts he wrote in the other books. But his unique perspective of approaching metaphysical questions were so revolutionary that became the primary read of Descartes’. It was a book that was partially autobiographical, that helped set the stage for his approach to tackling difficult questions.</p>
+<p>What Descartes had concluded was that he was onto something with the frustrations of his youth. His strength in math oriented his perspective of knowledge that it should be concrete and unmoving. But when he observed all the “knowledge” that people had, most of it was just regurgitated belief narratives. This led him to the standard that knowledge must be self-evident. This isn’t exactly like Socrates’ standard that you must be able to explain what something is in all cases in order to have knowledge of that particular thing, but what Descartes is saying is that you should be able to derive the answer through your own experience, and likewise, so should anyone else. Or in other words, if you have knowledge of something, others should be able to arrive at the same answer after following verifiable steps, which don’t have to exactly be the same as your own.&nbsp;</p>
+<p>For instance, if I were to say “a watermelon is heavier than an apple” I could arrive that answer by using a scale that shows how many ounces each weighs, with observable numbers being the data used as a reference. But someone could also come up with that answer by a different set of principles, such as by using a balancing scale and put each object on either side of the scale to see which one dips and which one rises. That person may not tell you how many ounces each object is, but used a different method to the same observable answer.&nbsp;</p>
+<p>He then designed four rules for the method of acquiring knowledge that is commonly known as the “<strong>Cartesian Skepticism</strong>.”</p>
+<ol type="1">
+<li>Never accept anything as true if you don’t have evident knowledge of it. That is, you need to rid yourself of ANY preconceptions, and only accept things that are “clear and distinct” that you have no doubt to be accurate.</li>
+<li>Break down problems into smaller, divisible parts, and tackle each part incrementally. Like in math, when you use the FOIL method of multiplying binomials.&nbsp;</li>
+<li>Similarly, once you’ve broken the problem up, work your way up from easiest to most difficult. Build a foundation of small solid facts that help aid you in tackling the more complicated elements.</li>
+<li>Review to make sure of no logical errors. Or as in working with math problems: check your work.</li>
+</ol>
+</section>
+<section id="the-clear-and-distinct-dilemma" class="level3">
+<h3 class="anchored" data-anchor-id="the-clear-and-distinct-dilemma"><strong>The Clear and Distinct Dilemma:</strong></h3>
+<p>That seems like a pretty straightforward and obvious concept, but let’s go back to the weighing issue. How do we know that a watermelon is heavier? In the first example, it was by a scale saying it had more ounces of weight, but how do we know that scale is correct? Can something else be the cause for a scale producing a higher number? What is weight anyways?&nbsp;</p>
+<p>We soon realize that the simple answer of the scale is built upon numerous beliefs that we’re taking for granted, and don’t actually know if he watermelon is heavier. But not only that, if we continue down that path, we ultimately fall to the pit of realization that we don’t even know what is reality.</p>
+</section>
+<section id="down-the-rabbit-hole" class="level3">
+<h3 class="anchored" data-anchor-id="down-the-rabbit-hole"><strong>Down The Rabbit Hole</strong></h3>
+<p><img src="pbox.php_.jpeg" class="img-fluid"></p>
+<p>This is exactly the issue that Descartes ran into in developing this system. He demonstrates his method of skepticism more thoroughly in his later book called “Meditations on First Philosophy.” While the Discourse on Method is most famous, it is the Meditations that is the most powerful book, as it walks the reader through the application of his philosophical journey.</p>
+<p>The Meditations is written as a six-day journey in isolation as he walks through his method of skepticism to arrive at verifiable truths, which takes place over a series of six meditations.&nbsp;</p>
+<p>In the first meditation, he starts the exercise of dismantling all of us beliefs, so he can start working on the small foundational pieces to build up his knowledge. He first starts observing his present state, that he’s sitting in a chair as he observes men with hats walking by his window outside. But then he starts wondering, how do I know that is what I’m seeing? How do I know what he sees outside are actually men under those hats? Could they actually be robots instead? How would he know? In fact, how does he know he’s actually sitting in the room right now? He can see his reflection in the window, but has his physical senses ever betrayed him? When he thinks about it, he recalls that when he puts a stick into the water, the part that is submerged appears to be bent, when it appeared to not be prior to being in the water. So how can he trust his physical senses?</p>
+<p>The more he thinks about it, he wonders if he can trust that he’s actually even awake, since he’s certainly had a dream before where he thought it was real, so how does he know he’s not dreaming right now? Maybe his whole life is a dream, how would he know? What if this was just some crazy inception experience where he’s been living in a dream world for years, but in reality what his whole conscious life experience has just been part of a dream.&nbsp;</p>
+<p>But that’s not all, he starts contemplating further that if he can’t trust his senses, and he can’t trust that he’s awake, so how does he even know he even has a body. Perhaps he’s living in The Matrix, and everything he “sees” is just an illusion that some great manipulator is orchestrating. What if this manipulator has created this whole fake reality and Descartes doesn’t even exist at all?&nbsp;</p>
+</section>
+<section id="cogito-ergo-sum" class="level3">
+<h3 class="anchored" data-anchor-id="cogito-ergo-sum"><strong>Cogito Ergo Sum</strong></h3>
+<p><img src="4c2094da51285c1466a16b3350c1ce9c.jpg" class="img-fluid"></p>
+<p>Found this on Pinterest.</p>
+<p>Descartes has now hit the bottom of his line of questioning. He can’t prove that people outside are really people; he can’t trust that he’s awake; he can’t trust his senses, and he can’t trust that he even exists. There is nothing and he is nothing.&nbsp;</p>
+<p>In the second Meditation, he continues to think about the possibility that he doesn’t exist. How would this manipulator deceive this nothingness to believe it had a physical body, with senses and perceive of other physical beings also in existence? Something doesn’t add up. In the Matrix, Neo was living in a dream world, but the reality was that he was still a being that existed. It was only his mind that was being deceived.&nbsp;</p>
+<p>Descartes then arrives at the contradiction, that nothing can’t be deceived it is something. I can’t create a vacuum in space, and convince that empty space that it is something. In order to be deceived, he has to exist in some capacity. That is when he makes the concluding statement: “Cogito ergo sum” which means, “I think, therefore I am.” The fact that he has thoughts validates his existence, because there can’t be thoughts without a thinker.</p>
+<p>It’s a logical technique of working backwards to a definition. Like the definition of a “Community”: a unified body of individuals. You can have individuals, but it’s a community until there is some kind of connection between them. Likewise, you can’t have a community unless you have individuals to be unified. I cannot say I have a community of anti-Mr.&nbsp;Pibb advocates, with the premise that Mr.&nbsp;Pibb is a perversion of the heavenly Dr.&nbsp;Pepper if I am the only one. There may be other rational people that would agree with me, but also it would not be a community until these individuals connect with me in some capacity on this cause.&nbsp;</p>
+</section>
+<section id="the-archimedean-point" class="level3">
+<h3 class="anchored" data-anchor-id="the-archimedean-point">The Archimedean Point</h3>
+<p>Descartes has finally done it. He has finally found something that he can know for certain without a doubt. He now knows that he exists, and that he’s a thinking thing. He has yet to prove anything else, but this is a pillar that he can start to build around.&nbsp;</p>
+<p>This is what Descartes calls his Archimedean Point. Archimedes was the one who famously claimed that he could lift the whole earth if he had a long enough lever. With this one certainty that he has about reality, it is the lever that’s going to help him lift his entire world.&nbsp;</p>
+<p>By finding this one certainty, it’s like playing Wheel of Fortune and getting the first noun identified. He can now use that one fact to shape the next steps moving forward. He started with the simplest fact he could identify, and now he can start incrementally answering more complex questions, just as his rules 2 and 3 state.</p>
+</section>
+<section id="the-existence-of-god." class="level3">
+<h3 class="anchored" data-anchor-id="the-existence-of-god.">The Existence of God.</h3>
+<p>Descartes needs to put the next foundational pillar into his perception of reality. He knows he exists, but now he needs to find the causal source of his existence.&nbsp;</p>
+<p>He first wonders how can he imagine a being that is omnipotent, when he himself is not that. Is it possible for him to simply imagine it when nothing of the sort exists? He then realizes that ideas can’t just simply come from nothing, but have to be based in some sort of reality. Imagination can reassemble things that are real to create something that only exists in the mind, like a Griffin. A Griffin is a mythological creature that has the head and wings of an eagle, and the body of a lion. We can perceive that in our minds because each of those components exists in reality, and we just assembled them together in our minds.&nbsp;</p>
+<p><img src="Griffin.png" class="img-fluid"></p>
+<p>But something else is happening here with this rationale, in that if something can’t come from nothing, and if he has thoughts about something, it has to exist in some form. There’s a causal relationship to thoughts. If we can perceive an effect, then there must be a cause that is real, based on the same logic that something can’t come from nothing. If he exists, then there has to be a cause to his existence. He has an idea of God, a being that is all-capable, which the idea of perfection has to come from something that is real, since he can’t just make up the concept of perfection. Thus there must be something that is perfect in existence.</p>
+<p><strong>Let’s break this down into simple steps:</strong></p>
+<ol type="1">
+<li>He starts off by saying that he has the idea of an infinitely perfect being.&nbsp;</li>
+<li>There has to be a cause to the effect of his existence and to his thought.</li>
+<li>This true because something can’t come from nothing.</li>
+<li>He then reflects on that he is not perfect, thus he cannot be the cause of the idea of perfection.</li>
+<li>There must be something that exists outside of him that is the cause of his idea of perfection.</li>
+<li>Therefore God must exist.&nbsp;</li>
+</ol>
+</section>
+<section id="the-existence-of-material-things" class="level3">
+<h3 class="anchored" data-anchor-id="the-existence-of-material-things"><strong>The Existence of Material Things</strong></h3>
+<p>Once Descartes has clear and distinct facts that there is existence beyond him as a thinking thing, he continues to work piece-by-piece to arriving at the acceptance that there are physical things.&nbsp;</p>
+<p>He thinks about the concept of a triangle, and the geometrical properties it possesses. How can there be a principle that an object with three points can not only be perceived, but could perceived accurately with incomplete data? The principle that the sum of the three angles equals 180 degrees also allows one to perceive the angle of a third angle by having the angles of only two.&nbsp;</p>
+<p><img src="lYokQ.jpg" class="img-fluid"></p>
+<p>How can he perceive such a principle? He then thinks about what if he did not exist, could the concept of a triangle still exist? He again uses the logic that he does not have the capacity to will that into reality, which must mean that it must exist outside of him.</p>
+<p>He realizes that this form of information is not imagination, but discovery. He can discover a triangle from observation or from calculation, but he is not creating the triangle.&nbsp;</p>
+<p>To give an example, let’s go back to the Griffin, it has the head of an eagle, but the body of a lion. Imagine if you were to encounter one, would you think you would be its prey because it has the body of a lion, or would its hunting practice be more focused on fish due to having the head of an eagle? You’re going to have to create an answer, because Griffins don’t exist in reality, but only in our minds. The answer we come up with is not ultimately based on an external reality such as biology.</p>
+<p>We create the answer of hunting practices of Griffins, but we aren’t creating the answer of a triangle. Therefore the existence of triangles is based on something beyond him, and if it has the capacity of existing in material form then other objects can exist materially as well. Which then allows him to accept that it is perfectly possible that he is actually in a room, sitting in a chair, and looking out a window with people walking by. These all can exist in reality, and he is sure of that.</p>
+</section>
+<section id="mind-body-dualism" class="level3">
+<h3 class="anchored" data-anchor-id="mind-body-dualism"><strong>Mind-Body Dualism</strong></h3>
+<p>One of the other aspects that Descartes is famous for is that through these meditations, he ends up making the distinction between him as a thinking thing, and the external world around him.&nbsp;</p>
+<p>He knows that he exists, and that God exists, but what does it mean to be a thinking thing, and is that different than being a physical thing? What he comes up with is another set of logical progressions that can be seen like this:</p>
+<ol type="1">
+<li>God exists and is omnipotent.</li>
+<li>God has the capacity to create material things and immaterial things.</li>
+<li>I know I exist at least as a thinking thing, which can exist without a material essence.</li>
+<li>But I also know I exist materially as well.</li>
+<li>Since God has the capacity of making the two aspects of me, I must exist both as an immaterial thing AND as a material thing.</li>
+</ol>
+<p>Descartes then concludes that this immaterial essence must be what is considered the soul, and how the soul can occupy the body. The body is bound to the material existence, while the soul is bound to the immaterial existence.&nbsp;</p>
+</section>
+<section id="the-reason-to-prove-god" class="level3">
+<h3 class="anchored" data-anchor-id="the-reason-to-prove-god">The Reason To Prove God</h3>
+<p>Much of what Descartes is doing is to build a solid foundation for understanding, but a lot of it centers on God. This is partially due to the logical progression of finding an external source to validate the existence of things beyond himself, but it was also a diplomatic strategy as well.&nbsp;</p>
+<p>To give a bit of historical context, while Descartes was working on concepts that emphasize the use of logic over belief, Galileo was condemned by the Catholic Church and was ultimately sentenced to house arrest for the rest of his life. This was due to his published evidence that the earth revolved around the sun, rather than being the center of the universe. Galileo tried to argue that his findings didn’t invalidate the Bible, since not everything in scripture is meant to be taken literally.&nbsp;</p>
+<p>Descartes realized that since the very premise of his method was to completely circumvent belief, he could be accused of heresy for advocating against the concept of faith. In order to publish his work and not to be arrested, he had to find a way to make his logical arguments in some way validate Christian belief, while still developing his method of arriving at clear and distinct facts. Descartes chose a route of intertwining his method with belief, and made it explicit that we can have a clear and distinct understanding of God’s existence. We operate on the basis of factual understanding, and we use faith to fill in the gaps.&nbsp;</p>
+</section>
+</section>
+<section id="applying-descartes-philosophy" class="level2">
+<h2 class="anchored" data-anchor-id="applying-descartes-philosophy">Applying Descartes’ Philosophy</h2>
+<p>In the intro, I talked about my motivation for studying philosophy, and that the basis of it was inadvertently rooted in a Cartesian philosophy. You may have already picked up what that is, but let’s go back and look at my rationale. I became concerned with circular logic; that we create certainty from things that are based on itself with no external validation. We see that especially now in America, where there are two primary ideological camps, and they have their own built-in input filter. If news comes out involving the use of a gun, or a racial minority, both sides will filter all inputs through their filter with no deeper reflection. Each side will be sure of their stance on the issue, and can even cite info to support their claim, but it becomes purely a circular logical loop.</p>
+<p>We’re all certain that we’re the ones with the facts, and it’s the other side that is being illogical, but we’re trapped in our own framework of thinking. Going back to Plato’s Allegory of the Cave, we’re all chained up against the wall and have mastered the patterns on the wall. Everyone else on the wall can agree with what we see and further emboldens our belief, but what can’t even perceive is that we’re all just chained up. So in a way, I was running into the same issue as Descartes, in that we’re operating on faulty frameworks for understanding reality and seek to find methods to establish firm foundations.&nbsp;</p>
+<p>How then do we apply Descartes’ philosophy? I think the main take away with Descartes is seek deeper foundation by applying Descartes methodological scepticism format:</p>
+<ol type="1">
+<li>Accept only things that are “clear and distinct” that you have no doubt to be accurate even after deeper inquiry.</li>
+<li>Break down problems into smaller, divisible parts, and tackle each part incrementally.&nbsp;</li>
+<li>Once you’ve broken the problem up, work your way up from easiest to most difficult. Build a foundation of small solid facts that help aid you in tackling the more complicated elements.</li>
+<li>Review to make sure of no logical errors. Or as in working with math problems: check your work.&nbsp;</li>
+</ol>
+<p>But I think ultimately, what Descartes was about is not to assume you are in the right. Beliefs are misleading and when you’re in the middle of it, it can all make sense, but without the right tools in place, your faulty foundation leaves you prone to make thoughtful decisions that ultimately go against what your intention was.&nbsp;</p>
+<p>We can look at the high incarceration rate, and make a quick conclusion that the issue is that kids don’t know how bad prison is. We build that as our foundation and say if only kids know how bad prison is, they won’t do bad things that will cause them to end up in prison. We then create a program called “Scared Straight” where at-risk youth get to visit a prison and observe how bad it is. What we didn’t realize is that ignorance wasn’t the cause of crime, and all we did was inform the kids that prison is not an option for them. When they are to commit a crime now, they are more likely going to engage in more extreme measures of resisting arrest because they don’t want to go to prison, which results in more harmful ends.</p>
+<p><img src="TK-Project-STORM20.jpg" class="img-fluid"></p>
+<p>Cartesian Skepticism can be used to question the belief that ignorance is the cause of crime. We can then take a step back, evaluate the issue, break it down into pieces and incrementally work towards a solution. We don’t necessarily need to go all the way back to questioning existence, but we can go back to why are these kids at-risk? What are they seeking that causes them to violate established laws? We can then work from there, piece by piece to address these issues.&nbsp;</p>
+<p>To be a Cartesian Skeptic, it is your responsibility to question your stance when it comes to interpersonal conflict. When there is an issue, you shouldn’t find the first hole in the other’s argument, but to reflect on why it is that you believe you are right. As you step back, you need to look at the macro issue and build up the issue incrementally, which will also cause you to reflect on why the other believes what they believe. The more you seek to understand, the more empathy you produce, which will help you to resolve the issue better as you can be more certain of the foundation each of you are basing your arguments on, and also that you have a better understanding of where the other is coming from and what they seek. Which you’ll realize that many of the issues between each other are never based on the issue at hand, but are rooted in some other deeper issue that you’ll only discover when you step back and evaluate the foundation.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/grantxstorer\.com");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Grant X. Storer</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org">Quarto</a> · Hosted on GitHub Pages</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

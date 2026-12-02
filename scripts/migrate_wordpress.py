@@ -31,7 +31,7 @@ from bs4 import BeautifulSoup
 
 SITE = "https://grantxstorer.com"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "blog" / "posts"
-SPAM = re.compile(r"viagra|cialis|levitra|generika|kamagra|casino|payday|pharmacy|pills?\b", re.I)
+SPAM = re.compile(r"viagra|cialis|levitra|generika|generique|tadalafil|sildenafil|sildentadal|kamagra|apotheke|apoteker|pharmacie|casino|payday|pharmacy|pills?\b", re.I)
 HEADERS = {"User-Agent": "Mozilla/5.0 (blog migration)"}
 
 
@@ -75,6 +75,11 @@ def fetch_images(soup, folder):
         if not src:
             continue
         src = src if src.startswith("http") else SITE + src
+        # Jetpack CDN (i0/i1/i2.wp.com/grantxstorer.com/...) -> original file on the site
+        m = re.match(r"https?://i\d\.wp\.com/(grantxstorer\.com/[^?]+)", src)
+        if m:
+            src = "https://" + m.group(1)
+        src = src.split("?")[0]
         name = pathlib.Path(urlparse(src).path).name or f"img{i}.jpg"
         try:
             r = requests.get(src, headers=HEADERS, timeout=30)
