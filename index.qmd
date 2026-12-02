@@ -5,10 +5,10 @@ page-layout: full
 
 ::: {.hero}
 ::: {.hero-text}
-[Development economist · Coffee]{.eyebrow}
+[Applied development economist]{.eyebrow}
 
 ```{=html}
-<h1 class="hero-name">Grant X.<br>Storer</h1>
+<h1 class="hero-name">Grant X. Storer</h1>
 ```
 
 [I study how smallholder coffee producers in Latin America sell their harvest,
@@ -25,9 +25,9 @@ household surveys in Chiapas, Mexico.]{.hero-lede}
 :::
 
 ::: {.hero-photo}
-![](images/profile.jpg){fig-alt="Grant Storer smiling in a cap on a shade-grown coffee farm"}
+![](images/profile.jpg){fig-alt="Grant Storer on a coffee farm in La Dalia, Nicaragua"}
 
-[**On a coffee farm**<br>Shade-grown, under banana and canopy trees]{.photo-tag}
+[**La Dalia, Nicaragua · June 2024**<br>Scouting trip with Agros International]{.photo-tag}
 :::
 :::
 
