@@ -109,3 +109,9 @@ main h2 .anchorjs-link { display: none; }
   .photo-tag { left: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* related-posts callouts use the site palette instead of Bootstrap blue */
+.callout.callout-style-simple, .callout.callout-titled, .callout { border-left-color: var(--canopy) !important; }
+.callout-note .callout-icon::before, .callout-note .callout-toggle::before { filter: none; }
+.callout .callout-header { background: transparent !important; }
+.callout .callout-title-container { font-family: "IBM Plex Mono", monospace; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
