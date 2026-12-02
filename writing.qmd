@@ -1,0 +1,43 @@
+---
+title: "Writing"
+subtitle: "Blog archive, 2014–2022 (originally *The Value of Your Life*)"
+listing:
+  contents: blog/posts
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  date-format: "MMM YYYY"
+  page-size: 25
+---
+
+For several years I wrote about how to grow more and give more: coffee and travel,
+personal finance experiments, effective giving, and the books and philosophers
+that shaped me. The posts are preserved here as an archive. Old links to
+grantxstorer.com redirect to the matching post on this page.
+
+## The series
+
+[**Perpetual Value Theory**]{#perpetual-value-theory} — a framework for savings that keep
+producing value indefinitely, from concept demos to a nonprofit version and a one-year
+self-experiment. *(13 posts)*
+
+[**How to Be Lazy & Save the World**]{#how-to-be-lazy-save-the-world} — low-effort,
+high-impact ways to do good: GiveDirectly, One Acre Fund, VisionSpring, microfinance,
+impact investing. *(13 posts)*
+
+[**Personal Finance**]{#personal-finance} — budgeting, investing fundamentals,
+robo-advisors, and insurance. *(17 posts)*
+
+[**Principles of Philosophy**]{#principles-of-philosophy} — Socrates, Plato,
+Aristotle, Descartes. *(4 posts)*
+
+**Travels & Coffee** — Guatemala, Colombia, and Chiapas, with a focus on coffee
+communities. *(9 posts)*
+
+**Knowledge Logging** — book reviews, U.S. presidents, and notes from a
+deliberate reading program. *(26 posts)*
+
+## All posts

@@ -1,0 +1,81 @@
+---
+title: "Curriculum Vitae"
+---
+
+<!-- TODO: export your Overleaf CV as PDF to files/Storer_CV.pdf, then uncomment: -->
+<!-- [Download PDF](files/Storer_CV.pdf){.btn .btn-outline-primary} -->
+
+Economics researcher with an accounting background. I use Stata, R, and GIS
+tools (ArcGIS, Google Earth Engine) to produce clear findings, and I'm
+experienced in grant management and NetSuite.
+
+## Education
+
+**MS, International and Development Economics** · University of San Francisco · 2023
+<br>Thesis accepted with honors · GPA 3.77
+
+**BA, Accounting; Development Economics; Business Administration – Social Enterprise**
+· Seattle Pacific University · 2017
+<br>SPU Student Investment Fund (Consumer Defensive analyst), 2016–2017
+
+## Publications
+
+**Unpacking Side-Selling: Experimental Evidence from Rural Mexico** (with Stephen Pitts
+and Chris M. Boyd). *Agricultural Economics*, 2025. [DOI](https://doi.org/10.1111/agec.70051)
+
+**Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food
+Insecurity Exposure in Mexico.** MS thesis, University of San Francisco, 2023.
+[PDF](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)
+
+## Working papers
+
+**Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
+(with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). Under review.
+
+## Research experience
+
+**Pre-Doctoral Research Assistant** · Inter-American Development Bank · 2023–2024
+<br>LaTeX tables and figures from Stata; migrated projects from Scientific WorkPlace
+to Overleaf; wrote a Stata-to-paper sync tutorial; U.S. Census Bureau clearance for
+Title 13 and 26 restricted data.
+
+**Graduate Researcher** · University of San Francisco · 2021–2023
+<br>Lab-in-the-field experiment and household survey with 275 indigenous coffee
+producers in Chiapas, Mexico. Survey design in KoboToolbox; data collection and
+cleaning; budget and reporting for a $25k CIFAP research grant.
+
+## Teaching
+
+**Adjunct Professor** · Seattle Pacific University · 2025–present
+<br>ECN 2101: Principles of Microeconomics
+
+**Graduate Teaching Assistant** · University of San Francisco · 2022–2023
+<br>ECON 676: Natural Resource Economics & Development Policy; ECON 111: Principles of Microeconomics
+
+## Professional experience
+
+**Staff Accountant** · YMCA of Greater Seattle · 2026–present
+
+**Billing Specialist** · YMCA of Greater Seattle · 2025–2026
+<br>Monitored financial activity on 20 grant contracts for the Social Impact Center;
+recovered more than $2 million in at-risk grant funding.
+
+**Assistant Coffee Roaster / Barista** · Caffe Ladro · 2017–2021
+
+**Bookkeeper** · MEDRIX · 2016–2017
+
+## Presentations
+
+- AAEA Annual Meeting, July 2023
+- University of San Francisco, Department of Economics, May 2023
+
+## Honors
+
+- Outstanding Teaching Assistant Award, USF Economics, 2023
+- MS thesis accepted with honors, USF, 2023
+- Runner-up, SPU Social Venture Plan Competition, 2016
+
+## Skills
+
+Stata · R · LaTeX · Google Earth Engine · ArcGIS · KoboToolbox (ODK) ·
+Experimental design · Data cleaning · Accounting · NetSuite · Excel

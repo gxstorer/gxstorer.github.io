@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+// Coffee-toned accent instead of default blue
+$primary: #7a4a2a;
+$link-color: #8a4f26;
+$navbar-bg: #ffffff;
+$navbar-fg: #3b2a1f;
+$body-color: #2b2320;
+
+/*-- scss:rules --*/
+.about-entity .about-links .about-link {
+  border-color: #d9c8b8;
+}
+h2 {
+  border-bottom: 1px solid #eadfd3;
+  padding-bottom: .25rem;
+  margin-top: 2rem;
+}
+.paper-meta { color: #6b5a4e; font-size: .95rem; }
+.tag {
+  display: inline-block; font-size: .78rem; padding: .05rem .5rem;
+  border: 1px solid #d9c8b8; border-radius: 999px; margin-right: .3rem; color: #6b5a4e;
+}
+.card-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem;
+}
+.card-grid > div {
+  border: 1px solid #eadfd3; border-radius: 8px; padding: 1rem;
+}
+.card-grid h4 { margin-top: 0; font-size: 1.05rem; }

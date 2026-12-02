@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages serves from /docs on the main branch
+  resources:
+    - CNAME
+    - files/
+
+website:
+  title: "Grant X. Storer"
+  site-url: https://grantxstorer.com
+  description: "Development economist working on coffee, smallholder agriculture, and household finance."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: projects.qmd
+        text: Projects
+      - href: tutorials.qmd
+        text: Tutorials
+      - href: writing.qmd
+        text: Writing
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/gxstorer
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gxstorer/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Grant X. Storer"
+    right: "Built with [Quarto](https://quarto.org) · Hosted on GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    mainfont: "Source Sans Pro"
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

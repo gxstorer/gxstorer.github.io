@@ -1,0 +1,86 @@
+---
+title: "Grant X. Storer"
+image: images/profile.jpg        # TODO: add a headshot at images/profile.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/gxstorer/
+    - text: GitHub
+      href: https://github.com/gxstorer
+    - text: X / Twitter
+      href: https://twitter.com/grantXstorer
+    - text: Email
+      href: "mailto:gxstorer@gmail.com"
+    - text: CV
+      href: cv.qmd
+---
+
+Welcome! I'm an applied development economist with an accounting background.
+My research focuses on **coffee**: how smallholder producers in Latin America
+sell their harvest, manage seasonal risk, and diversify their income.
+
+I currently work as a Staff Accountant at the YMCA of Greater Seattle and teach
+as an Adjunct Professor of Economics at Seattle Pacific University. Before that I
+was a Pre-Doctoral Research Assistant at the Inter-American Development Bank.
+
+I hold an MS in International and Development Economics from the University of
+San Francisco (2023), where my thesis was accepted with honors, and a BA from
+Seattle Pacific University in Development Economics, Social Enterprise, and Accounting.
+
+In 2022 I ran a lab-in-the-field experiment and household survey with 275
+Tzeltal Mayan coffee producers in Chiapas, Mexico, in partnership with the
+Capeltic cooperative. That fieldwork led to a paper in *Agricultural Economics*
+and my thesis on honey production as a buffer against food insecurity.
+I collaborate with [Stephen Pitts SJ](https://spittssj.github.io) and Chris Boyd.
+
+Coffee isn't only research for me: I spent four years as a barista and
+assistant roaster at Caffe Ladro in Seattle before graduate school.
+
+I work in Stata, R, and LaTeX, and use Google Earth Engine and ArcGIS for
+geospatial work. Outside of research I build and write about **personal finance**,
+**macroeconomic data**, **personal health analytics**, and **philosophy**, and I
+publish **tutorials** for researchers starting out with LaTeX and Stata.
+
+## Recent papers
+
+**Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
+(with Stephen Pitts and Chris M. Boyd). *Agricultural Economics*, 2025.
+<span class="paper-meta">[Journal version](https://doi.org/10.1111/agec.70051) ·
+[Replication](https://github.com/spittssj/ChiapasExperimentReplication)</span>
+
+**Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
+(with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). Under review.
+
+[All research →](research.qmd)
+
+## What's here
+
+::: {.card-grid}
+::: {}
+#### [Research](research.qmd)
+Papers, my MS thesis, fieldwork, and geospatial projects on coffee in Chiapas.
+:::
+::: {}
+#### [Teaching](teaching.qmd)
+Principles of Microeconomics and Natural Resource Economics & Development Policy.
+:::
+::: {}
+#### [Projects](projects.qmd)
+Personal finance models, macro dashboards, health-data analysis, and philosophy notes.
+:::
+::: {}
+#### [Tutorials](tutorials.qmd)
+LaTeX, Stata-to-LaTeX automation, survey design, and research templates.
+:::
+::: {}
+#### [Writing](writing.qmd)
+My blog archive (2014–2022): coffee travels, "Perpetual Value," effective giving, and more.
+:::
+::: {}
+#### [CV](cv.qmd)
+Education, experience, honors, and presentations.
+:::
+:::
