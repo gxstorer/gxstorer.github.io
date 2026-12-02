@@ -16,6 +16,8 @@ Longer-form work in progress, plus the archive of my old blog.
 
 ::: {.entry}
 **The Value of Your Life - Everything You Need to Know About Managing Your Money and How to Start Investing**
+[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
+
 
 Have you ever wished someone could sit down with you, and just answer all your
 questions on how to manage your money? Do you wish when asking how do you possibly
@@ -37,30 +39,28 @@ This book has four parts:
 2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
 3. *The Value of Potential* (Perpetual Value Theory)
 4. *The Value of Care* (responsible investing, community development banking, making an impact)
-
-[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
 :::
 
 ::: {.entry}
 **Knowledge Logging: Economics**
+[Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
+
 
 A principles-of-microeconomics textbook I'm writing in plain language, built
 around everyday choices: the true price of college, choosing between iPhones,
-twelve eggs versus a pound of apples. It works through each idea in words,
+etc. It works through each idea in words,
 then in algebra and graphs, with worked calculations throughout.
 
 Covers utility and opportunity cost; comparative advantage; supply, demand, and
 elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
 quotas; and costs of production through the Cobb-Douglas production function.
-
-[Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
 :::
 
 ::: {.entry}
 **[The Value of Your Life (blog archive)](blog/index.qmd)**
+[2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
+
 
 Ninety-one posts from 2014 to 2022 on coffee and travel, personal finance
 experiments, effective giving, and philosophy.
-
-[2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
 :::
