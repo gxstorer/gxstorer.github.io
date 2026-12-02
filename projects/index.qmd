@@ -61,6 +61,13 @@ weight, portfolio weight, and the conditions it performs well and poorly in.
 
 [Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
 
+To replicate it, use the **Portfolio Allocation Model** template: enter your
+balance, cash, and current shares, and it shows how far each ETF sits from its
+target and how many shares to buy or trim to rebalance. Share prices update
+live from Google Finance. You can also swap in different funds.
+
+[Template · Google Sheets · [Open the template](https://grantxstorer.com/portfolio) · [Download the template (PDF)](files/portfolio-allocation-model-template.pdf)]{.meta}
+
 [This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
 :::
 

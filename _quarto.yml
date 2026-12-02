@@ -7,6 +7,7 @@ project:
   output-dir: _site         # built automatically by GitHub; never edit _site
   resources:
     - CNAME
+    - portfolio/index.html   # short link grantxstorer.com/portfolio → the Google Sheet
 
 website:
   title: "Grant X. Storer"
