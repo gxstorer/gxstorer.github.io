@@ -13,11 +13,18 @@ Longer-form work in progress, plus the archive of my old blog.
 :::
 
 ::: {.entry}
-**Economics textbook** <!-- TODO: working title -->
+**Knowledge Logging: Economics**
 
-<!-- TODO: audience (e.g. principles of microeconomics) and what makes it different -->
+A principles-of-microeconomics textbook I'm writing in plain language, built
+around everyday choices: the true price of college, choosing between iPhones,
+twelve eggs versus a pound of apples. It works through each idea in words,
+then in algebra and graphs, with worked calculations throughout.
 
-[In progress · <!-- TODO: link to chapters when ready -->]{.meta}
+Covers utility and opportunity cost; comparative advantage; supply, demand, and
+elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
+quotas; and costs of production through the Cobb-Douglas production function.
+
+[Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
 :::
 
 ::: {.entry}

@@ -39,7 +39,7 @@
     "href": "writing.html",
     "title": "Writing",
     "section": "",
-    "text": "Longer-form work in progress, plus the archive of my old blog.\n\nBook draft \n\nDraft · in progress · \n\n\nEconomics textbook \n\nIn progress · \n\n\nThe Value of Your Life (blog archive)\nNinety-one posts from 2014 to 2022 on coffee and travel, personal finance experiments, effective giving, and philosophy.\n2014–2022 · 91 posts · Browse the archive →"
+    "text": "Longer-form work in progress, plus the archive of my old blog.\n\nBook draft \n\nDraft · in progress · \n\n\nKnowledge Logging: Economics\nA principles-of-microeconomics textbook I’m writing in plain language, built around everyday choices: the true price of college, choosing between iPhones, twelve eggs versus a pound of apples. It works through each idea in words, then in algebra and graphs, with worked calculations throughout.\nCovers utility and opportunity cost; comparative advantage; supply, demand, and elasticity; consumer and producer surplus; price controls, taxes, subsidies, and quotas; and costs of production through the Cobb-Douglas production function.\nDraft in progress · about 32,000 words · Read the draft\n\n\nThe Value of Your Life (blog archive)\nNinety-one posts from 2014 to 2022 on coffee and travel, personal finance experiments, effective giving, and philosophy.\n2014–2022 · 91 posts · Browse the archive →"
   },
   {
     "objectID": "blog/posts/confusing-habits-with-results/index.html",
@@ -1187,7 +1187,7 @@
     "href": "projects.html#macroeconomic-analysis",
     "title": "Projects",
     "section": "Macroeconomic analysis",
-    "text": "Macroeconomic analysis\n\nHousehold financial wellbeing dashboard\nA tracker of US household financial stress built from public data series: debt, delinquencies, savings, and real wages.\nOngoing · Google Sheets"
+    "text": "Macroeconomic analysis\n\nEconomic Indicators Dashboard\nIs the median US household holding its standard of living together with second jobs and revolving credit, while producers capture a rising share of the surplus? This dashboard tests that question link by link: prices outrunning real income, producers capturing the gap, labor and credit substituted in (including buy-now-pay-later), and tripwires that would signal a break. Each indicator is pulled from public data series such as FRED and scored as supporting or countering the hypothesis.\nOngoing · Google Sheets · public data"
   },
   {
     "objectID": "projects.html#personal-health-analysis",

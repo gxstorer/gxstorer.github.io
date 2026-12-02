@@ -45,13 +45,19 @@ finances.
 ## Macroeconomic analysis
 
 ::: {.entry}
-**Household financial wellbeing dashboard**
+**Economic Indicators Dashboard**
 
-A tracker of US household financial stress built from public data series:
-debt, delinquencies, savings, and real wages.
+Is the median US household holding its standard of living together with second
+jobs and revolving credit, while producers capture a rising share of the surplus?
+This dashboard tests that question link by link: prices outrunning real income,
+producers capturing the gap, labor and credit substituted in (including
+buy-now-pay-later), and tripwires that would signal a break. Each indicator is
+pulled from public data series such as FRED and scored as supporting or
+countering the hypothesis.
 
-[Ongoing · Google Sheets]{.meta}
-<!-- TODO: link the repo or a public copy of the sheet -->
+[Ongoing · Google Sheets · public data]{.meta}
+<!-- LINK PENDING: set sheet sharing to Viewer, then add
+[Open the dashboard](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing) -->
 :::
 
 ## Personal health analysis
