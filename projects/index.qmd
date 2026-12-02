@@ -94,11 +94,16 @@ countering the hypothesis.
 ::: {.entry}
 **Life Database**
 
-A personal data project that pairs daily sleep and activity data with
-subjective daily scores, to see what actually moves the needle. A companion
-iOS app is in progress.
+An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
+data with self-rated mood, energy, and productivity scores, to see what actually
+moves the needle. The public edition goes beyond summaries: pick a condition
+(say, coffee at or under 40 g, or a workout day) and see how every other metric
+shifts on those days, how often good and bad days occur, and how each metric
+is distributed. A companion iOS app is in progress.
 
-[Ongoing · Google Sheets, Swift]{.meta}
+[June 2021 – March 2025 · 1,392 tracked days · [Explore the dataset](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)]{.meta}
+
+[Medication, body measurements, location, and personal notes were removed before publishing.]{.meta}
 
 ::: {.callout-note collapse="true" appearance="minimal"}
 ## Related posts (1)
