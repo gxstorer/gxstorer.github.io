@@ -5,11 +5,21 @@ title: "Writing"
 Longer-form work in progress, plus the archive of my old blog.
 
 ::: {.entry}
-**Book draft** <!-- TODO: working title -->
+**The Value of Your Life**
 
-<!-- TODO: one or two sentences on what the book is about -->
+How to achieve financial independence and make a positive impact on the world.
+A personal finance book for people who never got the "Money 101" class: what
+stocks and bonds actually are, how to budget, how to get out of debt, and how
+to invest with purpose. It grows out of my blog and develops Perpetual Value
+Theory into a full framework.
 
-[Draft · in progress · <!-- TODO: link, e.g. [Read the draft](https://docs.google.com/document/d/...) -->]{.meta}
+Four parts: *The Value of Growth* (compounding, the stock market, risk,
+investment strategies), *The Value of Resources* (debt, credit cards,
+budgeting, insurance), *The Value of Potential* (Perpetual Value Theory), and
+*The Value of Care* (responsible investing, community development banking,
+making an impact).
+
+[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
 :::
 
 ::: {.entry}

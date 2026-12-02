@@ -33,6 +33,9 @@ value, for you and for causes you care about, indefinitely. It includes tiered
 savings accounts, a nonprofit version, and a one-year experiment on my own
 finances.
 
+Perpetual Value Theory is now Part III of my book,
+[*The Value of Your Life*](writing.qmd).
+
 [2018–2019 · framework and self-experiment]{.meta}
 
 ::: {.callout-note collapse="true" appearance="minimal"}
@@ -40,6 +43,20 @@ finances.
 ::: {#pvt-posts}
 :::
 :::
+:::
+
+::: {.entry}
+**All Weather Antifragile Portfolio**
+
+My model portfolio: 90% built on the All Weather idea of balancing risk across
+economic regimes (ESG equities, nominal and inflation-protected Treasuries,
+green bonds, gold, and commodities), and 10% in tail-risk hedges designed to
+pay off if that model breaks. Each of the 13 ETFs is listed with its risk
+weight, portfolio weight, and the conditions it performs well and poorly in.
+
+[Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
+
+[This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
 :::
 
 ## Macroeconomic analysis
