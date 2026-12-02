@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -78,8 +80,82 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pvt-posts .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pvt-posts'] = new List('listing-pvt-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-health-posts .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-health-posts'] = new List('listing-health-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="site.css">
 </head>
@@ -357,58 +433,243 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Side projects where I apply economics (and a lot of spreadsheets) to everyday questions.</p>
+<p>Side projects where I apply economics, accounting, and a lot of spreadsheets to everyday questions.</p>
 <section id="personal-finance" class="level2">
 <h2 class="anchored" data-anchor-id="personal-finance">Personal finance</h2>
-<div class="card-grid">
-<section id="perpetual-value-theory" class="level4">
-<h4 class="anchored" data-anchor-id="perpetual-value-theory">Perpetual Value Theory</h4>
-<p>A framework I developed for structuring savings so that money keeps producing value (for you and for causes you care about) indefinitely. Includes a one-year self-experiment and results. <br><a href="./writing.html#perpetual-value-theory">Read the series →</a></p>
-</section>
-<section id="personal-finance-101" class="level4">
-<h4 class="anchored" data-anchor-id="personal-finance-101">Personal Finance 101</h4>
-<p>A beginner series on budgeting, the time value of money, the stock market, robo-advisors, and life insurance. <br><a href="./writing.html#personal-finance">Read the series →</a></p>
-</section>
+<div class="entry">
+<p><strong>Perpetual Value Theory</strong></p>
+<p>A framework I developed for structuring savings so that money keeps producing value, for you and for causes you care about, indefinitely. It includes tiered savings accounts, a nonprofit version, and a one-year experiment on my own finances.</p>
+<p><span class="meta">2018–2019 · framework and self-experiment</span></p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Related posts (13)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div id="listing-pvt-posts" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+
+<th>
+Date
+</th>
+
+<th>
+Title
+</th>
+
+</tr>
+</thead>
+<tbody class="list">
+
+<tr data-index="0" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1534402800000" data-listing-file-modified-sort="1796201112002" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="729" data-listing-title-sort="Perpetual Value Theory: Introduction" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Aug 2018</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-funding-theory-introduction/index.html" class="title listing-title">Perpetual Value Theory: Introduction</a>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1534662000000" data-listing-file-modified-sort="1796201111966" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2135" data-listing-title-sort="Perpetual Value Theory: Concept Demonstration" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Aug 2018</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-funding-theory-concept-demonstration/index.html" class="title listing-title">Perpetual Value Theory: Concept Demonstration</a>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1536130800000" data-listing-file-modified-sort="1796201108970" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2094" data-listing-title-sort="Perpetual Value Theory: The Life Cycle of Money" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.html" class="title listing-title">Perpetual Value Theory: The Life Cycle of Money</a>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1536390000000" data-listing-file-modified-sort="1796201106250" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1618" data-listing-title-sort="Methods of Perpetual Value Investing" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/methods-of-perpetual-value-investing/index.html" class="title listing-title">Methods of Perpetual Value Investing</a>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1536390000000" data-listing-file-modified-sort="1796201106320" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2325" data-listing-title-sort="Perpetual Value vs. Conventional Investing" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-funding-vs-conventional-investing/index.html" class="title listing-title">Perpetual Value vs.&nbsp;Conventional Investing</a>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1536994800000" data-listing-file-modified-sort="1796201103782" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1834" data-listing-title-sort="Running Start Fund Part 1: Introduction" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/running-start-fund-part-1-introduction/index.html" class="title listing-title">Running Start Fund Part 1: Introduction</a>
+</td>
+
+</tr>
+
+<tr data-index="6" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1537254000000" data-listing-file-modified-sort="1796201101890" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2075" data-listing-title-sort="Running Start Fund Part 2: Concept Demo" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/running-start-fund-part-2-concept-demo/index.html" class="title listing-title">Running Start Fund Part 2: Concept Demo</a>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1538290800000" data-listing-file-modified-sort="1796201098897" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2595" data-listing-title-sort="Microfoundations" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Sep 2018</span>
+</td>
+<td>
+<a href="./blog/posts/microfoundations/index.html" class="title listing-title">Microfoundations</a>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1538895600000" data-listing-file-modified-sort="1796201096297" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2950" data-listing-title-sort="Perpetual Value for Nonprofits" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Oct 2018</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-value-for-nonprofits/index.html" class="title listing-title">Perpetual Value for Nonprofits</a>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="S25vd2xlZGdlJTIwTG9nZ2luZyUyQ1BlcnBldHVhbCUyMFZhbHVlJTIwVGhlb3J5JTJDUGVyc29uYWwlMjBGaW5hbmNl" data-listing-date-sort="1539068400000" data-listing-file-modified-sort="1796201094920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2317" data-listing-title-sort="The Impact Community Fund: A Concept for Sustainable Giving" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Oct 2018</span>
+</td>
+<td>
+<a href="./blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.html" class="title listing-title">The Impact Community Fund: A Concept for Sustainable Giving</a>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="SG93JTIwVG8lMjBCZSUyMExhenklMjAlMjYlMjBTYXZlJTIwVGhlJTIwV29ybGQlMkNQZXJwZXR1YWwlMjBWYWx1ZSUyMFRoZW9yeQ==" data-listing-date-sort="1547193600000" data-listing-file-modified-sort="1796201061157" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1864" data-listing-title-sort="How To Be Lazy &amp; Save The World: With Microfoundations" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Jan 2019</span>
+</td>
+<td>
+<a href="./blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.html" class="title listing-title">How To Be Lazy &amp; Save The World: With Microfoundations</a>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="SG93JTIwVG8lMjBCZSUyMExhenklMjAlMjYlMjBTYXZlJTIwVGhlJTIwV29ybGQlMkNLbm93bGVkZ2UlMjBMb2dnaW5nJTJDUGVycGV0dWFsJTIwVmFsdWUlMjBUaGVvcnk=" data-listing-date-sort="1556434800000" data-listing-file-modified-sort="1796201372036" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="888" data-listing-title-sort="Microfoundations in Action" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Apr 2019</span>
+</td>
+<td>
+<a href="./blog/posts/microfoundations-in-action/index.html" class="title listing-title">Microfoundations in Action</a>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="UGVycGV0dWFsJTIwVmFsdWUlMjBUaGVvcnklMkNVcGRhdGVz" data-listing-date-sort="1563346800000" data-listing-file-modified-sort="1796201021378" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1610" data-listing-title-sort="First Shoes, Then Financial Independence: Perpetual Value Year 1 Results" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Jul 2019</span>
+</td>
+<td>
+<a href="./blog/posts/perpetual-value-year-1-results/index.html" class="title listing-title">First Shoes, Then Financial Independence: Perpetual Value Year 1 Results</a>
+</td>
+
+</tr>
+
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </section>
 <section id="macroeconomic-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="macroeconomic-analysis">Macroeconomic analysis</h2>
-<div class="card-grid">
-<section id="household-financial-wellbeing-dashboard" class="level4">
-<h4 class="anchored" data-anchor-id="household-financial-wellbeing-dashboard">Household financial wellbeing dashboard</h4>
-<p>A tracker of US household financial stress built from public data series: debt, delinquencies, savings, and real wages. <!-- TODO: link the repo or a public copy of the sheet --></p>
-</section>
-<section id="are-there-second-world-countries" class="level4">
-<h4 class="anchored" data-anchor-id="are-there-second-world-countries">Are there “second world” countries?</h4>
-<p>An essay on how we classify economies, and why the old three-world labels break down.</p>
-</section>
+<div class="entry">
+<p><strong>Household financial wellbeing dashboard</strong></p>
+<p>A tracker of US household financial stress built from public data series: debt, delinquencies, savings, and real wages.</p>
+<p><span class="meta">Ongoing · Google Sheets</span> <!-- TODO: link the repo or a public copy of the sheet --></p>
 </div>
 </section>
 <section id="personal-health-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="personal-health-analysis">Personal health analysis</h2>
-<div class="card-grid">
-<section id="life-database" class="level4">
-<h4 class="anchored" data-anchor-id="life-database">Life Database</h4>
-<p>A personal data project that pairs daily sleep and activity data with subjective daily scores to see what actually moves the needle. Includes a companion iOS app in progress. <!-- TODO: link a public write-up if/when you make one; the repo is private --></p>
-</section>
-<section id="sleep-quantified" class="level4">
-<h4 class="anchored" data-anchor-id="sleep-quantified">Sleep: Quantified</h4>
-<p>An early (2015) look at tracking and analyzing my own sleep data.</p>
-</section>
+<div class="entry">
+<p><strong>Life Database</strong></p>
+<p>A personal data project that pairs daily sleep and activity data with subjective daily scores, to see what actually moves the needle. A companion iOS app is in progress.</p>
+<p><span class="meta">Ongoing · Google Sheets, Swift</span></p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
 </div>
-</section>
-<section id="philosophy" class="level2">
-<h2 class="anchored" data-anchor-id="philosophy">Philosophy</h2>
-<div class="card-grid">
-<section id="principles-of-philosophy" class="level4">
-<h4 class="anchored" data-anchor-id="principles-of-philosophy">Principles of Philosophy</h4>
-<p>Reading notes and reflections on Socrates, Plato, Aristotle, and Descartes. <br><a href="./writing.html#principles-of-philosophy">Read the series →</a></p>
-</section>
-<section id="how-to-be-lazy-save-the-world" class="level4">
-<h4 class="anchored" data-anchor-id="how-to-be-lazy-save-the-world">How to Be Lazy &amp; Save the World</h4>
-<p>A series on low-effort, high-impact giving: GiveDirectly, One Acre Fund, VisionSpring, microfinance, and impact investing. <br><a href="./writing.html#how-to-be-lazy-save-the-world">Read the series →</a></p>
-</section>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Related posts (1)
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div id="listing-health-posts" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+
+<th>
+Date
+</th>
+
+<th>
+Title
+</th>
+
+</tr>
+</thead>
+<tbody class="list">
+
+<tr data-index="0" data-categories="UHJvZHVjdGl2aXR5JTJDUHJvamVjdHM=" data-listing-date-sort="1440140400000" data-listing-file-modified-sort="1796201130799" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="868" data-listing-title-sort="Sleep: Quantified" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Aug 2015</span>
+</td>
+<td>
+<a href="./blog/posts/sleep-quantified/index.html" class="title listing-title">Sleep: Quantified</a>
+</td>
+
+</tr>
+
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
 
 
 </section>

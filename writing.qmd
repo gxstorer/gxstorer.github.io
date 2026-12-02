@@ -1,43 +1,30 @@
 ---
 title: "Writing"
-subtitle: "Blog archive, 2014–2022 (originally *The Value of Your Life*)"
-listing:
-  contents: blog/posts
-  sort: "date desc"
-  type: table
-  fields: [date, title, categories]
-  categories: true
-  sort-ui: false
-  filter-ui: true
-  date-format: "MMM YYYY"
-  page-size: 25
 ---
 
-For several years I wrote about how to grow more and give more: coffee and travel,
-personal finance experiments, effective giving, and the books and philosophers
-that shaped me. The posts are preserved here as an archive. Old links to
-grantxstorer.com redirect to the matching post on this page.
+Longer-form work in progress, plus the archive of my old blog.
 
-## The series
+::: {.entry}
+**Book draft** <!-- TODO: working title -->
 
-[**Perpetual Value Theory**]{#perpetual-value-theory} — a framework for savings that keep
-producing value indefinitely, from concept demos to a nonprofit version and a one-year
-self-experiment. *(13 posts)*
+<!-- TODO: one or two sentences on what the book is about -->
 
-[**How to Be Lazy & Save the World**]{#how-to-be-lazy-save-the-world} — low-effort,
-high-impact ways to do good: GiveDirectly, One Acre Fund, VisionSpring, microfinance,
-impact investing. *(13 posts)*
+[Draft · in progress · <!-- TODO: link, e.g. [Read the draft](https://docs.google.com/document/d/...) -->]{.meta}
+:::
 
-[**Personal Finance**]{#personal-finance} — budgeting, investing fundamentals,
-robo-advisors, and insurance. *(17 posts)*
+::: {.entry}
+**Economics textbook** <!-- TODO: working title -->
 
-[**Principles of Philosophy**]{#principles-of-philosophy} — Socrates, Plato,
-Aristotle, Descartes. *(4 posts)*
+<!-- TODO: audience (e.g. principles of microeconomics) and what makes it different -->
 
-**Travels & Coffee** — Guatemala, Colombia, and Chiapas, with a focus on coffee
-communities. *(9 posts)*
+[In progress · <!-- TODO: link to chapters when ready -->]{.meta}
+:::
 
-**Knowledge Logging** — book reviews, U.S. presidents, and notes from a
-deliberate reading program. *(26 posts)*
+::: {.entry}
+**[The Value of Your Life (blog archive)](blog.qmd)**
 
-## All posts
+Ninety-one posts from 2014 to 2022 on coffee and travel, personal finance
+experiments, effective giving, and philosophy.
+
+[2014–2022 · 91 posts · [Browse the archive →](blog.qmd)]{.meta}
+:::

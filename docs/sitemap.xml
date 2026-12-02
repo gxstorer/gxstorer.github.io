@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://grantxstorer.com/index.html</loc>
-    <lastmod>2026-12-02T08:31:17.399Z</lastmod>
+    <lastmod>2026-12-02T10:43:43.589Z</lastmod>
   </url>
   <url>
     <loc>https://grantxstorer.com/writing.html</loc>
-    <lastmod>2026-12-02T08:16:17.591Z</lastmod>
+    <lastmod>2026-12-02T10:43:30.706Z</lastmod>
   </url>
   <url>
     <loc>https://grantxstorer.com/blog/posts/confusing-habits-with-results/index.html</loc>
@@ -193,16 +193,20 @@
     <lastmod>2026-12-02T08:46:56.906Z</lastmod>
   </url>
   <url>
-    <loc>https://grantxstorer.com/research.html</loc>
-    <lastmod>2026-12-02T08:17:48.476Z</lastmod>
+    <loc>https://grantxstorer.com/blog.html</loc>
+    <lastmod>2026-12-02T10:43:26.173Z</lastmod>
   </url>
   <url>
     <loc>https://grantxstorer.com/cv.html</loc>
     <lastmod>2026-12-02T08:16:17.587Z</lastmod>
   </url>
   <url>
+    <loc>https://grantxstorer.com/research.html</loc>
+    <lastmod>2026-12-02T08:17:48.476Z</lastmod>
+  </url>
+  <url>
     <loc>https://grantxstorer.com/projects.html</loc>
-    <lastmod>2026-12-02T08:16:17.591Z</lastmod>
+    <lastmod>2026-12-02T10:43:37.398Z</lastmod>
   </url>
   <url>
     <loc>https://grantxstorer.com/blog/posts/principles-of-philosophy-2-plato/index.html</loc>

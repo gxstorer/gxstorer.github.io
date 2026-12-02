@@ -1,70 +1,73 @@
 ---
 title: "Projects"
+listing:
+  - id: pvt-posts
+    contents: blog/posts
+    include:
+      categories: "Perpetual Value Theory"
+    sort: "date asc"
+    type: table
+    fields: [date, title]
+    date-format: "MMM YYYY"
+    sort-ui: false
+    filter-ui: false
+  - id: health-posts
+    contents: blog/posts/sleep-quantified
+    type: table
+    fields: [date, title]
+    date-format: "MMM YYYY"
+    sort-ui: false
+    filter-ui: false
 ---
 
-Side projects where I apply economics (and a lot of spreadsheets) to everyday questions.
+Side projects where I apply economics, accounting, and a lot of spreadsheets
+to everyday questions.
 
 ## Personal finance
 
-::: {.card-grid}
-::: {}
-#### Perpetual Value Theory
+::: {.entry}
+**Perpetual Value Theory**
+
 A framework I developed for structuring savings so that money keeps producing
-value (for you and for causes you care about) indefinitely. Includes a one-year
-self-experiment and results.
-<br>[Read the series →](writing.qmd#perpetual-value-theory)
+value, for you and for causes you care about, indefinitely. It includes tiered
+savings accounts, a nonprofit version, and a one-year experiment on my own
+finances.
+
+[2018–2019 · framework and self-experiment]{.meta}
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Related posts (13)
+::: {#pvt-posts}
 :::
-::: {}
-#### Personal Finance 101
-A beginner series on budgeting, the time value of money, the stock market,
-robo-advisors, and life insurance.
-<br>[Read the series →](writing.qmd#personal-finance)
 :::
 :::
 
 ## Macroeconomic analysis
 
-::: {.card-grid}
-::: {}
-#### Household financial wellbeing dashboard
+::: {.entry}
+**Household financial wellbeing dashboard**
+
 A tracker of US household financial stress built from public data series:
 debt, delinquencies, savings, and real wages.
+
+[Ongoing · Google Sheets]{.meta}
 <!-- TODO: link the repo or a public copy of the sheet -->
-:::
-::: {}
-#### Are there "second world" countries?
-An essay on how we classify economies, and why the old three-world labels break down.
-:::
 :::
 
 ## Personal health analysis
 
-::: {.card-grid}
-::: {}
-#### Life Database
+::: {.entry}
+**Life Database**
+
 A personal data project that pairs daily sleep and activity data with
-subjective daily scores to see what actually moves the needle. Includes a
-companion iOS app in progress.
-<!-- TODO: link a public write-up if/when you make one; the repo is private -->
-:::
-::: {}
-#### Sleep: Quantified
-An early (2015) look at tracking and analyzing my own sleep data.
-:::
-:::
+subjective daily scores, to see what actually moves the needle. A companion
+iOS app is in progress.
 
-## Philosophy
+[Ongoing · Google Sheets, Swift]{.meta}
 
-::: {.card-grid}
-::: {}
-#### Principles of Philosophy
-Reading notes and reflections on Socrates, Plato, Aristotle, and Descartes.
-<br>[Read the series →](writing.qmd#principles-of-philosophy)
+::: {.callout-note collapse="true" appearance="minimal"}
+## Related posts (1)
+::: {#health-posts}
 :::
-::: {}
-#### How to Be Lazy & Save the World
-A series on low-effort, high-impact giving: GiveDirectly, One Acre Fund,
-VisionSpring, microfinance, and impact investing.
-<br>[Read the series →](writing.qmd#how-to-be-lazy-save-the-world)
 :::
 :::

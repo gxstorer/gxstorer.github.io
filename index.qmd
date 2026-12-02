@@ -118,7 +118,7 @@ Principles of Microeconomics; Natural Resource Economics & Development Policy.
 :::
 ::: {}
 #### [Projects](projects.qmd)
-Personal finance, macro dashboards, health data, and philosophy.
+Personal finance, macro dashboards, and health data.
 :::
 ::: {}
 #### [Tutorials](tutorials.qmd)
@@ -126,7 +126,7 @@ LaTeX, Stata-to-LaTeX automation, KoboToolbox, and Earth Engine.
 :::
 ::: {}
 #### [Writing](writing.qmd)
-Blog archive, 2014–2022: coffee travels, Perpetual Value, effective giving.
+A book draft, an economics textbook, and my blog archive.
 :::
 ::: {}
 #### [CV](cv.qmd)

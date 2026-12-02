@@ -1,0 +1,58 @@
+---
+title: "Blog"
+subtitle: "*The Value of Your Life*, 2014–2022"
+listing:
+  id: all-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  date-format: "MMM YYYY"
+  page-size: 25
+---
+
+[← Writing](writing.qmd){.meta}
+
+For several years I wrote about how to grow more and give more: coffee and
+travel, personal finance experiments, effective giving, and the books and
+philosophers that shaped me. The posts are kept here as an archive, and old
+links to grantxstorer.com lead to the matching post.
+
+## Series
+
+::: {.card-grid}
+::: {}
+#### [Perpetual Value Theory](#category=Perpetual%20Value%20Theory)
+A framework for savings that keep producing value indefinitely, from concept
+demos to a one-year self-experiment. 13 posts.
+:::
+::: {}
+#### [How to Be Lazy & Save the World](#category=How%20To%20Be%20Lazy%20%26%20Save%20The%20World)
+Low-effort, high-impact giving: GiveDirectly, One Acre Fund, VisionSpring,
+microfinance, impact investing. 13 posts.
+:::
+::: {}
+#### [Personal Finance](#category=Personal%20Finance)
+Budgeting, investing fundamentals, robo-advisors, and insurance. 17 posts.
+:::
+::: {}
+#### [Principles of Philosophy](#category=Principles%20of%20Philosophy)
+Socrates, Plato, Aristotle, Descartes. 4 posts.
+:::
+::: {}
+#### [Travels](#category=Travels)
+Guatemala, Colombia, and Chiapas, with a focus on coffee communities. 9 posts.
+:::
+::: {}
+#### [Knowledge Logging](#category=Knowledge%20Logging)
+Book reviews, U.S. presidents, and notes from a reading program. 26 posts.
+:::
+:::
+
+## All posts
+
+::: {#all-posts}
+:::

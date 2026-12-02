@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/writing.html",
+    "listing": "/blog.html",
     "items": [
       "/blog/posts/the-value-of-relationships-chiapas-coffee-trip/index.html",
       "/blog/posts/colombia-parque-del-cafe/index.html",
@@ -93,6 +93,25 @@
       "/blog/posts/starting-getting-things-done/index.html",
       "/blog/posts/how-succesful-people-think-book-review/index.html",
       "/blog/posts/the-beginning/index.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/blog/posts/perpetual-funding-theory-introduction/index.html",
+      "/blog/posts/perpetual-funding-theory-concept-demonstration/index.html",
+      "/blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.html",
+      "/blog/posts/methods-of-perpetual-value-investing/index.html",
+      "/blog/posts/perpetual-funding-vs-conventional-investing/index.html",
+      "/blog/posts/running-start-fund-part-1-introduction/index.html",
+      "/blog/posts/running-start-fund-part-2-concept-demo/index.html",
+      "/blog/posts/microfoundations/index.html",
+      "/blog/posts/perpetual-value-for-nonprofits/index.html",
+      "/blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.html",
+      "/blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.html",
+      "/blog/posts/microfoundations-in-action/index.html",
+      "/blog/posts/perpetual-value-year-1-results/index.html",
+      "/blog/posts/sleep-quantified/index.html"
     ]
   }
 ]
