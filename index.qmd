@@ -26,6 +26,7 @@ household surveys in Chiapas, Mexico.]{.hero-lede}
 ::: {.hero-links}
 [Research](research/index.qmd){.primary}
 [CV](cv/index.qmd)
+[Google Scholar](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
 [LinkedIn](https://www.linkedin.com/in/gxstorer/)
 [GitHub](https://github.com/gxstorer)
 [gxstorer@gmail.com](mailto:gxstorer@gmail.com)
@@ -56,7 +57,7 @@ with [Stephen Pitts SJ](https://spittssj.github.io) and Chris Boyd.
 
 Outside research I build and write about personal finance, macroeconomic data,
 personal health analytics, and philosophy, and I publish
-[tutorials](tutorials/index.qmd) for researchers getting started with LaTeX and Stata.
+[tutorials](resources/index.qmd) for researchers getting started with LaTeX and Stata.
 
 ## Selected research
 
@@ -87,6 +88,17 @@ With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
 - [Teaching]{}Adjunct Professor of Economics, Seattle Pacific University
 - [Previously]{}Pre-Doctoral Research Assistant, Inter-American Development Bank
 - [Based in]{}Seattle, Washington
+:::
+
+## Contact
+
+::: {.now-list}
+- [Email]{}[gxstorer@gmail.com](mailto:gxstorer@gmail.com)
+- [Google Scholar]{}[Grant X. Storer](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
+- [GitHub]{}[gxstorer](https://github.com/gxstorer)
+- [LinkedIn]{}[gxstorer](https://www.linkedin.com/in/gxstorer/)
+- [Twitter]{}[@grantxstorer](https://twitter.com/grantxstorer)
+- [CV]{}[Curriculum vitae](cv/index.qmd)
 :::
 
 ::: {.field-tag}
@@ -122,19 +134,19 @@ Papers, thesis, fieldwork, and satellite imagery of coffee farms.
 :::
 ::: {}
 #### [Teaching](teaching/index.qmd)
-Principles of Microeconomics; Natural Resource Economics & Development Policy.
+Economics courses at SPU and USF, tutoring, and personal training.
 :::
 ::: {}
 #### [Projects](projects/index.qmd)
-Personal finance, macro dashboards, and health data.
-:::
-::: {}
-#### [Tutorials](tutorials/index.qmd)
-LaTeX, Stata-to-LaTeX automation, KoboToolbox, and Earth Engine.
+Apps, dashboards, and databases built from my own data.
 :::
 ::: {}
 #### [Writing](writing/index.qmd)
-A book draft, an economics textbook, and my blog archive.
+A personal finance book, an economics textbook, and my blog archive.
+:::
+::: {}
+#### [Resources](resources/index.qmd)
+Tutorials for Stata and LaTeX, templates, and finance tools.
 :::
 ::: {}
 #### [CV](cv/index.qmd)

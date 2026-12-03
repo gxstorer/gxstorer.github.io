@@ -1,0 +1,120 @@
+---
+aliases:
+  - "/tutorials.html"
+  - "/tutorials/"
+title: "Resources"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Plain text and **bold** / *italic* are the words on the page: edit freely.
+  • Lines starting with ::: are layout boxes. Keep them in matching pairs.
+  • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+Tutorials, templates, and tools I've built or rely on. Everything here is free
+to use and adapt.
+
+## Tutorials
+
+::: {.card-grid}
+::: {}
+#### [Research data management](https://github.com/gxstorer/project_template)
+A ready-to-clone project skeleton with organized folders, a master do-file, and
+LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
+:::
+::: {}
+#### [Stata data cleaning](https://github.com/gxstorer/examples/tree/main/STATA/Data%20Cleaning)
+Worked examples of cleaning raw survey and administrative data in Stata.
+:::
+::: {}
+#### [LaTeX tutorials](https://github.com/gxstorer/LaTeX-Tutorials)
+A library of small examples that break down document elements one at a time,
+so you can see exactly how each command changes the compiled output.
+:::
+::: {}
+#### [GitHub + Overleaf workflow](https://github.com/gxstorer/GitHub_Overleaf_Demonstration)
+How to keep an Overleaf paper in sync with a GitHub repository so co-authors
+and code live in one place.
+:::
+::: {}
+#### [Do-file templates](https://github.com/gxstorer/STATA)
+Reusable do-file starters for cleaning, analysis, and table export.
+:::
+::: {}
+#### Stata → LaTeX automation
+Do-files that write complete LaTeX tables for both papers and Beamer slides,
+export figures as vector and raster images, and keep local output in sync with
+the draft on Overleaf. <!-- PLACEHOLDER: link your "page of examples" from the CV -->
+:::
+::: {}
+#### Field experiments with KoboToolbox
+How I built a household survey plus a lab-in-the-field experiment (3 randomized
+games × 60 rounds) in KoboToolbox, with paper backups to catch entry errors, and
+prototyped it first in Google Sheets.
+<!-- PLACEHOLDER: link README-ODK or a write-up -->
+:::
+:::
+
+<!-- PLACEHOLDER — Templates (delete these comment markers to publish)
+## Templates
+
+::: {.entry}
+**CV template**
+
+A LaTeX CV template you can copy into Overleaf and fill in.
+
+[LaTeX · [Open the template](PASTE-REPOSITORY-LINK)]{.meta}
+:::
+-->
+
+## Finance
+
+::: {.entry #portfolio}
+**All Weather Antifragile Portfolio**
+
+My model portfolio: 90% built on the All Weather idea of balancing risk across
+economic regimes (ESG equities, nominal and inflation-protected Treasuries,
+green bonds, gold, and commodities), and 10% in tail-risk hedges designed to
+pay off if that model breaks. Each of the 13 ETFs is listed with its risk
+weight, portfolio weight, and the conditions it performs well and poorly in.
+
+[Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
+
+To replicate it, use the **Portfolio Allocation Model** template: enter your
+balance, cash, and current shares, and it shows how far each ETF sits from its
+target and how many shares to buy or trim to rebalance. Share prices update
+live from Google Finance. You can also swap in different funds.
+
+[Template · Google Sheets · [Open the template](https://grantxstorer.com/portfolio) · [Download the template (PDF)](files/portfolio-allocation-model-template.pdf)]{.meta}
+
+[This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
+:::
+
+<!-- PLACEHOLDER — Budget template (delete these comment markers to publish)
+::: {.entry}
+**Budget template**
+
+DESCRIBE THE BUDGET TEMPLATE HERE.
+
+[Google Sheets · [Open the template](PASTE-GOOGLE-DRIVE-LINK)]{.meta}
+:::
+-->
+
+## Spreadsheet tools
+
+These live on the [Projects](../projects/index.qmd) page:
+
+- [Economic Indicators Dashboard](../projects/index.qmd#economics-dashboard)
+- [N1 Personal Analysis dataset](../projects/index.qmd#n1-personal-analysis)
+<!-- PLACEHOLDER: - [Billing Database](../projects/index.qmd#billing-database) -->
+
+<!-- PLACEHOLDER — Book recommendations (delete these comment markers to publish)
+## Book recommendations
+
+- *TITLE* by AUTHOR: one line on why it's worth reading.
+- *TITLE* by AUTHOR: one line on why it's worth reading.
+-->

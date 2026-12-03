@@ -9,13 +9,29 @@ title: "Research"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-My work studies how smallholder coffee producers engage with markets,
-cooperatives, and complementary livelihoods, mostly in Chiapas, Mexico.
-I use lab-in-the-field experiments, original household surveys, and
-satellite imagery.
+## Research statement
+
+<!-- DRAFT: a general research statement written from your papers, thesis, and
+fieldwork, standing in for the CEGA cover letter. Rewrite it in your own words. -->
+
+I study how smallholder farmers in Latin America make a living from coffee, one
+of the world's most traded and most price-volatile crops. Coffee income arrives
+in a single harvest, prices swing from year to year, and the months before the
+next harvest are often the hungriest of the year. My research asks how farmers
+manage that risk: why they sometimes sell outside the cooperatives built to get
+them better prices, and whether a second source of income, such as beekeeping,
+softens the lean season.
+
+I answer these questions with lab-in-the-field experiments, original household
+surveys, and satellite data, designed with partners on the ground such as the
+Capeltic cooperative in Chiapas, Mexico. My aim is research that holds up
+academically and is useful to the cooperatives, organizations, and policymakers
+who work with coffee-growing communities.
 
 ## Published
 
@@ -26,7 +42,7 @@ With Stephen Pitts and Chris M. Boyd
 
 [*Agricultural Economics*, 2025 · [Journal version](https://doi.org/10.1111/agec.70051) · [Replication package](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
 
-<!-- TODO: 2–3 sentence plain-language abstract -->
+<!-- PLACEHOLDER: paste the official abstract here (it shows on the site once these comment markers are deleted) -->
 
 [coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}
 :::
@@ -50,7 +66,9 @@ With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
 
 MS thesis, University of San Francisco · Accepted with honors
 
-[2023 · [PDF (USF Repository)](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)]{.meta}
+[2023 · [USF Repository](https://repository.usfca.edu/thes/1488/) · [PDF](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)]{.meta}
+
+<!-- PLACEHOLDER: paste the official thesis abstract here (it shows on the site once these comment markers are deleted) -->
 :::
 
 ## Presentations
@@ -83,7 +101,7 @@ using Landsat 5 imagery from 2015–2016 to compare deforestation and degradatio
 on coffee farms affected by coffee leaf rust in the Chiapas highlands. I used
 Spectral Mixture Analysis to build a Normalized Difference Fraction Index (NDFI)
 and compared it with changes in NDVI.
-<!-- TODO: link the GEE script or a write-up; the current link requires a Google sign-in -->
+<!-- PLACEHOLDER: link the GEE script or a write-up; the current link requires a Google sign-in -->
 
 ## Research assistance
 

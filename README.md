@@ -13,10 +13,10 @@ Edit the file, commit, and the site rebuilds and publishes itself in about
 | **Research** | [`research/index.qmd`](research/index.qmd) | `research/files/` |
 | **Teaching** | [`teaching/index.qmd`](teaching/index.qmd) | `teaching/files/` |
 | **Projects** | [`projects/index.qmd`](projects/index.qmd) | [`projects/files/`](projects/files) |
-| **Tutorials** | [`tutorials/index.qmd`](tutorials/index.qmd) | `tutorials/files/` |
-| **Writing** | [`writing/index.qmd`](writing/index.qmd) | [`writing/files/`](writing/files) |
+| **Writing** (books + blog) | [`writing/index.qmd`](writing/index.qmd) | [`writing/files/`](writing/files) |
 | ↳ **Blog** (archive page) | [`writing/blog/index.qmd`](writing/blog/index.qmd) | |
 | ↳ each old blog post | `writing/blog/posts/<post-name>/index.qmd` | same folder as the post |
+| **Resources** (tutorials, templates, finance) | [`resources/index.qmd`](resources/index.qmd) | [`resources/files/`](resources/files) |
 | **CV** | [`cv/index.qmd`](cv/index.qmd) | `cv/files/` |
 
 ```
@@ -27,14 +27,16 @@ gxstorer.github.io/
 ├── teaching/index.qmd
 ├── projects/
 │   ├── index.qmd
-│   └── files/              Portfolio PDF
-├── tutorials/index.qmd
+│   └── files/
 ├── writing/
 │   ├── index.qmd           Writing landing page
 │   ├── files/              Book draft PDF
 │   └── blog/
 │       ├── index.qmd       Blog archive page
 │       └── posts/          91 old posts
+├── resources/
+│   ├── index.qmd           Tutorials, templates, finance tools
+│   └── files/              Portfolio PDFs
 ├── cv/index.qmd
 │
 ├── _quarto.yml             Menu, footer, site title
@@ -70,6 +72,11 @@ to the `navbar` list in `_quarto.yml`.
 
 Lines starting with `:::` are layout boxes (cards, entries). Leave them in
 matching pairs and edit the text between them.
+
+**Hidden placeholders.** Spots for things you haven't added yet are wrapped in
+comment markers (`<!--` and `-->`) and start with the word `PLACEHOLDER`, so
+they don't show on the site. To publish one, delete the two markers and replace
+the capitalized text and `PASTE-...-LINK` with the real details.
 
 ## If something goes wrong
 

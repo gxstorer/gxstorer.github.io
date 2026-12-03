@@ -9,15 +9,19 @@ title: "Writing"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-Longer-form work in progress, plus the archive of my old blog.
+Books in progress, plus the archive of my old blog.
+
+## Books
 
 ::: {.entry}
 **(Book Draft) The Value of Your Life**\
 Everything You Need to Know About Managing Your Money and How to Start Investing\
-[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
+[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf) · [Supplemental material](https://drive.google.com/drive/folders/1d3Dky_QrP8Jj1NnhCNnLHIuxWH1_F0bu?usp=sharing)]{.meta}
 
 \
 
@@ -42,11 +46,35 @@ This book has four parts:\
 2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
 3. *The Value of Potential* (Perpetual Value Theory)
 4. *The Value of Care* (responsible investing, community development banking, making an impact)
+
+Part III grows out of *Perpetual Value Theory*, a framework I developed on my
+blog in 2018–2019 for structuring savings so that money keeps producing value,
+for you and for causes you care about, indefinitely. It includes tiered savings
+accounts, a nonprofit version, and a one-year experiment on my own finances.
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Related posts (13)
+| Date | Post |
+|---|---|
+| Aug 2018 | [Perpetual Value Theory: Introduction](blog/posts/perpetual-funding-theory-introduction/index.qmd) |
+| Aug 2018 | [Perpetual Value Theory: Concept Demonstration](blog/posts/perpetual-funding-theory-concept-demonstration/index.qmd) |
+| Sep 2018 | [Perpetual Value Theory: The Life Cycle of Money](blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.qmd) |
+| Sep 2018 | [Methods of Perpetual Value Investing](blog/posts/methods-of-perpetual-value-investing/index.qmd) |
+| Sep 2018 | [Perpetual Value vs. Conventional Investing](blog/posts/perpetual-funding-vs-conventional-investing/index.qmd) |
+| Sep 2018 | [Running Start Fund Part 1: Introduction](blog/posts/running-start-fund-part-1-introduction/index.qmd) |
+| Sep 2018 | [Running Start Fund Part 2: Concept Demo](blog/posts/running-start-fund-part-2-concept-demo/index.qmd) |
+| Sep 2018 | [Microfoundations](blog/posts/microfoundations/index.qmd) |
+| Oct 2018 | [Perpetual Value for Nonprofits](blog/posts/perpetual-value-for-nonprofits/index.qmd) |
+| Oct 2018 | [The Impact Community Fund: A Concept for Sustainable Giving](blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.qmd) |
+| Jan 2019 | [How To Be Lazy & Save The World: With Microfoundations](blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.qmd) |
+| Apr 2019 | [Microfoundations in Action](blog/posts/microfoundations-in-action/index.qmd) |
+| Jul 2019 | [First Shoes, Then Financial Independence: Perpetual Value Year 1 Results](blog/posts/perpetual-value-year-1-results/index.qmd) |
+:::
 :::
 
 ::: {.entry}
 **(Textbook) Knowledge Logging: Economics**\
-[Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
+[Draft in progress · about 32,000 words · [Read the draft](https://drive.google.com/file/d/1jZ_FIkKKQr5qClsR3ypEE2fM7TQsZSjs/view?usp=sharing)]{.meta}
 
 \
 
@@ -59,6 +87,17 @@ Covers utility and opportunity cost; comparative advantage; supply, demand, and
 elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
 quotas; and costs of production through the Cobb-Douglas production function.
 :::
+
+<!-- PLACEHOLDER — Coffee Economics textbook (delete these comment markers to publish)
+::: {.entry}
+**(Textbook) Coffee Economics**\
+[In progress · [Read the draft](PASTE-GOOGLE-DRIVE-LINK)]{.meta}
+
+DESCRIBE THE TEXTBOOK HERE: who it's for and what it covers.
+:::
+-->
+
+## Blog
 
 ::: {.entry}
 **The Value of Your Life Blog**\

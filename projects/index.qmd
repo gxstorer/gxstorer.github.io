@@ -9,71 +9,53 @@ title: "Projects"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-Side projects where I apply economics, accounting, and a lot of spreadsheets
-to everyday questions.
+Apps, dashboards, and databases I've built, mostly to answer economic questions
+with my own data. My books are on the [Writing](../writing/index.qmd) page, and
+templates and tutorials are under [Resources](../resources/index.qmd).
 
-## Personal finance
+## Apps
 
-::: {.entry}
-**Perpetual Value Theory**
+::: {.entry #n1-personal-analysis}
+**N1 Personal Analysis**
 
-A framework I developed for structuring savings so that money keeps producing
-value, for you and for causes you care about, indefinitely. It includes tiered
-savings accounts, a nonprofit version, and a one-year experiment on my own
-finances.
+An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
+data with self-rated mood, energy, and productivity scores, to see what actually
+moves the needle. The public dataset goes beyond summaries: pick a condition
+(say, coffee at or under 40 g, or a workout day) and see how every other metric
+shifts on those days, how often good and bad days occur, and how each metric
+is distributed. A companion iOS app is in progress.
 
-Perpetual Value Theory is now Part III of my book,
-[*The Value of Your Life*](../writing/index.qmd).
+[June 2021 – March 2025 · 1,392 tracked days · [Explore the dataset](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)]{.meta}
+<!-- PLACEHOLDER: add " · [App Store](PASTE-APP-STORE-LINK)" inside the brackets above when the app launches -->
 
-[2018–2019 · framework and self-experiment]{.meta}
+[Medication, body measurements, location, and personal notes were removed before publishing.]{.meta}
 
 ::: {.callout-note collapse="true" appearance="minimal"}
-## Related posts (13)
+## Related posts (1)
 | Date | Post |
 |---|---|
-| Aug 2018 | [Perpetual Value Theory: Introduction](../writing/blog/posts/perpetual-funding-theory-introduction/index.qmd) |
-| Aug 2018 | [Perpetual Value Theory: Concept Demonstration](../writing/blog/posts/perpetual-funding-theory-concept-demonstration/index.qmd) |
-| Sep 2018 | [Perpetual Value Theory: The Life Cycle of Money](../writing/blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.qmd) |
-| Sep 2018 | [Methods of Perpetual Value Investing](../writing/blog/posts/methods-of-perpetual-value-investing/index.qmd) |
-| Sep 2018 | [Perpetual Value vs. Conventional Investing](../writing/blog/posts/perpetual-funding-vs-conventional-investing/index.qmd) |
-| Sep 2018 | [Running Start Fund Part 1: Introduction](../writing/blog/posts/running-start-fund-part-1-introduction/index.qmd) |
-| Sep 2018 | [Running Start Fund Part 2: Concept Demo](../writing/blog/posts/running-start-fund-part-2-concept-demo/index.qmd) |
-| Sep 2018 | [Microfoundations](../writing/blog/posts/microfoundations/index.qmd) |
-| Oct 2018 | [Perpetual Value for Nonprofits](../writing/blog/posts/perpetual-value-for-nonprofits/index.qmd) |
-| Oct 2018 | [The Impact Community Fund: A Concept for Sustainable Giving](../writing/blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.qmd) |
-| Jan 2019 | [How To Be Lazy & Save The World: With Microfoundations](../writing/blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.qmd) |
-| Apr 2019 | [Microfoundations in Action](../writing/blog/posts/microfoundations-in-action/index.qmd) |
-| Jul 2019 | [First Shoes, Then Financial Independence: Perpetual Value Year 1 Results](../writing/blog/posts/perpetual-value-year-1-results/index.qmd) |
+| Aug 2015 | [Sleep: Quantified](../writing/blog/posts/sleep-quantified/index.qmd) |
 :::
 :::
 
-::: {.entry}
-**All Weather Antifragile Portfolio**
+<!-- PLACEHOLDER — Coffee World (delete these comment markers to publish)
+::: {.entry #coffee-world}
+**Coffee World: Microeconomics Simulation**
 
-My model portfolio: 90% built on the All Weather idea of balancing risk across
-economic regimes (ESG equities, nominal and inflation-protected Treasuries,
-green bonds, gold, and commodities), and 10% in tail-risk hedges designed to
-pay off if that model breaks. Each of the 13 ETFs is listed with its risk
-weight, portfolio weight, and the conditions it performs well and poorly in.
+DESCRIBE THE APP HERE: what students do in it and which microeconomics ideas it teaches.
 
-[Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
-
-To replicate it, use the **Portfolio Allocation Model** template: enter your
-balance, cash, and current shares, and it shows how far each ETF sits from its
-target and how many shares to buy or trim to rebalance. Share prices update
-live from Google Finance. You can also swap in different funds.
-
-[Template · Google Sheets · [Open the template](https://grantxstorer.com/portfolio) · [Download the template (PDF)](files/portfolio-allocation-model-template.pdf)]{.meta}
-
-[This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
+[iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta}
 :::
+-->
 
-## Macroeconomic analysis
+## Data and dashboards
 
-::: {.entry}
+::: {.entry #economics-dashboard}
 **Economic Indicators Dashboard**
 
 Is the median US household holding its standard of living together with second
@@ -85,30 +67,17 @@ pulled from public data series such as FRED and scored as supporting or
 countering the hypothesis.
 
 [Ongoing · Google Sheets · public data]{.meta}
-<!-- LINK PENDING: set sheet sharing to Viewer, then add
-[Open the dashboard](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing) -->
+<!-- PLACEHOLDER: once the sheet's sharing is set to Viewer, replace the line above with:
+[Ongoing · Google Sheets · public data · [Open the dashboard](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)]{.meta}
+-->
 :::
 
-## Personal health analysis
+<!-- PLACEHOLDER — Billing Database (delete these comment markers to publish)
+::: {.entry #billing-database}
+**Billing Database**
 
-::: {.entry}
-**Life Database**
+DESCRIBE THE DATABASE HERE. Use a version with no employer or client data.
 
-An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
-data with self-rated mood, energy, and productivity scores, to see what actually
-moves the needle. The public edition goes beyond summaries: pick a condition
-(say, coffee at or under 40 g, or a workout day) and see how every other metric
-shifts on those days, how often good and bad days occur, and how each metric
-is distributed. A companion iOS app is in progress.
-
-[June 2021 – March 2025 · 1,392 tracked days · [Explore the dataset](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)]{.meta}
-
-[Medication, body measurements, location, and personal notes were removed before publishing.]{.meta}
-
-::: {.callout-note collapse="true" appearance="minimal"}
-## Related posts (1)
-| Date | Post |
-|---|---|
-| Aug 2015 | [Sleep: Quantified](../writing/blog/posts/sleep-quantified/index.qmd) |
+[Google Sheets · [Open the database](PASTE-GOOGLE-DRIVE-LINK)]{.meta}
 :::
-:::
+-->

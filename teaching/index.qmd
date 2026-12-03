@@ -9,18 +9,25 @@ title: "Teaching"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-## Seattle Pacific University
+## Adjunct Professor · Seattle Pacific University
 
 **Adjunct Professor of Economics**, 2025–present
 
 - **ECN 2101: Principles of Microeconomics**, Autumn 2025
 
-<!-- TODO: add syllabus or course materials if you want to share them -->
+<!-- PLACEHOLDER — course materials (delete these comment markers to publish any line)
+- Class simulation: [Coffee World](../projects/index.qmd#coffee-world)
+- [Syllabus (PDF)](files/ECN2101-syllabus.pdf)
+- [Class slides](PASTE-LINK)
+- [Class experiments](PASTE-LINK)
+-->
 
-## University of San Francisco
+## Teaching Assistant · University of San Francisco
 
 **Graduate Teaching Assistant**, Department of Economics, 2022–2023
 
@@ -29,7 +36,28 @@ title: "Teaching"
 
 Recipient of the department's **Outstanding Teaching Assistant Award** (2023).
 
+## Tutor · Superprof
+
+<!-- PLACEHOLDER — tutoring (delete these comment markers to publish)
+DESCRIBE WHAT YOU TUTOR (subjects and levels) HERE.
+
+- [Figures](PASTE-LINK): DESCRIBE.
+- [Quizzes](PASTE-LINK): DESCRIBE.
+-->
+
+Private tutoring through Superprof.
+
+## Personal training
+
+**NSCA-Certified Personal Trainer (NSCA-CPT)**
+
+<!-- PLACEHOLDER — personal training details and certificate (delete these comment markers to publish)
+DESCRIBE YOUR TRAINING APPROACH OR SERVICES HERE.
+
+[Certificate (PDF)](files/NSCA-certificate.pdf)
+-->
+
 ## Teaching resources
 
-My [tutorials](../tutorials/index.qmd) on LaTeX, Stata, and research design grew out of
+My [tutorials](../resources/index.qmd) on LaTeX, Stata, and research design grew out of
 helping students and colleagues set up their first empirical projects.

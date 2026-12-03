@@ -23,10 +23,10 @@ website:
         text: Teaching
       - href: projects/index.qmd
         text: Projects
-      - href: tutorials/index.qmd
-        text: Tutorials
       - href: writing/index.qmd
         text: Writing
+      - href: resources/index.qmd
+        text: Resources
       - href: cv/index.qmd
         text: CV
     right:

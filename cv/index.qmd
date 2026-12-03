@@ -12,7 +12,7 @@ title: "Curriculum Vitae"
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-<!-- TODO: export your Overleaf CV as PDF to files/Storer_CV.pdf, then uncomment: -->
+<!-- PLACEHOLDER: export CV_2026.tex from Overleaf as a PDF, upload it to cv/files/ as Storer_CV.pdf, then delete the comment markers below -->
 <!-- [Download PDF](files/Storer_CV.pdf){.btn .btn-outline-primary} -->
 
 Economics researcher with an accounting background. I use Stata, R, and GIS
