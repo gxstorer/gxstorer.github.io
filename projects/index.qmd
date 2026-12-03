@@ -25,7 +25,11 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ## Apps
 
 ::: {.entry #n1-personal-analysis}
-**N1 Personal Analysis**
+**N1 Personal Analysis** \
+
+![](files/AppIcon.png) 
+
+\
 
 An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
 data with self-rated mood, energy, and productivity scores, to see what actually
@@ -50,6 +54,8 @@ is distributed. A companion iOS app is in progress.
 
 ::: {.entry #coffee-world}
 **Coffee World: Microeconomics Simulation** \
+
+![](files/IMG_2991.jpeg)
 
 Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interative classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played solo or multiplayer modes. \
 
