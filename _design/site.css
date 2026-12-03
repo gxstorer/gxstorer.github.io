@@ -126,7 +126,18 @@ main h2 .anchorjs-link { display: none; }
    [Books](#books) [Blog](#blog)
    :::                                   */
 .hero-links > p, .jump > p { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
-.hero-links { margin-top: 1.4rem; }
+.hero-links { margin-top: 1.1rem; }
+
+/* Contact row in the home hero: plain icon + text links, so they read as
+   "how to reach me" rather than as more navigation buttons. */
+.hero-contact { margin-top: 1.3rem; }
+.hero-contact > p { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: 0; }
+.hero-contact a {
+  display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap;
+  font-size: .9rem; color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent;
+}
+.hero-contact a .bi { color: var(--accent); font-size: 1.05em; }
+.hero-contact a:hover, .hero-contact a:focus-visible { color: var(--accent); border-bottom-color: currentColor; }
 .jump { margin: .5rem 0 1.5rem; }
 .hero-links a, .jump a {
   display: inline-block; white-space: nowrap;

@@ -16,7 +16,7 @@ page-layout: full
 ::: {.hero}
 ::: {.hero-text}
 ::: {.hats}
-[Economist]{.hat} [Author]{.hat} [Professor]{.hat} [App builder]{.hat} [Spreadsheet builder]{.hat} [Accountant]{.hat}
+[Economist]{.hat} [Accountant]{.hat} [Financial planner]{.hat} [Author]{.hat} [Professor]{.hat} [App builder]{.hat} [Excel pro]{.hat}
 :::
 
 ```{=html}
@@ -27,12 +27,20 @@ page-layout: full
 [I study how coffee farmers in Latin America manage risk. I also write books,
 build apps and spreadsheets, and share templates that make economics easier to use.]{.hero-lede}
 
+<!-- Contact row: icon + text links. []{.bi .bi-NAME} is an icon from icons.getbootstrap.com -->
+::: {.hero-contact}
+[[]{.bi .bi-envelope} gxstorer@gmail.com](mailto:gxstorer@gmail.com)
+[[]{.bi .bi-linkedin} LinkedIn](https://www.linkedin.com/in/gxstorer/)
+[[]{.bi .bi-mortarboard} Google Scholar](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
+[[]{.bi .bi-github} GitHub](https://github.com/gxstorer)
+[[]{.bi .bi-file-earmark-text} CV](cv/index.qmd)
+:::
+
+<!-- Offerings row: pill buttons to the things only you make -->
 ::: {.hero-links}
-[See my work ↓](#featured){.primary}
+[Read my book](writing/value-of-your-life/index.qmd){.primary}
+[Use my spreadsheets](sheets/index.qmd)
 [Start a research project](start-research/index.qmd)
-[CV](cv/index.qmd)
-[Google Scholar](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
-[GitHub](https://github.com/gxstorer)
 :::
 :::
 
