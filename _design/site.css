@@ -68,10 +68,25 @@ main h2 .anchorjs-link { display: none; }
 .entry { padding: 1.2rem 0 1.3rem; border-bottom: 1px solid var(--line); }
 .entry:last-child { border-bottom: none; }
 .entry p { margin-bottom: .4rem; }
-.entry > p:first-child > strong:first-child {
+.entry > p:first-child > strong:first-child, .entry > p:first-child > .app-icon + strong {
   font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.3rem; line-height: 1.25;
   letter-spacing: -.01em; color: var(--heading);
 }
+.entry { display: flow-root; } /* keeps a floated screenshot inside its entry */
+
+/* App images. In an entry:
+   ![](files/icon.png){.app-icon} **App name**    small rounded icon beside the title
+   ![](files/screenshot.jpeg){.app-shot}          phone-sized screenshot beside the text */
+.entry > p:first-child:has(> .app-icon) { display: flex; align-items: center; gap: .85rem; }
+img.app-icon {
+  width: 60px; height: 60px; flex: none; border-radius: 22%;
+  box-shadow: 0 0 0 1px var(--line), 0 4px 10px rgba(0, 0, 0, .12);
+}
+img.app-shot {
+  float: right; width: 210px; margin: .3rem 0 1rem 1.6rem;
+  border-radius: 22px; border: 1px solid var(--line); box-shadow: 0 10px 24px rgba(0, 0, 0, .14);
+}
+.entry p:has(> img.app-shot) { margin: 0; }
 
 /* ---------- card grid: real cards, whole card clickable ---------- */
 .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
@@ -318,6 +333,7 @@ main :not(pre) > code:not(.sourceCode) {
   .step::before { font-size: 1.9rem; }
   .step > :nth-child(n+2) { grid-column: 2; }
   .book { grid-template-columns: 92px minmax(0, 1fr); gap: .5rem 1rem; }
+  img.app-shot { float: none; display: block; width: 180px; margin: .4rem 0 1rem; }
   /* on phones the cover sits beside the chips and title; the text runs full width below */
   .book > :not(.cover), .book > :not(.cover) > section { display: contents; }
   .book > .cover { grid-row: 1 / span 2; }

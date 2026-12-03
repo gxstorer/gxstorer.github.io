@@ -9,6 +9,9 @@ title: "Apps & Sheets"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Images: put {.app-icon} after an app icon to show it small beside the
+    title, or {.app-shot} after a phone screenshot to show it phone-sized
+    beside the text. Without one of these, an image shows at full size.
   • Hidden placeholders start with the word PLACEHOLDER. To publish one,
     delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
@@ -25,11 +28,7 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ## Apps
 
 ::: {.entry #n1-personal-analysis}
-**N1 Personal Analysis** \
-
-![](files/AppIcon.png) 
-
-\
+![](files/AppIcon.png){.app-icon fig-alt="N1 app icon: a white line chart on a blue background"} **N1 Personal Analysis**
 
 An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
 data with self-rated mood, energy, and productivity scores, to see what actually
@@ -53,20 +52,20 @@ is distributed. A companion iOS app is in progress.
 
 
 ::: {.entry #coffee-world}
-**Coffee World: Microeconomics Simulation** \
+**Coffee World: Microeconomics Simulation**
 
-![](files/IMG_2991.jpeg)
+![](files/IMG_2991.jpeg){.app-shot fig-alt="Coffee World setup screen: a round calendar where rounds cover gains from trade, supply and demand, shifts versus movements, elasticity, and price controls"}
 
-Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interative classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played solo or multiplayer modes. \
+Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interactive classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played in solo or multiplayer modes.
 
-Each round, teams are introduced to industry-level shocks as well as individual-level shocks that alter the costs of production, or the available price ranges, and are then tasked with negotiating with teams from the connected sectors on price and quantity, while facing competition from teams within their sector for these deals. \
+Each round, teams are introduced to industry-level shocks as well as individual-level shocks that alter the costs of production, or the available price ranges, and are then tasked with negotiating with teams from the connected sectors on price and quantity, while facing competition from teams within their sector for these deals.
 
 Students get to step into the shoes of decision-makers in the coffee industry, and experience first-hand how market equilibrium is achieved, 
-and help conceptualize how things like marginal costs and breakeven points occur. \
+and help conceptualize how things like marginal costs and breakeven points occur.
 
-Current status: beta testing. \
-
-[iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta}
+[iOS · In beta testing]{.meta}
+<!-- PLACEHOLDER: when the app launches, change the line above to
+[iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta} -->
 :::
 
 
