@@ -1,0 +1,105 @@
+---
+title: "Spreadsheets"
+subtitle: "Excel and Google Sheets projects that answer real questions"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Each ::: {} box inside a ::: {.card-grid} is one card. Copy a whole card
+    (from its opening ::: {} to its closing :::) to add another.
+  • The #### line is the card's headline and link: write it as the question
+    the spreadsheet answers.
+  • [Word]{.chip} makes a small label; add .draft or .live to color it.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+Live stock prices, statistical filters, a scorecard of public data, and a field
+experiment, all built in a spreadsheet. Open any of them, or make a copy and use
+it yourself.
+
+::: {.jump}
+[Finance tools](#finance) [Data analysis](#data-analysis) [Research](#research-sheets)
+:::
+
+## Finance tools {#finance}
+
+::: {.card-grid}
+::: {}
+[Live prices]{.chip} [Rebalancing]{.chip} [Free to copy]{.chip .live}
+
+#### [How many shares do I buy to get back on target?](https://grantxstorer.com/portfolio)
+**Portfolio Allocation Model.** Enter your balance, cash, and current shares.
+Share prices update live from Google Finance, and the sheet shows how far each
+of 13 ETFs sits from its target and how many shares to buy or trim. You can
+swap in your own funds.
+
+[The strategy behind it (PDF)](../resources/files/all-weather-antifragile-portfolio.pdf)
+· [Template (PDF)](../resources/files/portfolio-allocation-model-template.pdf)
+
+[My personal strategy, shared for educational purposes. Not investment advice.]{.meta}
+:::
+
+<!-- PLACEHOLDER — Budget template card (delete these comment markers to publish)
+::: {}
+[Budgeting]{.chip} [Free to copy]{.chip .live}
+
+#### [WRITE THE QUESTION YOUR BUDGET TEMPLATE ANSWERS](PASTE-GOOGLE-DRIVE-LINK)
+**Budget template.** DESCRIBE WHAT IT DOES.
+:::
+-->
+:::
+
+## Data analysis {#data-analysis}
+
+::: {.card-grid}
+::: {}
+[Conditional stats]{.chip} [Distributions]{.chip} [1,392 days]{.chip .live}
+
+#### [Do I really feel better on days with less coffee?](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)
+**N1 Personal Analysis.** Nearly four years of daily sleep, activity, and
+fitness data next to self-rated mood, energy, and productivity. Pick a
+condition, such as coffee at or under 40 g or a workout day, and see how every
+other metric shifts on those days.
+
+[More about the project](../projects/index.qmd#n1-personal-analysis)
+:::
+
+::: {}
+[Public data]{.chip} [Scorecard]{.chip} [Coming soon]{.chip .draft}
+
+#### Are households keeping up only by working more and borrowing?
+**Economic Indicators Dashboard.** Tests the question link by link: prices
+outrunning real income, producers capturing the gap, second jobs and
+buy-now-pay-later filling it, and tripwires that would signal a break. Each
+indicator comes from public series such as FRED and is scored for or against.
+<!-- PLACEHOLDER: once the sheet's sharing is set to Viewer, replace the #### line above with:
+#### [Are households keeping up only by working more and borrowing?](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)
+and change [Coming soon]{.chip .draft} to [Live]{.chip .live}
+-->
+:::
+:::
+
+## Research {#research-sheets}
+
+::: {.card-grid}
+::: {}
+[Experiment prototype]{.chip} [Game design]{.chip}
+
+#### [Can a field experiment run in a spreadsheet first?](../research/index.qmd#fieldwork)
+**Side-selling game prototype.** Before fielding a lab-in-the-field experiment
+with 275 coffee producers in Chiapas (three games of 60 rounds each), I built a
+working version of the whole experiment in Google Sheets to test the games
+before taking them to the field.
+:::
+
+<!-- PLACEHOLDER — Billing Database card (delete these comment markers to publish)
+::: {}
+[Database]{.chip}
+
+#### [WRITE THE QUESTION THE DATABASE ANSWERS](PASTE-GOOGLE-DRIVE-LINK)
+**Billing Database.** DESCRIBE IT HERE. Use a version with no employer or client data.
+:::
+-->
+:::

@@ -22,11 +22,11 @@ website:
       - href: teaching/index.qmd
         text: Teaching
       - href: projects/index.qmd
-        text: Projects
+        text: Apps & Sheets
       - href: writing/index.qmd
         text: Writing
       - href: resources/index.qmd
-        text: Resources
+        text: Tutorials
       - href: cv/index.qmd
         text: CV
     right:

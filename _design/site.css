@@ -85,6 +85,7 @@ main h2 .anchorjs-link { display: none; }
 .card-grid > *:has(h4 a:not(.anchorjs-link)):hover, .card-grid > *:has(h4 a:not(.anchorjs-link)):focus-within {
   transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
 }
+.card-grid > *:only-child { grid-column: 1 / -1; } /* a lone card fills the row */
 .card-grid h4 { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.15rem; line-height: 1.25; margin: 0 0 .45rem; }
 .card-grid h4 a { color: var(--heading); text-decoration: none; }
 .card-grid h4 a:not(.anchorjs-link)::after { content: ""; position: absolute; inset: 0; } /* stretches the link over the card */
@@ -124,16 +125,70 @@ main h2 .anchorjs-link { display: none; }
    ::: {.jump}
    [Books](#books) [Blog](#blog)
    :::                                   */
-.hero-links, .jump > p { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hero-links > p, .jump > p { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
 .hero-links { margin-top: 1.4rem; }
 .jump { margin: .5rem 0 1.5rem; }
 .hero-links a, .jump a {
+  display: inline-block; white-space: nowrap;
   font-family: "IBM Plex Mono", monospace; font-size: .8rem; text-decoration: none;
   padding: .4rem .85rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--surface);
 }
 .hero-links a:hover, .hero-links a:focus-visible, .jump a:hover, .jump a:focus-visible { border-color: var(--accent); color: var(--accent); }
-.hero-links a.primary { background: var(--heading); border-color: var(--heading); color: var(--bg); }
-.hero-links a.primary:hover, .hero-links a.primary:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.hero-links a.primary, .jump a.primary { background: var(--heading); border-color: var(--heading); color: var(--bg); }
+.hero-links a.primary:hover, .hero-links a.primary:focus-visible,
+.jump a.primary:hover, .jump a.primary:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+/* Extra links inside a clickable card stay clickable above the card's own link */
+.card-grid a:not(h4 a) { position: relative; z-index: 1; }
+.card-grid .chip { margin-bottom: .15rem; }
+
+/* "Start here" cards: ::: {.card-grid .paths} — the h4 reads like a visitor's question */
+.card-grid.paths h4 { font-size: 1.25rem; font-style: italic; letter-spacing: -.01em; }
+.card-grid.paths p { font-size: .9rem; }
+
+/* Hats row above the name on Home: ::: {.hats}  [Economist]{.hat} … ::: */
+.hats > p { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .4rem; }
+.hat {
+  font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .74rem; letter-spacing: .04em;
+  padding: .3rem .7rem; border-radius: 999px; background: var(--tag); color: var(--heading);
+}
+
+/* Numbered steps (Start a research project):
+   ::: {.steps}
+   ::: {.step}
+   ::: {}
+   ### Step title
+   Text and links
+   :::
+   ```code shown beside the text```
+   :::
+   :::                                   */
+.steps { counter-reset: step; margin-top: 1.5rem; }
+.step {
+  display: grid; grid-template-columns: 2.8rem minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 1rem 1.5rem; align-items: start; padding: 1.6rem 0; border-top: 1px solid var(--line);
+}
+.step::before {
+  counter-increment: step; content: counter(step);
+  font-family: "Archivo", sans-serif; font-weight: 800; font-size: 2.4rem; line-height: 1; color: var(--accent);
+}
+.step > * { min-width: 0; margin: 0; }
+.step h3 { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.35rem; line-height: 1.2; margin: 0 0 .5rem; color: var(--heading); }
+.step h3 .anchorjs-link { display: none; }
+.step p { font-size: .96rem; }
+.step .jump { margin: .6rem 0 0; }
+.step div.sourceCode, .step pre {
+  margin: 0; background: var(--surface) !important; border: 1px solid var(--line); border-radius: 6px;
+}
+.step pre { padding: .8rem .9rem; font-size: .74rem; line-height: 1.55; overflow-x: auto; }
+.step div.sourceCode pre { border: 0; }
+.step pre, .step pre code { color: var(--ink); }
+
+/* inline `code` uses the site palette in both themes */
+main :not(pre) > code:not(.sourceCode) {
+  background: var(--tag); color: var(--heading);
+  padding: .1rem .35rem; border-radius: 3px; font-size: .86em;
+}
 
 /* ---------- home ---------- */
 .hero {
@@ -183,6 +238,9 @@ main h2 .anchorjs-link { display: none; }
   .hero { margin-top: 1.2rem; }
   .hero-photo { max-width: 340px; }
   .photo-tag { left: .5rem; }
+  .step { grid-template-columns: 2.2rem minmax(0, 1fr); }
+  .step::before { font-size: 1.9rem; }
+  .step > :nth-child(n+2) { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }

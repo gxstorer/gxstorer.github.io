@@ -8,28 +8,31 @@ page-layout: full
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • [Word]{.chip} makes a small label; add .draft or .live to color it,
+    e.g. [Draft 3.0]{.chip .draft}  [Free]{.chip .live}
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
 ::: {.hero}
 ::: {.hero-text}
-[Applied development economist]{.eyebrow}
+::: {.hats}
+[Economist]{.hat} [Author]{.hat} [Professor]{.hat} [App builder]{.hat} [Spreadsheet builder]{.hat} [Accountant]{.hat}
+:::
 
 ```{=html}
 <h1 class="hero-name">Grant X. Storer</h1>
 ```
 
-[I study how smallholder coffee producers in Latin America sell their harvest,
-manage seasonal risk, and diversify their income, using field experiments and
-household surveys in Chiapas, Mexico.]{.hero-lede}
+<!-- DRAFT: a one-line summary of all your hats. Rewrite it in your own words. -->
+[I study how coffee farmers in Latin America manage risk. I also write books,
+build apps and spreadsheets, and share templates that make economics easier to use.]{.hero-lede}
 
 ::: {.hero-links}
-[Research](research/index.qmd){.primary}
+[See my work ↓](#featured){.primary}
+[Start a research project](start-research/index.qmd)
 [CV](cv/index.qmd)
 [Google Scholar](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
-[LinkedIn](https://www.linkedin.com/in/gxstorer/)
 [GitHub](https://github.com/gxstorer)
-[gxstorer@gmail.com](mailto:gxstorer@gmail.com)
 :::
 :::
 
@@ -41,6 +44,86 @@ household surveys in Chiapas, Mexico.]{.hero-lede}
 :::
 
 ::: {.home-body}
+
+::: {.stats}
+- **275** coffee households surveyed in Chiapas
+- **251** pages in my book draft
+- **1,392** days of self-tracked data
+- **91** blog posts, 2014–2022
+- **7** free tutorials and templates
+:::
+
+## What I'm working on {#featured}
+
+::: {.card-grid}
+::: {}
+[Research]{.chip} [Published 2025]{.chip .live}
+
+#### [Unpacking Side-Selling](research/index.qmd)
+Why coffee farmers sometimes sell outside the cooperative built to get them
+better prices. A lab-in-the-field experiment in *Agricultural Economics*.
+:::
+
+::: {}
+[Book]{.chip} [Draft 3.0]{.chip .draft}
+
+#### [The Value of Your Life](writing/index.qmd)
+A personal finance book about actually applying what you learn: investing,
+debt, budgeting, and giving.
+:::
+
+::: {}
+[Textbook]{.chip} [In progress]{.chip .draft}
+
+#### [Knowledge Logging: Economics](writing/index.qmd)
+A plain-language microeconomics textbook built around everyday choices, from
+the true price of college to choosing an iPhone.
+:::
+
+::: {}
+[Dataset + iOS app]{.chip} [App in progress]{.chip .draft}
+
+#### [N1 Personal Analysis](projects/index.qmd#n1-personal-analysis)
+Nearly four years of daily sleep, fitness, and mood data. Pick a condition
+and see how every other metric shifts.
+:::
+
+::: {}
+[Google Sheets]{.chip} [Free to copy]{.chip .live}
+
+#### [Spreadsheets that answer real questions](sheets/index.qmd)
+A portfolio rebalancer with live prices, a self-tracking dataset, an economic
+dashboard, and a field experiment prototyped in Sheets.
+:::
+
+::: {}
+[Template]{.chip} [Free]{.chip .live}
+
+#### [Research project template](start-research/index.qmd)
+Folders, a master do-file, and LaTeX presets that send Stata output straight
+into your paper. Start a project in one click.
+:::
+:::
+
+## Start here {#start-here}
+
+::: {.card-grid .paths}
+::: {}
+#### ["I heard you do cool things with spreadsheets."](sheets/index.qmd)
+Every Sheet in one place, with the question each one answers.
+:::
+
+::: {}
+#### ["I'm starting my first research project."](start-research/index.qmd)
+Six steps: folders, do-files, Stata to LaTeX, Overleaf, and a template.
+:::
+
+::: {}
+#### ["I want to get my money in order."](writing/index.qmd)
+Start with my book draft, then copy the portfolio model I use myself.
+:::
+:::
+
 ::: {.home-cols}
 ::: {}
 ## About
@@ -58,24 +141,6 @@ with [Stephen Pitts SJ](https://spittssj.github.io) and Chris Boyd.
 Outside research I build and write about personal finance, macroeconomic data,
 personal health analytics, and philosophy, and I publish
 [tutorials](resources/index.qmd) for researchers getting started with LaTeX and Stata.
-
-## Selected research
-
-::: {.entry}
-**Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
-
-With Stephen Pitts and Chris M. Boyd
-
-[*Agricultural Economics*, 2025 · [Paper](https://doi.org/10.1111/agec.70051) · [Replication](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
-:::
-
-::: {.entry}
-**Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
-
-With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
-
-[Under review]{.meta}
-:::
 
 [All research →](research/index.qmd)
 :::
@@ -122,35 +187,6 @@ Funding
 Year
 : 2022
 :::
-:::
-:::
-
-## Explore
-
-::: {.card-grid}
-::: {}
-#### [Research](research/index.qmd)
-Papers, thesis, fieldwork, and satellite imagery of coffee farms.
-:::
-::: {}
-#### [Teaching](teaching/index.qmd)
-Economics courses at SPU and USF, tutoring, and personal training.
-:::
-::: {}
-#### [Projects](projects/index.qmd)
-Apps, dashboards, and databases built from my own data.
-:::
-::: {}
-#### [Writing](writing/index.qmd)
-A personal finance book, an economics textbook, and my blog archive.
-:::
-::: {}
-#### [Resources](resources/index.qmd)
-Tutorials for Stata and LaTeX, templates, and finance tools.
-:::
-::: {}
-#### [CV](cv/index.qmd)
-Education, experience, honors, and presentations.
 :::
 :::
 :::

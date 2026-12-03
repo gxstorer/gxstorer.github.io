@@ -2,7 +2,7 @@
 aliases:
   - "/tutorials.html"
   - "/tutorials/"
-title: "Resources"
+title: "Tutorials & Templates"
 ---
 
 <!--
@@ -17,6 +17,19 @@ title: "Resources"
 
 Tutorials, templates, and tools I've built or rely on. Everything here is free
 to use and adapt.
+
+::: {.card-grid .paths}
+::: {}
+#### ["I'm starting my first research project."](../start-research/index.qmd)
+Start here: the six steps from an empty folder to a finished paper, using the
+tutorials below in order.
+:::
+
+::: {}
+#### ["I heard you do cool things with spreadsheets."](../sheets/index.qmd)
+Every Google Sheet I've built, with the question each one answers.
+:::
+:::
 
 ## Tutorials
 
@@ -106,11 +119,8 @@ DESCRIBE THE BUDGET TEMPLATE HERE.
 
 ## Spreadsheet tools
 
-These live on the [Projects](../projects/index.qmd) page:
-
-- [Economic Indicators Dashboard](../projects/index.qmd#economics-dashboard)
-- [N1 Personal Analysis dataset](../projects/index.qmd#n1-personal-analysis)
-<!-- PLACEHOLDER: - [Billing Database](../projects/index.qmd#billing-database) -->
+The portfolio model, the N1 dataset, the Economic Indicators Dashboard, and more
+are collected on the [Spreadsheets](../sheets/index.qmd) page.
 
 <!-- PLACEHOLDER — Book recommendations (delete these comment markers to publish)
 ## Book recommendations

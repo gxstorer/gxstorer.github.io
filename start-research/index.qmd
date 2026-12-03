@@ -1,0 +1,165 @@
+---
+title: "Start a research project"
+subtitle: "From an empty folder to a finished paper, in six steps"
+---
+
+<!--
+  HOW TO EDIT THIS PAGE
+  • Each ::: {.step} box is one numbered step. The numbers are added
+    automatically, so you can reorder or add steps freely.
+  • Inside a step: the first ::: {} box is the text and links; the code block
+    after it shows beside the text on wide screens.
+  • Hidden placeholders start with the word PLACEHOLDER. To publish one,
+    delete the comment markers at its start and end, then fill in the details.
+  • Commit your change and the site rebuilds itself in about 2 minutes.
+-->
+
+This is the workflow I used as a research assistant at the Inter-American
+Development Bank and in my own research. Stata writes every table and figure
+straight into the paper's folders, LaTeX lays out the paper, and Overleaf keeps
+co-authors on one version. When the data changes, you rerun the do-file and the
+paper updates. No more copying numbers by hand.
+
+::: {.jump}
+[Use the template on GitHub](https://github.com/gxstorer/project_template){.primary}
+[All tutorials](../resources/index.qmd)
+:::
+
+::: {.steps}
+
+::: {.step}
+::: {}
+### Organize your files
+
+Every project has the same layout: `data/` for raw data, working data, and
+code; `project/` for the paper's sections, tables, and figures; and `main.tex`
+to tie the paper together. Your code always knows where its output belongs.
+
+::: {.jump}
+[Project template](https://github.com/gxstorer/project_template)
+:::
+:::
+
+```text
+project_template/
+├── main.tex
+├── data/
+│   ├── original_data/
+│   ├── working_data/
+│   └── code/
+│       ├── do_file_template.do
+│       └── template_demo.do
+└── project/
+    ├── sections/
+    ├── tables/
+    └── figures/
+```
+:::
+
+::: {.step}
+::: {}
+### Clean your data with do-files
+
+Write every cleaning step in a do-file instead of clicking through menus, so
+anyone can rerun it from the raw data. The top of the do-file template sets
+each folder path once, so no other line has a hard-coded path.
+
+::: {.jump}
+[Do-file templates](https://github.com/gxstorer/STATA)
+[Stata data cleaning examples](https://github.com/gxstorer/examples/tree/main/STATA/Data%20Cleaning)
+:::
+:::
+
+```stata
+* Set Project Folder Paths
+global data_dir    "data\original_data\"
+global work_dir    "data\working_data\"
+global table_dir   "project\tables\"
+global figure_dir  "project\figures\"
+```
+:::
+
+::: {.step}
+::: {}
+### Send tables straight to the paper
+
+Regressions, summary statistics, and balance tables export as LaTeX files into
+`project/tables/`. Formats such as significance stars and decimal places are
+set once at the top, so every table matches.
+
+::: {.jump}
+[See the demo do-file](https://github.com/gxstorer/project_template/blob/main/project_template/data/code/template_demo.do)
+:::
+<!-- PLACEHOLDER: link your "page of examples" for Stata → LaTeX automation here -->
+:::
+
+```stata
+global stars  "star(* .10 ** .05 *** .01)"
+
+eststo clear
+eststo: reg dependent_var ///
+    independent_var control_var1
+esttab using "$table_dir\reg_prices", ///
+    $reg_format $reg_decimal
+```
+:::
+
+::: {.step}
+::: {}
+### Learn just enough LaTeX
+
+The paper is a set of short section files, and each table and figure is pulled
+in with one line. My tutorials change one command at a time, so you can see
+exactly what each one does.
+
+::: {.jump}
+[LaTeX tutorials](https://github.com/gxstorer/LaTeX-Tutorials)
+:::
+:::
+
+```latex
+\subfile{project/sections/5_results}
+
+\include{project/tables/table_balance}
+
+\includegraphics[width=1\textwidth]
+    {project/figures/graph_twoway.png}
+```
+:::
+
+::: {.step}
+::: {}
+### Write with co-authors
+
+Keep the Overleaf paper in sync with a GitHub repository, so the code and the
+paper live in one place and co-authors always edit the latest version.
+
+::: {.jump}
+[GitHub + Overleaf workflow](https://github.com/gxstorer/GitHub_Overleaf_Demonstration)
+:::
+:::
+
+```text
+do-file     →  project/tables/*.tex
+git push    →  GitHub repository
+Overleaf    ⇄  syncs with GitHub
+co-authors  →  edit in Overleaf
+```
+:::
+
+::: {.step}
+::: {}
+### Use the template
+
+On GitHub, click **Use this template** to start a new project with all of the
+above already set up. The `Instructions` folder has a step-by-step tutorial
+with screenshots.
+
+::: {.jump}
+[Use the template](https://github.com/gxstorer/project_template){.primary}
+[Tutorial (PDF)](https://github.com/gxstorer/project_template/blob/main/project_template/Instructions/Tutorial.pdf)
+:::
+:::
+:::
+
+:::

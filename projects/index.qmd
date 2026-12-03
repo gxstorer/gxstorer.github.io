@@ -1,7 +1,7 @@
 ---
 aliases:
   - "/projects.html"
-title: "Projects"
+title: "Apps & Sheets"
 ---
 
 <!--
@@ -16,7 +16,11 @@ title: "Projects"
 
 Apps, dashboards, and databases I've built, mostly to answer economic questions
 with my own data. My books are on the [Writing](../writing/index.qmd) page, and
-templates and tutorials are under [Resources](../resources/index.qmd).
+templates and tutorials are under [Tutorials](../resources/index.qmd).
+
+::: {.jump}
+[Every spreadsheet in one place →](../sheets/index.qmd){.primary}
+:::
 
 ## Apps
 

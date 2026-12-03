@@ -9,14 +9,16 @@ Edit the file, commit, and the site rebuilds and publishes itself in about
 
 | On the website | Edit this file | Its downloads go in |
 |---|---|---|
-| **Home** (bio, photo, "Now", field-site tag) | [`index.qmd`](index.qmd) | [`images/`](images) |
+| **Home** (hats, numbers, featured work, bio, "Now") | [`index.qmd`](index.qmd) | [`images/`](images) |
 | **Research** | [`research/index.qmd`](research/index.qmd) | `research/files/` |
 | **Teaching** | [`teaching/index.qmd`](teaching/index.qmd) | `teaching/files/` |
-| **Projects** | [`projects/index.qmd`](projects/index.qmd) | [`projects/files/`](projects/files) |
+| **Apps & Sheets** (menu) | [`projects/index.qmd`](projects/index.qmd) | [`projects/files/`](projects/files) |
+| **Spreadsheets** gallery (`/sheets`) | [`sheets/index.qmd`](sheets/index.qmd) | |
 | **Writing** (books + blog) | [`writing/index.qmd`](writing/index.qmd) | [`writing/files/`](writing/files) |
 | ↳ **Blog** (archive page) | [`writing/blog/index.qmd`](writing/blog/index.qmd) | |
 | ↳ each old blog post | `writing/blog/posts/<post-name>/index.qmd` | same folder as the post |
-| **Resources** (tutorials, templates, finance) | [`resources/index.qmd`](resources/index.qmd) | [`resources/files/`](resources/files) |
+| **Tutorials** (menu: tutorials, templates, finance) | [`resources/index.qmd`](resources/index.qmd) | [`resources/files/`](resources/files) |
+| **Start a research project** (`/start-research`) | [`start-research/index.qmd`](start-research/index.qmd) | |
 | **CV** | [`cv/index.qmd`](cv/index.qmd) | `cv/files/` |
 
 ```
@@ -37,6 +39,8 @@ gxstorer.github.io/
 ├── resources/
 │   ├── index.qmd           Tutorials, templates, finance tools
 │   └── files/              Portfolio PDFs
+├── sheets/index.qmd        Spreadsheet gallery
+├── start-research/index.qmd  Six-step research project guide
 ├── cv/index.qmd
 │
 ├── _quarto.yml             Menu, footer, site title
@@ -69,6 +73,9 @@ to the `navbar` list in `_quarto.yml`.
 | `## Heading` | a section heading |
 | `- item` | a bullet |
 | a blank line | a new paragraph |
+
+`[Draft 3.0]{.chip .draft}` makes a small colored label (`.live` is green,
+`.draft` is orange, plain `.chip` is gray).
 
 Lines starting with `:::` are layout boxes (cards, entries). Leave them in
 matching pairs and edit the text between them.
