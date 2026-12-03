@@ -77,6 +77,11 @@ to the `navbar` list in `_quarto.yml`.
 `[Draft 3.0]{.chip .draft}` makes a small colored label (`.live` is green,
 `.draft` is orange, plain `.chip` is gray).
 
+The cover of *The Value of Your Life* is made from the photo and words in
+`_design/covers/value-of-your-life.html`. To change the title or subtitle on
+it, edit that file and run `zsh _design/covers/render.sh` (needs Google Chrome);
+it rewrites `writing/value-of-your-life/cover.jpg` and `cover-banner.jpg`.
+
 Lines starting with `:::` are layout boxes (cards, entries). Leave them in
 matching pairs and edit the text between them.
 

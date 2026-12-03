@@ -1,0 +1,73 @@
+<!doctype html>
+<!--
+  COVER SOURCE for The Value of Your Life. Not part of the website itself
+  (Quarto skips folders that start with "_").
+
+  Change the words below, then re-render both images with render.sh in
+  this folder. It writes:
+    writing/value-of-your-life/cover.jpg         (book cover, 2:3)
+    writing/value-of-your-life/cover-banner.jpg  (wide banner for the home page, 16:9)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;500&display=block">
+<style>
+  :root { --paper: #f6f1ed; --jade: #4fd1b8; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: #15110f; }
+  .cover {
+    position: relative; overflow: hidden; color: var(--paper);
+    background: url("value-of-your-life-photo.jpg") no-repeat;
+    background-size: cover;
+  }
+  /* darken the storm clouds behind the words and the water behind the name */
+  .cover::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(14, 10, 8, .62) 0%, rgba(14, 10, 8, .28) 30%, rgba(14, 10, 8, 0) 44%),
+      linear-gradient(0deg, rgba(14, 10, 8, .55) 0%, rgba(14, 10, 8, 0) 18%);
+  }
+  .words, .author { position: relative; }
+  .title { font-family: "Archivo", sans-serif; font-weight: 800; line-height: .94; letter-spacing: -.025em; }
+  .rule { background: var(--jade); }
+  .subtitle { font-family: "Public Sans", sans-serif; font-weight: 400; line-height: 1.22; color: rgba(246, 241, 237, .92); }
+  .author { position: absolute; font-family: "IBM Plex Mono", monospace; font-weight: 500; text-transform: uppercase; letter-spacing: .18em; }
+
+  /* ---------- book cover, 1200 × 1800 ---------- */
+  .portrait { width: 1200px; height: 1800px; background-size: auto 1880px; background-position: 85% 0; }
+  .portrait .words { padding: 100px 96px 0; }
+  .portrait .title { font-size: 164px; }
+  .portrait .rule { width: 132px; height: 12px; margin: 42px 0 34px; }
+  .portrait .subtitle { font-size: 43px; white-space: nowrap; }
+  .portrait .author { left: 96px; bottom: 96px; font-size: 34px; }
+
+  /* ---------- home-page banner, 1600 × 900 ---------- */
+  .banner { width: 1600px; height: 900px; background-position: 0 78%; }
+  .banner::before {
+    background:
+      linear-gradient(90deg, rgba(14, 10, 8, .7) 0%, rgba(14, 10, 8, .35) 45%, rgba(14, 10, 8, 0) 70%),
+      linear-gradient(0deg, rgba(14, 10, 8, .45) 0%, rgba(14, 10, 8, 0) 22%);
+  }
+  .banner .words { padding: 96px 104px 0; }
+  .banner .title { font-size: 150px; }
+  .banner .rule { width: 112px; height: 11px; margin: 44px 0 36px; }
+  .banner .subtitle { font-size: 44px; max-width: 16em; }
+  .banner .author { left: 104px; bottom: 84px; font-size: 28px; }
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+  <div class="words">
+    <h1 class="title">The Value<br>of Your Life</h1>
+    <div class="rule"></div>
+    <p class="subtitle">How to Grow, Protect, and Give What You Earn</p>
+  </div>
+  <p class="author">Grant X. Storer</p>
+</div>
+<script>
+  document.getElementById("cover").classList.add(location.hash === "#banner" ? "banner" : "portrait");
+</script>
+</body>
+</html>

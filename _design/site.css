@@ -215,6 +215,10 @@ main h2 .anchorjs-link { display: none; }
   box-shadow: inset 0 -6px 0 rgba(0, 0, 0, .18);
 }
 .cover-band .cover-title { font-size: 1.55rem; max-width: 14ch; }
+/* a cover made from an image: ::: {.cover .cover-photo} then ![](cover.jpg) */
+.cover.cover-photo { position: relative; padding: 0; overflow: hidden; background: #15110f; }
+.cover-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cover-photo::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 6px 0 0 rgba(0, 0, 0, .22); pointer-events: none; }
 
 /* ---------- bookshelf (Writing page) ---------- */
 .shelf { display: grid; gap: 2.2rem; margin: 1.5rem 0 1rem; }

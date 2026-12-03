@@ -67,10 +67,7 @@ better prices. A lab-in-the-field experiment in *Agricultural Economics*.
 :::
 
 ::: {}
-::: {.cover-band .cover-espresso}
-[The Value of Your Life]{.cover-title}
-[Book · Draft 3.0 · 251 pages]{.cover-meta}
-:::
+![](writing/value-of-your-life/cover-banner.jpg){fig-alt="Book cover of The Value of Your Life by Grant X. Storer: a person paddles a small wooden boat across a choppy lake under storm clouds"}
 
 [Book]{.chip} [Draft 3.0]{.chip .draft}
 

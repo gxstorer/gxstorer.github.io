@@ -1,6 +1,6 @@
 ---
 title: "The Value of Your Life"
-subtitle: "Everything You Need to Know About Managing Your Money and How to Start Investing"
+subtitle: "How to Grow, Protect, and Give What You Earn"
 ---
 
 <!--
@@ -14,9 +14,8 @@ subtitle: "Everything You Need to Know About Managing Your Money and How to Star
 -->
 
 ::: {.book}
-::: {.cover .cover-espresso}
-[The Value of Your Life]{.cover-title}
-[Grant X. Storer · Draft 3.0]{.cover-meta}
+::: {.cover .cover-photo}
+![](cover.jpg){fig-alt="Book cover of The Value of Your Life by Grant X. Storer: a person paddles a small wooden boat across a choppy lake under storm clouds"}
 :::
 
 ::: {}

@@ -20,9 +20,8 @@ Books in progress, plus the archive of my old blog.
 
 ::: {.shelf}
 ::: {.book}
-::: {.cover .cover-espresso}
-[The Value of Your Life]{.cover-title}
-[Grant X. Storer · Draft 3.0]{.cover-meta}
+::: {.cover .cover-photo}
+![](value-of-your-life/cover.jpg){fig-alt="Book cover of The Value of Your Life by Grant X. Storer: a person paddles a small wooden boat across a choppy lake under storm clouds"}
 :::
 
 ::: {}
