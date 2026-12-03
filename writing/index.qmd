@@ -15,8 +15,8 @@ title: "Writing"
 Longer-form work in progress, plus the archive of my old blog.
 
 ::: {.entry}
-**The Value of Your Life**\
-Everything You Need to Know About Managing Your Money and How to Start Investing\
+**(Book Draft) The Value of Your Life**  \n
+Everything You Need to Know About Managing Your Money and How to Start Investing  \n
 [Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf)]{.meta}
 
 \
@@ -26,7 +26,7 @@ questions on how to manage your money? Do you wish when asking how do you possib
 escape living paycheck-to-paycheck that you got an answer more than just "Cut your
 credit cards up"? In this book, I set out to not be a Money 101 class that 
 explains the confusing financial jargon, but rather help you understand how to
-actually apply these concepts.\
+actually apply these concepts.  \n
 Managing your finances is overwhelming,
 and investing is intimidating; it is so much easier to spend until your bank 
 account starts getting friendly with the number 0. We know we're supposed to 
@@ -37,7 +37,7 @@ available to us. In the meantime, let me show you how a few small but critical c
 can already dramatically change the trajectory of your financial future. 
 
 
-This book has four parts: \
+This book has four parts:  \n
 1. *The Value of Growth* (compounding, the stock market, risk, investment strategies)
 2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
 3. *The Value of Potential* (Perpetual Value Theory)
@@ -45,7 +45,7 @@ This book has four parts: \
 :::
 
 ::: {.entry}
-**Knowledge Logging: Economics** \
+**(Textbook) Knowledge Logging: Economics**  \n
 [Draft in progress · about 32,000 words · [Read the draft](https://docs.google.com/document/d/1b7UdIobM3K8QLB3S5syKrrZJ6ppy83tKgmXbjopOWQE/edit?usp=sharing)]{.meta}
 
 \
@@ -53,7 +53,7 @@ This book has four parts: \
 A principles-of-microeconomics textbook I'm writing in plain language, built
 around everyday choices: the true price of college, choosing between iPhones,
 etc. It works through each idea in words,
-then in algebra and graphs, with worked calculations throughout.
+then in algebra and graphs, with worked calculations throughout.  \n
 
 Covers utility and opportunity cost; comparative advantage; supply, demand, and
 elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
@@ -61,9 +61,10 @@ quotas; and costs of production through the Cobb-Douglas production function.
 :::
 
 ::: {.entry}
-**The Value of Your Life Blog**
+**The Value of Your Life Blog**  \n
 [2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
 
+\
 
 Ninety-one posts from 2014 to 2022 on coffee and travel, personal finance
 experiments, effective giving, and philosophy.
