@@ -1,26 +1,30 @@
 /*-- scss:defaults --*/
-// Concept: shade-grown canopy greens, a ripe-cherry accent, export-sack stencil type.
-$body-bg: #f5f7f2;        // leaf-tinted paper
-$body-color: #1b211d;     // ink
-$primary: #b02a30;        // ripe coffee cherry
-$link-color: #8f1f25;
-$navbar-bg: #f5f7f2;
-$navbar-fg: #1f3d2b;
-$navbar-hl: #b02a30;
-$footer-bg: #f5f7f2;
-$border-color: #dbe2d8;
+// Concept: Espresso & Jade. Dark-roast browns for text and headlines,
+// a jade accent for links, and a mint highlighter stroke behind big headlines.
+$body-bg: #f6f5f3;        // unbleached paper
+$body-color: #1d1714;     // espresso ink
+$primary: #0f7b6c;        // jade
+$link-color: #0c6b5e;
+$navbar-bg: #f6f5f3;
+$navbar-fg: #2a1d17;
+$navbar-hl: #0f7b6c;
+$footer-bg: #f6f5f3;
+$border-color: #e4dfdb;
 $font-family-sans-serif: "Public Sans", "Helvetica Neue", Arial, sans-serif;
 $headings-font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
 $font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 
 /*-- scss:rules --*/
 :root {
-  --bg: #f5f7f2;
-  --surface: #ffffff;
-  --ink: #1b211d;
-  --muted: #5b6a5f;
-  --canopy: #1f3d2b;
-  --cherry: #b02a30;
-  --line: #dbe2d8;
-  --tag: #e8eee4;
+  --bg: #f6f5f3;          // page background
+  --surface: #ffffff;     // cards and boxes
+  --ink: #1d1714;         // body text
+  --muted: #6b605a;       // dates, labels, captions
+  --heading: #2a1d17;     // espresso headlines
+  --accent: #0c6b5e;      // jade: links, labels, active menu item
+  --line: #e4dfdb;        // rules and borders
+  --tag: #efebe8;         // tag and chip fill
+  --hl: #c8efe4;          // highlighter stroke behind headlines
+  --live: #cfeae2;        // "Live" / "Published" chip
+  --draft: #f7e2cf;       // "Draft" / "In progress" chip
 }
