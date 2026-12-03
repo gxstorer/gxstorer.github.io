@@ -47,15 +47,22 @@ is distributed. A companion iOS app is in progress.
 :::
 :::
 
-<!-- PLACEHOLDER — Coffee World (delete these comment markers to publish)
-::: {.entry #coffee-world}
-**Coffee World: Microeconomics Simulation**
 
-DESCRIBE THE APP HERE: what students do in it and which microeconomics ideas it teaches.
+::: {.entry #coffee-world}
+**Coffee World: Microeconomics Simulation** \
+
+Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interative classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played solo or multiplayer modes. \
+
+Each round, teams are introduced to industry-level shocks as well as individual-level shocks that alter the costs of production, or the available price ranges, and are then tasked with negotiating with teams from the connected sectors on price and quantity, while facing competition from teams within their sector for these deals. \
+
+Students get to step into the shoes of decision-makers in the coffee industry, and experience first-hand how market equilibrium is achieved, 
+and help conceptualize how things like marginal costs and breakeven points occur. \
+
+Current status: beta testing. \
 
 [iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta}
 :::
--->
+
 
 ## Data and dashboards
 
