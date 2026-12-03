@@ -182,6 +182,67 @@ main h2 .anchorjs-link { display: none; }
 }
 .step pre { padding: .8rem .9rem; font-size: .74rem; line-height: 1.55; overflow-x: auto; }
 .step div.sourceCode pre { border: 0; }
+/* A screenshot in a step spans the text and code columns */
+.step > .quarto-figure, .step > p:has(> img) { grid-column: 2 / -1; margin: 0; }
+.step img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.step figcaption, .shelf figcaption {
+  font-family: "IBM Plex Mono", monospace; font-size: .74rem; color: var(--muted); margin-top: .5rem; text-align: left;
+}
+
+/* ---------- book covers (pure CSS, no image files) ----------
+   ::: {.cover .cover-espresso}
+   [Book title]{.cover-title}
+   [Author · Draft 3]{.cover-meta}
+   :::
+   Colors: .cover-espresso, .cover-jade, .cover-roast.
+   Use .cover-band instead of .cover for a wide band at the top of a card. */
+.cover-espresso { background: #3a2a22; }
+.cover-jade { background: #0f6b5e; }
+.cover-roast { background: #8e3f19; }
+.cover, .cover-band { color: #f6f1ed; }
+.cover {
+  aspect-ratio: 2 / 3; padding: .85rem .8rem; border-radius: 2px 6px 6px 2px;
+  box-shadow: inset 6px 0 0 rgba(0, 0, 0, .22), 0 8px 18px rgba(0, 0, 0, .18);
+}
+.cover > p, .cover-band > p {
+  margin: 0; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: .6rem;
+  color: inherit; font-size: inherit;
+}
+.cover-title { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.12rem; line-height: 1.08; letter-spacing: -.01em; }
+.cover-meta { font-family: "IBM Plex Mono", monospace; font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.card-grid > * > .cover-band:first-child {
+  margin: -1.1rem -1.2rem .9rem; aspect-ratio: 16 / 9; padding: 1.1rem 1.2rem;
+  box-shadow: inset 0 -6px 0 rgba(0, 0, 0, .18);
+}
+.cover-band .cover-title { font-size: 1.55rem; max-width: 14ch; }
+
+/* ---------- bookshelf (Writing page) ---------- */
+.shelf { display: grid; gap: 2.2rem; margin: 1.5rem 0 1rem; }
+.book { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.book > * { min-width: 0; }
+.book h3 { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.4rem; line-height: 1.2; margin: .35rem 0 .5rem; }
+.book h3 a { color: var(--heading); text-decoration: none; }
+.book h3 a:hover, .book h3 a:focus-visible { color: var(--accent); }
+.book h3 .anchorjs-link { display: none; }
+.book .jump { margin: .7rem 0 0; }
+
+/* Four parts of a book as tiles:
+   ::: {.parts}
+   ::: {}
+   **Part title**
+   One line on what it covers
+   :::
+   :::                                   */
+.parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1.2rem 0 1.6rem; }
+.parts > * { border-top: 3px solid var(--accent); padding-top: .6rem; min-width: 0; }
+.parts p { margin: 0; font-size: .9rem; color: var(--muted); }
+.parts strong { display: block; font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1.25; color: var(--heading); margin-bottom: .2rem; }
+
+/* A lone card's picture is a wide band instead of a tall 16:9 block */
+.card-grid > *:only-child > p:first-child img { aspect-ratio: 21 / 8; }
+
+/* Screenshot in a card that should show its top-left corner: ![](x.jpg){.top-left} */
+.card-grid img.top-left { object-position: left top; }
 .step pre, .step pre code { color: var(--ink); }
 
 /* inline `code` uses the site palette in both themes */
@@ -241,6 +302,15 @@ main :not(pre) > code:not(.sourceCode) {
   .step { grid-template-columns: 2.2rem minmax(0, 1fr); }
   .step::before { font-size: 1.9rem; }
   .step > :nth-child(n+2) { grid-column: 2; }
+  .book { grid-template-columns: 92px minmax(0, 1fr); gap: .5rem 1rem; }
+  /* on phones the cover sits beside the chips and title; the text runs full width below */
+  .book > :not(.cover), .book > :not(.cover) > section { display: contents; }
+  .book > .cover { grid-row: 1 / span 2; }
+  .book > :not(.cover) > p:first-child, .book h3 { grid-column: 2; }
+  .book > :not(.cover) > :not(:first-child):not(section), .book section > :not(h3) { grid-column: 1 / -1; }
+  .cover { padding: .6rem .55rem; }
+  .cover-title { font-size: .82rem; }
+  .cover-meta { font-size: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }

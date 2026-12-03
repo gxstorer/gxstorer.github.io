@@ -16,95 +16,80 @@ title: "Writing"
 
 Books in progress, plus the archive of my old blog.
 
-## Books
+## Books {#books}
 
-::: {.entry}
-**(Book Draft) The Value of Your Life**\
-Everything You Need to Know About Managing Your Money and How to Start Investing\
-[Draft 3.0 · 251 pages · [Read the draft (PDF)](files/value-of-your-life-draft-3.pdf) · [Supplemental material](https://drive.google.com/drive/folders/1d3Dky_QrP8Jj1NnhCNnLHIuxWH1_F0bu?usp=sharing)]{.meta}
+::: {.shelf}
+::: {.book}
+::: {.cover .cover-espresso}
+[The Value of Your Life]{.cover-title}
+[Grant X. Storer · Draft 3.0]{.cover-meta}
+:::
 
-\
+::: {}
+[Personal finance]{.chip} [Draft 3.0]{.chip .draft} [251 pages]{.chip}
 
-Have you ever wished someone could sit down with you, and just answer all your
-questions on how to manage your money? Do you wish when asking how do you possibly
-escape living paycheck-to-paycheck that you got an answer more than just "Cut your
-credit cards up"? In this book, I set out to not be a Money 101 class that 
-explains the confusing financial jargon, but rather help you understand how to
-actually apply these concepts.\
-Managing your finances is overwhelming,
-and investing is intimidating; it is so much easier to spend until your bank 
-account starts getting friendly with the number 0. We know we're supposed to 
-invest for the future, but there is so much to learn and to manage that it's 
-hard to know where to even start. You're not alone, and you don't have to remain there
-either. Earning more money is always a great solution, but that's not always readily
-available to us. In the meantime, let me show you how a few small but critical changes
-can already dramatically change the trajectory of your financial future. 
+### [The Value of Your Life](value-of-your-life/index.qmd)
+Not another Money 101 class. A guide to actually applying what you learn about
+money, from budgeting and debt to investing and giving.
 
-
-This book has four parts:\
-1. *The Value of Growth* (compounding, the stock market, risk, investment strategies)
-2. *The Value of Resources* (debt, credit cards, budgeting, insurance)
-3. *The Value of Potential* (Perpetual Value Theory)
-4. *The Value of Care* (responsible investing, community development banking, making an impact)
-
-Part III grows out of *Perpetual Value Theory*, a framework I developed on my
-blog in 2018–2019 for structuring savings so that money keeps producing value,
-for you and for causes you care about, indefinitely. It includes tiered savings
-accounts, a nonprofit version, and a one-year experiment on my own finances.
-
-::: {.callout-note collapse="true" appearance="minimal"}
-## Related posts (13)
-| Date | Post |
-|---|---|
-| Aug 2018 | [Perpetual Value Theory: Introduction](blog/posts/perpetual-funding-theory-introduction/index.qmd) |
-| Aug 2018 | [Perpetual Value Theory: Concept Demonstration](blog/posts/perpetual-funding-theory-concept-demonstration/index.qmd) |
-| Sep 2018 | [Perpetual Value Theory: The Life Cycle of Money](blog/posts/perpetual-funding-theory-the-life-cycle-of-money/index.qmd) |
-| Sep 2018 | [Methods of Perpetual Value Investing](blog/posts/methods-of-perpetual-value-investing/index.qmd) |
-| Sep 2018 | [Perpetual Value vs. Conventional Investing](blog/posts/perpetual-funding-vs-conventional-investing/index.qmd) |
-| Sep 2018 | [Running Start Fund Part 1: Introduction](blog/posts/running-start-fund-part-1-introduction/index.qmd) |
-| Sep 2018 | [Running Start Fund Part 2: Concept Demo](blog/posts/running-start-fund-part-2-concept-demo/index.qmd) |
-| Sep 2018 | [Microfoundations](blog/posts/microfoundations/index.qmd) |
-| Oct 2018 | [Perpetual Value for Nonprofits](blog/posts/perpetual-value-for-nonprofits/index.qmd) |
-| Oct 2018 | [The Impact Community Fund: A Concept for Sustainable Giving](blog/posts/the-impact-community-fund-a-concept-for-sustainable-giving/index.qmd) |
-| Jan 2019 | [How To Be Lazy & Save The World: With Microfoundations](blog/posts/how-to-be-lazy-save-the-world-with-microfoundations/index.qmd) |
-| Apr 2019 | [Microfoundations in Action](blog/posts/microfoundations-in-action/index.qmd) |
-| Jul 2019 | [First Shoes, Then Financial Independence: Perpetual Value Year 1 Results](blog/posts/perpetual-value-year-1-results/index.qmd) |
+::: {.jump}
+[Read the draft (PDF)](files/value-of-your-life-draft-3.pdf){.primary}
+[About the book](value-of-your-life/index.qmd)
+:::
 :::
 :::
 
-::: {.entry}
-**(Textbook) Knowledge Logging: Economics**\
-[Draft in progress · about 32,000 words · [Read the draft](https://drive.google.com/file/d/1jZ_FIkKKQr5qClsR3ypEE2fM7TQsZSjs/view?usp=sharing)]{.meta}
+::: {.book #knowledge-logging}
+::: {.cover .cover-jade}
+[Knowledge Logging: Economics]{.cover-title}
+[Textbook · In progress]{.cover-meta}
+:::
 
-\
+::: {}
+[Microeconomics textbook]{.chip} [In progress]{.chip .draft} [About 32,000 words]{.chip}
 
-A principles-of-microeconomics textbook I'm writing in plain language, built
-around everyday choices: the true price of college, choosing between iPhones,
-etc. It works through each idea in words,
-then in algebra and graphs, with worked calculations throughout.\
+### [Knowledge Logging: Economics](https://drive.google.com/file/d/1jZ_FIkKKQr5qClsR3ypEE2fM7TQsZSjs/view?usp=sharing)
+A principles-of-microeconomics textbook in plain language, built around everyday
+choices: the true price of college, choosing between iPhones. Each idea is worked
+through in words, then in algebra and graphs.
 
 Covers utility and opportunity cost; comparative advantage; supply, demand, and
 elasticity; consumer and producer surplus; price controls, taxes, subsidies, and
 quotas; and costs of production through the Cobb-Douglas production function.
+
+::: {.jump}
+[Read the draft](https://drive.google.com/file/d/1jZ_FIkKKQr5qClsR3ypEE2fM7TQsZSjs/view?usp=sharing){.primary}
+:::
+:::
 :::
 
 <!-- PLACEHOLDER — Coffee Economics textbook (delete these comment markers to publish)
-::: {.entry}
-**(Textbook) Coffee Economics**\
-[In progress · [Read the draft](PASTE-GOOGLE-DRIVE-LINK)]{.meta}
+::: {.book}
+::: {.cover .cover-roast}
+[Coffee Economics]{.cover-title}
+[Textbook · In progress]{.cover-meta}
+:::
 
+::: {}
+[Textbook]{.chip} [In progress]{.chip .draft}
+
+### [Coffee Economics](PASTE-GOOGLE-DRIVE-LINK)
 DESCRIBE THE TEXTBOOK HERE: who it's for and what it covers.
 :::
+:::
 -->
+:::
 
-## Blog
+## Blog {#blog}
 
-::: {.entry}
-**The Value of Your Life Blog**\
-[2014–2022 · 91 posts · [Browse the archive →](blog/index.qmd)]{.meta}
+::: {.card-grid}
+::: {}
+![](blog/images/travels.jpg){fig-alt="Coffee country in Colombia seen from a cable car, from a travel post on the blog"}
 
-\
+[2014–2022]{.chip} [91 posts]{.chip .live}
 
-Ninety-one posts from 2014 to 2022 on coffee and travel, personal finance
-experiments, effective giving, and philosophy.
+#### [The Value of Your Life Blog](blog/index.qmd)
+Ninety-one posts on coffee and travel, personal finance experiments, effective
+giving, and philosophy.
+:::
 :::

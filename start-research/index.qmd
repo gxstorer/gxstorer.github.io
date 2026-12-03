@@ -77,6 +77,8 @@ global work_dir    "data\working_data\"
 global table_dir   "project\tables\"
 global figure_dir  "project\figures\"
 ```
+
+![The top of `template_demo.do` in Stata's do-file editor: one place for every path.](images/do-file-paths.jpg){fig-alt="Stata do-file editor showing global macros for the data, working data, tables, and figures folders"}
 :::
 
 ::: {.step}
@@ -102,6 +104,8 @@ eststo: reg dependent_var ///
 esttab using "$table_dir\reg_prices", ///
     $reg_format $reg_decimal
 ```
+
+![Stata wrote `reg_prices.tex` into `project/tables/`. Overleaf renders it as a finished table.](images/overleaf-table.jpg){fig-alt="Overleaf file tree with reg_prices.tex selected, next to the compiled regression table of car prices"}
 :::
 
 ::: {.step}
@@ -125,6 +129,8 @@ exactly what each one does.
 \includegraphics[width=1\textwidth]
     {project/figures/graph_twoway.png}
 ```
+
+![`graph_twoway.png`, exported by the demo do-file and pulled into the paper with one line.](images/stata-graph.jpg){fig-alt="Stata line graph of car price over mileage for domestic and foreign cars, with fitted lines and confidence bands"}
 :::
 
 ::: {.step}

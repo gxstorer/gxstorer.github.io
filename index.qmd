@@ -57,6 +57,8 @@ build apps and spreadsheets, and share templates that make economics easier to u
 
 ::: {.card-grid}
 ::: {}
+![](images/chiapas-coffee-canopy.jpg){fig-alt="Shade trees and banana leaves over a coffee farm in Chiapas, Mexico"}
+
 [Research]{.chip} [Published 2025]{.chip .live}
 
 #### [Unpacking Side-Selling](research/index.qmd)
@@ -65,22 +67,33 @@ better prices. A lab-in-the-field experiment in *Agricultural Economics*.
 :::
 
 ::: {}
+::: {.cover-band .cover-espresso}
+[The Value of Your Life]{.cover-title}
+[Book · Draft 3.0 · 251 pages]{.cover-meta}
+:::
+
 [Book]{.chip} [Draft 3.0]{.chip .draft}
 
-#### [The Value of Your Life](writing/index.qmd)
-A personal finance book about actually applying what you learn: investing,
-debt, budgeting, and giving.
+#### [Personal finance you can actually apply](writing/value-of-your-life/index.qmd)
+*The Value of Your Life*: investing, debt, budgeting, and giving, explained
+so you can act on it.
 :::
 
 ::: {}
+::: {.cover-band .cover-jade}
+[Knowledge Logging: Economics]{.cover-title}
+[Textbook · In progress]{.cover-meta}
+:::
+
 [Textbook]{.chip} [In progress]{.chip .draft}
 
-#### [Knowledge Logging: Economics](writing/index.qmd)
-A plain-language microeconomics textbook built around everyday choices, from
-the true price of college to choosing an iPhone.
+#### [Microeconomics through everyday choices](writing/index.qmd#knowledge-logging)
+A plain-language textbook, from the true price of college to choosing an iPhone.
 :::
 
 ::: {}
+![](sheets/images/n1-analysis.jpg){.top-left fig-alt="N1 Analysis tab comparing metrics on days with 40 grams of coffee or less against all days"}
+
 [Dataset + iOS app]{.chip} [App in progress]{.chip .draft}
 
 #### [N1 Personal Analysis](projects/index.qmd#n1-personal-analysis)
@@ -89,6 +102,8 @@ and see how every other metric shifts.
 :::
 
 ::: {}
+![](sheets/images/portfolio-allocation-model.jpg){.top-left fig-alt="Portfolio Allocation Model sheet with target and current percentages for 13 ETFs"}
+
 [Google Sheets]{.chip} [Free to copy]{.chip .live}
 
 #### [Spreadsheets that answer real questions](sheets/index.qmd)
@@ -97,6 +112,8 @@ dashboard, and a field experiment prototyped in Sheets.
 :::
 
 ::: {}
+![](start-research/images/overleaf-table.jpg){fig-alt="Overleaf file tree next to a compiled regression table produced by Stata"}
+
 [Template]{.chip} [Free]{.chip .live}
 
 #### [Research project template](start-research/index.qmd)
@@ -119,7 +136,7 @@ Six steps: folders, do-files, Stata to LaTeX, Overleaf, and a template.
 :::
 
 ::: {}
-#### ["I want to get my money in order."](writing/index.qmd)
+#### ["I want to get my money in order."](writing/value-of-your-life/index.qmd)
 Start with my book draft, then copy the portfolio model I use myself.
 :::
 :::

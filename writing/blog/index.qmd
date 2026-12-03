@@ -35,28 +35,40 @@ links to grantxstorer.com lead to the matching post.
 
 ::: {.card-grid}
 ::: {}
+![](images/perpetual-value.jpg){fig-alt="Chart from the Perpetual Value year-one results: shares of liquidation from capital gains and principle crossing over time"}
+
 #### [Perpetual Value Theory](#category=Perpetual%20Value%20Theory)
 A framework for savings that keep producing value indefinitely, from concept
 demos to a one-year self-experiment. 13 posts.
 :::
 ::: {}
+![](images/lazy-save-the-world.jpg){fig-alt="Folding@home screenshot of a protein being simulated on a home computer"}
+
 #### [How to Be Lazy & Save the World](#category=How%20To%20Be%20Lazy%20%26%20Save%20The%20World)
 Low-effort, high-impact giving: GiveDirectly, One Acre Fund, VisionSpring,
 microfinance, impact investing. 13 posts.
 :::
 ::: {}
+![](images/personal-finance.jpg){fig-alt="Spreadsheet of a yearly budget and investment fund from the Perpetual Value concept demonstration"}
+
 #### [Personal Finance](#category=Personal%20Finance)
 Budgeting, investing fundamentals, robo-advisors, and insurance. 17 posts.
 :::
 ::: {}
+![](images/philosophy.jpg){fig-alt="Portrait of René Descartes"}
+
 #### [Principles of Philosophy](#category=Principles%20of%20Philosophy)
 Socrates, Plato, Aristotle, Descartes. 4 posts.
 :::
 ::: {}
+![](images/travels.jpg){fig-alt="Coffee country in Colombia seen from a cable car"}
+
 #### [Travels](#category=Travels)
 Guatemala, Colombia, and Chiapas, with a focus on coffee communities. 9 posts.
 :::
 ::: {}
+![](images/knowledge-logging.jpg){fig-alt="A Cartesian coordinate plane with labeled points"}
+
 #### [Knowledge Logging](#category=Knowledge%20Logging)
 Book reviews, U.S. presidents, and notes from a reading program. 26 posts.
 :::

@@ -27,6 +27,8 @@ it yourself.
 
 ::: {.card-grid}
 ::: {}
+![](images/portfolio-allocation-model.jpg){.top-left fig-alt="Portfolio Allocation Model sheet: balances, a color legend, and 13 ETFs with target, current, and spread percentages"}
+
 [Live prices]{.chip} [Rebalancing]{.chip} [Free to copy]{.chip .live}
 
 #### [How many shares do I buy to get back on target?](https://grantxstorer.com/portfolio)
@@ -55,6 +57,8 @@ swap in your own funds.
 
 ::: {.card-grid}
 ::: {}
+![](images/n1-analysis.jpg){.top-left fig-alt="N1 Analysis tab: condition coffee at or under 40 grams, 716 of 1,392 days, with each metric's baseline, condition-day average, and change"}
+
 [Conditional stats]{.chip} [Distributions]{.chip} [1,392 days]{.chip .live}
 
 #### [Do I really feel better on days with less coffee?](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)
