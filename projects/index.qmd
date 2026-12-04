@@ -30,6 +30,8 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ::: {.entry #n1-personal-analysis}
 ![](files/AppIcon.png){.app-icon fig-alt="N1 app icon: a white line chart on a blue background"} **N1 Personal Analysis**
 
+![](files/n1 screenshot.jpeg){.app-shot fig-alt="n1 analysis screen"}
+
 An n-of-1 study pairing nearly four years of daily sleep, activity, and fitness
 data with self-rated mood, energy, and productivity scores, to see what actually
 moves the needle. The public dataset goes beyond summaries: pick a condition
