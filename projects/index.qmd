@@ -52,7 +52,7 @@ is distributed. A companion iOS app is in progress.
 
 
 ::: {.entry #coffee-world}
-**Coffee World: Microeconomics Simulation**
+![](files/coffee-world.png){.app-icon fig-alt="Coffee World app icon: a brown coffee seedling on a blue background"}**Coffee World: Microeconomics Simulation**
 
 ![](files/IMG_2991.jpeg){.app-shot fig-alt="Coffee World setup screen: a round calendar where rounds cover gains from trade, supply and demand, shifts versus movements, elasticity, and price controls"}
 
@@ -82,10 +82,7 @@ buy-now-pay-later), and tripwires that would signal a break. Each indicator is
 pulled from public data series such as FRED and scored as supporting or
 countering the hypothesis.
 
-[Ongoing · Google Sheets · public data]{.meta}
-<!-- PLACEHOLDER: once the sheet's sharing is set to Viewer, replace the line above with:
 [Ongoing · Google Sheets · public data · [Open the dashboard](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)]{.meta}
--->
 :::
 
 <!-- PLACEHOLDER — Billing Database (delete these comment markers to publish)

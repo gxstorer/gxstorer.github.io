@@ -71,17 +71,13 @@ other metric shifts on those days.
 :::
 
 ::: {}
-[Public data]{.chip} [Scorecard]{.chip} [Coming soon]{.chip .draft}
+[Public data]{.chip} [Scorecard]{.chip} [Live]{.chip .live}
 
-#### Are households keeping up only by working more and borrowing?
+#### [Are households keeping up only by working more and borrowing?](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)
 **Economic Indicators Dashboard.** Tests the question link by link: prices
 outrunning real income, producers capturing the gap, second jobs and
 buy-now-pay-later filling it, and tripwires that would signal a break. Each
 indicator comes from public series such as FRED and is scored for or against.
-<!-- PLACEHOLDER: once the sheet's sharing is set to Viewer, replace the #### line above with:
-#### [Are households keeping up only by working more and borrowing?](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)
-and change [Coming soon]{.chip .draft} to [Live]{.chip .live}
--->
 :::
 :::
 
