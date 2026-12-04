@@ -14,6 +14,8 @@ title: "Apps & Sheets"
     beside the text. Without one of these, an image shows at full size.
     To stack several screenshots beside the text, put them inside a
     ::: {.app-shots} box (one image per line, blank lines between them).
+    {.wide-shot} shows a wide screenshot (a spreadsheet, a dashboard) at the
+    full width of the text, with a border.
   • Hidden placeholders start with the word PLACEHOLDER. To publish one,
     delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
@@ -135,6 +137,8 @@ and help conceptualize how things like marginal costs and breakeven points occur
 
 ::: {.entry #economics-dashboard}
 **Economic Indicators Dashboard**
+
+![](../sheets/images/economic-dashboard.jpg){.wide-shot fig-alt="Economic Indicators Dashboard: headline readings for credit-card delinquency at small banks and all banks, average card interest rate, and share of workers holding more than one job, above the first link, Prices outrun real income"}
 
 Is the median US household holding its standard of living together with second
 jobs and revolving credit, while producers capture a rising share of the surplus?

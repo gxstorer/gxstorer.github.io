@@ -71,6 +71,8 @@ other metric shifts on those days.
 :::
 
 ::: {}
+![](images/economic-dashboard.jpg){.top-left fig-alt="Economic Indicators Dashboard: headline readings for credit-card delinquency at small banks and all banks, average card interest rate, and share of workers holding more than one job, above the first link, Prices outrun real income"}
+
 [Public data]{.chip} [Scorecard]{.chip} [Live]{.chip .live}
 
 #### [Are households keeping up only by working more and borrowing?](https://docs.google.com/spreadsheets/d/1gdTaYNa83uKs_A71ofWRN-D8qWQNhAJmY5QE3T-VLo4/edit?usp=sharing)
