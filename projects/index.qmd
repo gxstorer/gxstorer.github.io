@@ -12,6 +12,8 @@ title: "Apps & Sheets"
   • Images: put {.app-icon} after an app icon to show it small beside the
     title, or {.app-shot} after a phone screenshot to show it phone-sized
     beside the text. Without one of these, an image shows at full size.
+    To stack several screenshots beside the text, put them inside a
+    ::: {.app-shots} box (one image per line, blank lines between them).
   • Hidden placeholders start with the word PLACEHOLDER. To publish one,
     delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
@@ -30,7 +32,12 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ::: {.entry #n1-personal-analysis}
 ![](files/AppIcon.png){.app-icon fig-alt="N1 app icon: a white line chart on a blue background"} **N1 Personal Analysis**
 
-![](files/n1-screenshot.jpeg){.app-shot fig-alt="n1 analysis screen"}
+::: {.app-shots}
+![](files/n1-screenshot-day.jpeg){.app-shot fig-alt="N1 day view for Wednesday, December 2: mood 7, energy 7, productivity 8, and morning entries such as out of bed at 5:58 am and 25 g of coffee"}
+
+![](files/n1-screenshot.jpeg){.app-shot fig-alt="N1 Analysis screen: cards for one-factor and two-factor comparisons, what might be influencing an outcome, and experiments to test whether a change helps"}
+:::
+
 Become an expert in you! \
 
 This app takes all the same data all your other health apps use, but goes beyond
@@ -48,7 +55,7 @@ being an outlier, and prompt you to go to bed earlier the next day, but you shou
 get more hours of sleep tomorrow not because 3 hours is less than 8 hours of sleep,
 but because when you get less than 4 hours of sleep your own data identifies that 
 your reported energy is significantly lower than your baseline amount, and you 
-tend to consume an additional 1,000kcal than normal on those day. That's what we
+tend to consume 1,000 more kcal than normal on those days. That's what we
 need to know. 
 
 \
@@ -71,7 +78,7 @@ correlated with another set of data, or even using a grid layout to see how two
 datasets are related to an outcome. (e.g. "how much energy do I have when I look 
 at the different combinations of when I went to sleep and the amount of hours of sleep?")
 (3) Let's start asking the really interesting question: "What factors are most present
-when I am feeling great and energetic? or contrastly, what is most connected to the 
+when I am feeling great and energetic? or conversely, what is most connected to the 
 days when I feel miserable?"
 (4) But these still are ultimately just correlations, and perhaps a surprising
 connection emerges in that your most energetic days, you got out of bed 90 minutes 
