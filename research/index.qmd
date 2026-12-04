@@ -91,6 +91,8 @@ literacy and primarily speak Tseltal, I designed color-coded profit tables so
 enumerators could explain each game's possible outcomes clearly. Before fielding
 it, I built a working prototype of the experiment entirely in Google Sheets.
 
+![](../sheets/images/experiment-prototype.jpg){.wide-shot fig-alt="Google Sheets prototype of the Coffee Harvest Game: each year a player sees coffee for sale and two buyer offers, records how much they sold to each buyer, and sees the resulting income, with color-coded columns"}
+
 Write-up: [The Value of Relationships: Lessons Learned While Working With Tzeltal
 Mayan Coffee Farmers](../writing/blog/posts/the-value-of-relationships-chiapas-coffee-trip/index.qmd)
 
@@ -101,7 +103,22 @@ using Landsat 5 imagery from 2015–2016 to compare deforestation and degradatio
 on coffee farms affected by coffee leaf rust in the Chiapas highlands. I used
 Spectral Mixture Analysis to build a Normalized Difference Fraction Index (NDFI)
 and compared it with changes in NDVI.
-<!-- PLACEHOLDER: link the GEE script or a write-up; the current link requires a Google sign-in -->
+
+![](../images/gee-chiapas-ndvi.jpg){.wide-shot fig-alt="Google Earth Engine code editor with NDVI script above a satellite map of the Chiapas highlands, where pink patches mark vegetation change classified by threshold and a layer list shows NDVI, NBR, and NDFI layers"}
+
+[Open the Earth Engine repository](https://code.earthengine.google.com/?accept_repo=users/gxstorer_coffee/chiapas)
+
+[Sign in to your own Earth Engine account first, or the link won't open.]{.meta}
+
+**Mapping the field sites.** An ArcGIS map of the experiment locations across
+the Yomol A'tel cooperative regions north of Ocosingo, with each site's symbol
+sized by coffee yield (from under 4 to over 8 quintals).
+
+![](../images/arcgis-coffee-yields.jpg){.wide-shot fig-alt="ArcGIS map of the Chiapas highlands between Yajalón and Ocosingo: shaded Yomol A'tel regions with coffee-bean symbols at the experiment locations, larger beans marking higher coffee yields"}
+
+[Open this map in ArcGIS](https://usfca.maps.arcgis.com/home/item.html?id=5fa830708f764cf7a64ac65afbed55ec#overview) ·
+[Full Chiapas project map](https://usfca.maps.arcgis.com/home/item.html?id=9197e5ba03a74ff0bb100f35e5fb3e6f#overview) ·
+[Full map with legend (PDF)](../images/arcGIS.pdf)
 
 ## Research assistance
 

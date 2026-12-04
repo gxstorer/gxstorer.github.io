@@ -87,6 +87,8 @@ indicator comes from public series such as FRED and is scored for or against.
 
 ::: {.card-grid}
 ::: {}
+![](images/experiment-prototype.jpg){.top-left fig-alt="Google Sheets prototype of the Coffee Harvest Game: each year a player sees coffee for sale and two buyer offers, records how much they sold to each buyer, and sees the resulting income, with color-coded columns"}
+
 [Experiment prototype]{.chip} [Game design]{.chip}
 
 #### [Can a field experiment run in a spreadsheet first?](../research/index.qmd#fieldwork)
