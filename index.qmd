@@ -16,7 +16,7 @@ page-layout: full
 ::: {.hero}
 ::: {.hero-text}
 ::: {.hats}
-[Economist]{.hat} [Accountant]{.hat} [Financial planner]{.hat} [Author]{.hat} [Professor]{.hat} [Personal trainer]{.hat} [Excel nerd]{.hat}
+[Economist]{.hat} [Accountant]{.hat} [Author]{.hat} [Professor]{.hat} [Personal trainer]{.hat}
 :::
 
 ```{=html}
@@ -56,7 +56,7 @@ Use the links above to learn more about my academic research, books I'm writing,
 ::: {.stats}
 - **1** Research paper published
 - **251** Page book written
-- **2** Mobile apps published
+- **2** Mobile apps in development
 - **91** blog posts, 2014–2022
 - **7** free tutorials and templates
 :::
@@ -131,17 +131,17 @@ into your paper. Start a project in one click.
 
 ::: {.card-grid .paths}
 ::: {}
-#### ["I heard you do cool things with spreadsheets."](sheets/index.qmd)
+#### [Visit here to check out the various ways I manage data in Excel](sheets/index.qmd)
 Every Sheet in one place, with the question each one answers.
 :::
 
 ::: {}
-#### ["I'm starting my first research project."](start-research/index.qmd)
+#### [For those planning on starting a research project](start-research/index.qmd)
 Six steps: folders, do-files, Stata to LaTeX, Overleaf, and a template.
 :::
 
 ::: {}
-#### ["I want to get my money in order."](writing/value-of-your-life/index.qmd)
+#### [For those who'd like to learn about how to get started with investing](writing/value-of-your-life/index.qmd)
 Start with my book draft, then copy the portfolio model I use myself.
 :::
 :::
