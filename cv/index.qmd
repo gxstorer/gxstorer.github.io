@@ -2,6 +2,7 @@
 aliases:
   - "/cv.html"
 title: "CV"
+body-classes: cv-page
 ---
 
 <!--
@@ -9,6 +10,8 @@ title: "CV"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Main lines are "- " bullets. Details go on sub-bullets: start the line
+    with 4 spaces, then "- ". Leave a blank line before each list.
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
@@ -21,76 +24,68 @@ experienced in grant management and NetSuite.
 
 ## Education
 
-University of San Francisco · 2023 
-
-- **MS, International and Development Economics** 
-
-Seattle Pacific University · 2017 
-
-- **BA, Accounting**;
-- **BA, Development Economics**;
-- **BA, Business Administration – Social Enterprise**
+- **MS, International and Development Economics** · University of San Francisco · 2023
+    - Thesis accepted with honors
+- **BA, Accounting; Development Economics; Business Administration – Social Enterprise** · Seattle Pacific University · 2017
+    - Triple major
+    - SPU Student Investment Fund, Consumer Defensive analyst, 2016–2017
 
 ## Publications
 
-- **Unpacking Side-Selling: Experimental Evidence from Rural Mexico** (with Stephen Pitts
-and Chris M. Boyd). 
--- *Agricultural Economics*, 2025. [DOI](https://doi.org/10.1111/agec.70051)
-- **Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food
-Insecurity Exposure in Mexico.** 
--- MS thesis, University of San Francisco, 2023.
-[PDF](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)
+- **Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
+    - With Stephen Pitts and Chris M. Boyd
+    - *Agricultural Economics*, 2025 · [DOI](https://doi.org/10.1111/agec.70051)
+- **Sweet and Timely Insurance: The Role of Honey in Reducing Coffee Producer Food Insecurity Exposure in Mexico**
+    - MS thesis, University of San Francisco, 2023 · [PDF](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)
 
 ## Working papers
 
 - **Sweet and Timely Income? Beekeeping and Seasonal Food Insecurity in Chiapas, Mexico**
-(with Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd). 
--- **Agricultural Economics** (Under review).
+    - With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
+    - *Agricultural Economics* (under review)
 
 ## Research experience
 
-**Pre-Doctoral Research Assistant** · Inter-American Development Bank · 2023–2024
-<br>LaTeX tables and figures from Stata; migrated projects from Scientific WorkPlace
-to Overleaf; wrote a Stata-to-paper sync tutorial; U.S. Census Bureau clearance for
-Title 13 and 26 restricted data.
-
-**Graduate Researcher** · University of San Francisco · 2021–2023
-<br>Lab-in-the-field experiment and household survey with 275 indigenous coffee
-producers in Chiapas, Mexico. Survey design in KoboToolbox; data collection and
-cleaning; budget and reporting for a $25k CIFAP research grant.
+- **Pre-Doctoral Research Assistant** · Inter-American Development Bank · 2023–2024
+    - Built LaTeX tables and figures from Stata
+    - Migrated working projects from Scientific WorkPlace to Overleaf
+    - Wrote a tutorial for syncing Stata output into papers
+    - U.S. Census Bureau clearance for Title 13 and 26 restricted data
+- **Graduate Researcher** · University of San Francisco · 2021–2023
+    - Lab-in-the-field experiment and household survey with 275 indigenous coffee producers in Chiapas, Mexico
+    - Designed the survey in KoboToolbox; managed data collection and cleaning
+    - Managed budget and reporting for a $25k CIFAP research grant
 
 ## Teaching
 
-**Adjunct Professor** · Seattle Pacific University · 2025–present
-<br>ECN 2101: Principles of Microeconomics
-
-**Graduate Teaching Assistant** · University of San Francisco · 2022–2023
-<br>ECON 676: Natural Resource Economics & Development Policy; ECON 111: Principles of Microeconomics
+- **Adjunct Professor** · Seattle Pacific University · 2025–present
+    - ECN 2101: Principles of Microeconomics
+- **Graduate Teaching Assistant** · University of San Francisco · 2022–2023
+    - ECON 676: Natural Resource Economics & Development Policy
+    - ECON 111: Principles of Microeconomics
 
 ## Professional experience
 
-**Staff Accountant** · YMCA of Greater Seattle · 2026–present
-
-**Billing Specialist** · YMCA of Greater Seattle · 2025–2026
-<br>Monitored financial activity on 20 grant contracts for the Social Impact Center;
-recovered more than $2 million in at-risk grant funding.
-
-**Assistant Coffee Roaster / Barista** · Caffe Ladro · 2017–2021
-
-**Bookkeeper** · MEDRIX · 2016–2017
+- **Staff Accountant** · YMCA of Greater Seattle · 2026–present
+- **Billing Specialist** · YMCA of Greater Seattle · 2025–2026
+    - Monitored financial activity on 20 grant contracts for the Social Impact Center
+    - Recovered more than $2 million in at-risk grant funding
+- **Assistant Coffee Roaster / Barista** · Caffe Ladro · 2017–2021
+- **Bookkeeper** · MEDRIX · 2016–2017
 
 ## Presentations
 
-- AAEA Annual Meeting, July 2023
-- University of San Francisco, Department of Economics, May 2023
+- **AAEA Annual Meeting** · July 2023
+- **University of San Francisco, Department of Economics** · May 2023
 
 ## Honors
 
-- Outstanding Teaching Assistant Award, USF Economics, 2023
-- MS thesis accepted with honors, USF, 2023
-- Runner-up, SPU Social Venture Plan Competition, 2016
+- **Outstanding Teaching Assistant Award** · USF Economics · 2023
+- **MS thesis accepted with honors** · USF · 2023
+- **Runner-up, Social Venture Plan Competition** · SPU · 2016
 
 ## Skills
 
-Stata · R · LaTeX · Google Earth Engine · ArcGIS · KoboToolbox (ODK) ·
-Experimental design · Data cleaning · Accounting · NetSuite · Excel
+- **Research:** Stata · R · LaTeX · KoboToolbox (ODK) · Experimental design · Data cleaning
+- **Geospatial:** Google Earth Engine · ArcGIS
+- **Accounting:** NetSuite · Excel · Grant management

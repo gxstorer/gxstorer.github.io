@@ -363,3 +363,16 @@ main :not(pre) > code:not(.sourceCode) {
 .callout-note .callout-icon::before, .callout-note .callout-toggle::before { filter: none; }
 .callout .callout-header { background: transparent !important; }
 .callout .callout-title-container { font-family: "IBM Plex Mono", monospace; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* CV page: main lines stand out, details sit indented and muted underneath */
+.cv-page main > section > ul, .cv-page main ul { padding-left: 1.1rem; }
+.cv-page main ul > li { text-align: left; margin-bottom: .85rem; }
+.cv-page main ul > li::marker { color: var(--cherry); }
+.cv-page main ul ul { margin-top: .3rem; padding-left: 1.2rem; }
+.cv-page main ul ul > li {
+  margin-bottom: .15rem; font-size: .92rem; color: var(--muted);
+  list-style: none; position: relative;
+}
+.cv-page main ul ul > li::before {
+  content: "–"; position: absolute; left: -1rem; color: var(--line);
+}
