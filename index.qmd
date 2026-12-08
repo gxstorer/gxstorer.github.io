@@ -16,7 +16,7 @@ page-layout: full
 ::: {.hero}
 ::: {.hero-text}
 ::: {.hats}
-[Economist]{.hat} [Accountant]{.hat} [Financial planner]{.hat} [Author]{.hat} [Professor]{.hat} [App builder]{.hat} [Excel pro]{.hat}
+[Economist]{.hat} [Accountant]{.hat} [Financial planner]{.hat} [Author]{.hat} [Professor]{.hat} [Personal trainer]{.hat} [Excel nerd]{.hat}
 :::
 
 ```{=html}
@@ -24,8 +24,8 @@ page-layout: full
 ```
 
 <!-- DRAFT: a one-line summary of all your hats. Rewrite it in your own words. -->
-[I study how coffee farmers in Latin America manage risk. I also write books,
-build apps and spreadsheets, and share templates that make economics easier to use.]{.hero-lede}
+[Development economist, specializing in Latin American coffee production. I'm passionate about learning, and using what I've learned to help others. 
+Use the links above to learn more about my academic research, books I'm writing, apps I'm building, and my how-to technical guides for getting started in research.]{.hero-lede}
 
 <!-- Contact row: icon + text links. []{.bi .bi-NAME} is an icon from icons.getbootstrap.com -->
 ::: {.hero-contact}
