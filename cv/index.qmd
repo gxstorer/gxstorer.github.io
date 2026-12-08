@@ -1,7 +1,7 @@
 ---
 aliases:
   - "/cv.html"
-title: "Curriculum Vitae"
+title: "CV"
 ---
 
 <!--
@@ -21,11 +21,14 @@ experienced in grant management and NetSuite.
 
 ## Education
 
-**MS, International and Development Economics** · University of San Francisco · 2023
-<br>Thesis accepted with honors · GPA 3.77
+University of San Francisco · 2023 \
+**MS, International and Development Economics** \
+<br>Thesis accepted with honors
 
-**BA, Accounting; Development Economics; Business Administration – Social Enterprise**
-· Seattle Pacific University · 2017
+Seattle Pacific University · 2017 \
+**BA, Accounting; \
+BA, Development Economics; \
+BA, Business Administration – Social Enterprise** \
 <br>SPU Student Investment Fund (Consumer Defensive analyst), 2016–2017
 
 ## Publications
