@@ -36,7 +36,6 @@ relationship the producer had with local cooperative. The objective of this stud
 cept of side-selling, and what attracts producers to remain loyal in selling their harvest to a cooperative over
 alternative intermediaries.
 
-\
 
 The data for my masters thesis came from the exit survey participants in the experiment completed, where
 they were asked a series of questions about household demographics, their experience in coffee and honey
@@ -57,7 +56,6 @@ to construct a better instrument to explain the technology adoption of honey pro
 to take this study further and explore more on the environmental aspect of coffee production; how elevation
 and tree density affect exposure to coffee leaf rust.
 
-\
 
 I would like to follow up with the participants of the experiment that I conducted in 2022, and construct a
 more true version of a difference-in-difference approach with comparing food insecurity exposure not within a
@@ -73,6 +71,7 @@ With Stephen Pitts and Chris M. Boyd
 
 [*Agricultural Economics*, 2025 · [Journal version](https://doi.org/10.1111/agec.70051) · [Replication package](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
 
+**Abstract** \
 With the rise of market-led development, marketing cooperatives have emerged that offer smallholder producers a guaranteed minimum price for their cash crops. Their existence is threatened when members side-sell a part of their harvest to outside buyers. We conduct a framed field experiment with indigenous coffee producers in southern Mexico to examine the effect of four factors on the marketing decision: additional income, the presence of microcredit and/or technical assistance, average outside buyer price, and harvest quantity. Our results show that participants allocate on average 82% of their harvest to the certain-price buyer. Changes in harvest quantity and outside-buyer price have minimal effects. The offer of complementary services has a null effect. Moreover, 22% of the participants always allocate their entire harvest to the certain-price buyer. Extra income increases this probability by 10%. Subgroup analysis reveals that this effect is limited to existing cooperative members.
 
 [coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}[experimental economics]{.tag}[mexico]{.tag}
@@ -89,6 +88,7 @@ With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
 
 [beekeeping]{.tag}[food security]{.tag}[income diversification]{.tag}[coffee]{.tag}[mexico]{.tag}
 
+**Abstract** \
 Diversification into tradable crops is often advanced as a key weapon against food insecurity, providing access to higher off-farm prices, insuring against idiosyncratic shocks, and smoothing intra-annual income. Here we identify an unusually isolated sample of smallholder farmers in a coffee cooperative in highland Chiapas, Mexico to see whether beekeeping, a common diversification crop, achieves its goals. Beekeepers have higher total income, take out more loans for working capital, and own more livestock, indicative of generally being larger and more capitalized firms. However honey income, which arrives during the hungry season, is only weakly effective at reducing food insecurity. Our results indicate that diversification may not meaningfully improve food security even as it moves hand-in-hand with farm growth.
 :::
 
@@ -101,6 +101,7 @@ MS thesis, University of San Francisco · Accepted with honors
 
 [2023 · [USF Repository](https://repository.usfca.edu/thes/1488/) · [PDF](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes)]{.meta}
 
+**Abstract** \
 Smallholder coffee producers face a combination of pre- and post-harvest risk factors
 that leaves them particularly vulnerable to food insecurity. A popular form of on-farm
 diversification is honey production through beekeeping, that has both nutritional and
