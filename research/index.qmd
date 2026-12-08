@@ -14,24 +14,55 @@ title: "Research"
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
-## Research statement
+## Research Background
+I find coffee to be a fascinating anchor to base economic development research on because coffee is a bridge that connects individual
+consumers in high-income countries to producers in low-income countries, with minimal separation along the
+value chain to connect these two points. \ 
+I was introduced to the subject of development economics within coffee production in my undergraduate studies, 
+and have dedicated the past 8 years to learn as much as I can about the economics of coffee. I spent years working on the commercial end of coffee, as both a barista and as
+a coffee roaster, and have now brought that experience to focus on the research side and spending extensive
+time directly involved with coffee producers. I’m interested in enhancing the understanding of barriers involved
+that limit economic mobility among the majority of smallholder coffee producers, the environmental impact of
+shade-grown coffee farms, and technology adoption and diversification methods on coffee farms.
 
-<!-- DRAFT: a general research statement written from your papers, thesis, and
-fieldwork, standing in for the CEGA cover letter. Rewrite it in your own words. -->
+## Research Experience
 
-I study how smallholder farmers in Latin America make a living from coffee, one
-of the world's most traded and most price-volatile crops. Coffee income arrives
-in a single harvest, prices swing from year to year, and the months before the
-next harvest are often the hungriest of the year. My research asks how farmers
-manage that risk: why they sometimes sell outside the cooperatives built to get
-them better prices, and whether a second source of income, such as beekeeping,
-softens the lean season.
+My research project for my masters thesis was on the effect of honey production on food insecurity exposure
+on coffee farms in Chiapas, Mexico. I collaborated with PhD students from the University of Minnesota, and
+with a $25k research grant from CIFAP we conducted a lab-in-the-field experiment with 275 indigenous coffee
+producers. The experiment simulated coffee harvests with variations in harvest yields and the price offerings
+for the harvest. These simulations were conducted under three different scenarios pertaining to the level of
+relationship the producer had with local cooperative. The objective of this study was to understand the con-
+cept of side-selling, and what attracts producers to remain loyal in selling their harvest to a cooperative over
+alternative intermediaries.
 
-I answer these questions with lab-in-the-field experiments, original household
-surveys, and satellite data, designed with partners on the ground such as the
-Capeltic cooperative in Chiapas, Mexico. My aim is research that holds up
-academically and is useful to the cooperatives, organizations, and policymakers
-who work with coffee-growing communities.
+\
+
+The data for my masters thesis came from the exit survey participants in the experiment completed, where
+they were asked a series of questions about household demographics, their experience in coffee and honey
+production, and which months had they experienced food insecurity. Due to this mountainous coffee-growing
+region being extremely remote, we discovered that much of honey adoption was highly influenced on whether
+an individual had a nearby neighbor who could lend a starter hive to practice and scale up production from, I
+used an IV on the density of local honey producers on honey production adoption, and used a difference-in-
+difference approach of comparing coffee producers who adopted honey to coffee producers who did not adopt
+honey on their rates of experiencing food insecurity.
+
+## Future Work
+
+We’ve continued to work with the cooperative in Mexico, and have constructed a 12-year panel dataset of the
+total amount of green coffee that was sold to them from the producers, and the total amount of honey sold to
+their subsidiary honey cooperative. This panel dataset also includes farm level data, including parcel coordi-
+nates, elevation, number of coffee trees and beehives, and distance to nearest town. We are using this data
+to construct a better instrument to explain the technology adoption of honey production in this region. I hope
+to take this study further and explore more on the environmental aspect of coffee production; how elevation
+and tree density affect exposure to coffee leaf rust.
+
+\
+
+I would like to follow up with the participants of the experiment that I conducted in 2022, and construct a
+more true version of a difference-in-difference approach with comparing food insecurity exposure not within a
+singular year of established honey producers vs. non-honey producers, but the effect on those who were not
+honey-producers that then adopted honey afterwards.
 
 ## Published
 
@@ -44,7 +75,7 @@ With Stephen Pitts and Chris M. Boyd
 
 <!-- PLACEHOLDER: paste the official abstract here (it shows on the site once these comment markers are deleted) -->
 
-[coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}
+[coffee]{.tag}[cooperatives]{.tag}[lab-in-the-field]{.tag}[experimental economics]{.tag}[Mexico]{.tag}
 :::
 
 ## Working papers
@@ -54,9 +85,9 @@ With Stephen Pitts and Chris M. Boyd
 
 With Stephen Pitts, Jesse Anttila-Hughes, and Chris M. Boyd
 
-[Under review]{.meta}
+[*Agricultural Economics* - Under review]{.meta}
 
-[beekeeping]{.tag}[food security]{.tag}[income diversification]{.tag}
+[beekeeping]{.tag}[food security]{.tag}[income diversification]{.tag}[coffee]{.tag}[Mexico]{.tag}
 :::
 
 ## Thesis
