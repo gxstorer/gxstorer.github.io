@@ -12,6 +12,7 @@ project:
 website:
   title: "Grant X. Storer"
   site-url: https://grantxstorer.com
+  favicon: images/profile.jpg
   description: "Development economist working on coffee, smallholder agriculture, and household finance."
   navbar:
     left:
