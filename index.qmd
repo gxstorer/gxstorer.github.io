@@ -25,7 +25,7 @@ page-layout: full
 
 <!-- DRAFT: a one-line summary of all your hats. Rewrite it in your own words. -->
 [Development economist, specializing in Latin American coffee production. I'm passionate about learning, and using what I've learned to help others. 
-Use the links above to learn more about my academic research, books I'm writing, apps I'm building, and my how-to technical guides for getting started in research.]{.hero-lede}
+Use the menu above to learn more about my academic research, books I'm writing, apps I'm building, and my how-to technical guides for getting started in research.]{.hero-lede}
 
 <!-- Contact row: icon + text links. []{.bi .bi-NAME} is an icon from icons.getbootstrap.com -->
 ::: {.hero-contact}
@@ -131,7 +131,7 @@ into your paper. Start a project in one click.
 
 ::: {.card-grid .paths}
 ::: {}
-#### [Visit here to check out the various ways I manage data in Excel](sheets/index.qmd)
+#### [Visit here to check out the various ways I manage data in Google Sheets](sheets/index.qmd)
 Every Sheet in one place, with the question each one answers.
 :::
 
