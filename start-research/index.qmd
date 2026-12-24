@@ -66,7 +66,7 @@ each folder path once, so no other line has a hard-coded path.
 
 ::: {.jump}
 [Do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
-[Stata data cleaning examples](https://github.com/gxstorer/research-tutorials/tree/main/02-clean-data)
+[Stata data cleaning examples](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
 :::
 :::
 
@@ -90,7 +90,7 @@ set once at the top, so every table matches.
 
 ::: {.jump}
 [See the demo do-file](https://github.com/gxstorer/project_template/blob/main/data/code/template_demo.do)
-[More table examples](https://github.com/gxstorer/research-tutorials/tree/main/03-tables-and-figures)
+[More table examples](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
 :::
 :::
 
@@ -116,7 +116,7 @@ in with one line. My tutorials change one command at a time, so you can see
 exactly what each one does.
 
 ::: {.jump}
-[LaTeX tutorials](https://github.com/gxstorer/research-tutorials/tree/main/04-write-in-latex)
+[LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
 :::
 :::
 
@@ -140,7 +140,7 @@ Keep the Overleaf paper in sync with a GitHub repository, so the code and the
 paper live in one place and co-authors always edit the latest version.
 
 ::: {.jump}
-[GitHub + Overleaf workflow](https://github.com/gxstorer/research-tutorials/tree/main/05-git-and-overleaf)
+[GitHub + Overleaf workflow](https://github.com/gxstorer/research_tutorials/tree/main/05-git-and-overleaf)
 :::
 :::
 
@@ -162,7 +162,7 @@ Overleaf.
 
 ::: {.jump}
 [Use the template](https://github.com/gxstorer/project_template){.primary}
-[Guide with screenshots](https://github.com/gxstorer/research-tutorials/blob/main/05-git-and-overleaf/connect-overleaf-to-github.md)
+[Guide with screenshots](https://github.com/gxstorer/research_tutorials/blob/main/05-git-and-overleaf/connect-overleaf-to-github.md)
 :::
 :::
 :::

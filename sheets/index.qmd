@@ -97,7 +97,7 @@ with 275 coffee producers in Chiapas (three games of 60 rounds each), I built a
 working version of the whole experiment in Google Sheets to test the games
 before taking them to the field.
 
-[How it works](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/experiment-prototype)
+[How it works](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/experiment-prototype)
 · [The fieldwork behind it](../research/index.qmd#fieldwork)
 :::
 

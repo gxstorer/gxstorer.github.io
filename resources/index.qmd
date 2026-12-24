@@ -33,7 +33,7 @@ Every Google Sheet I've built, with the question each one answers.
 
 ## Tutorials
 
-The tutorials are all in one place, [research-tutorials](https://github.com/gxstorer/research-tutorials) on
+The tutorials are all in one place, [research_tutorials](https://github.com/gxstorer/research_tutorials) on
 GitHub, in the order of a research project.
 
 ::: {.card-grid}
@@ -43,17 +43,17 @@ A ready-to-clone project skeleton with organized folders, a master do-file, and
 LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
 :::
 ::: {}
-#### [Stata data cleaning](https://github.com/gxstorer/research-tutorials/tree/main/02-clean-data)
+#### [Stata data cleaning](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
 A worked example of finding and fixing mistakes in a dataset, plus a practice
 dataset to try on your own.
 :::
 ::: {}
-#### [LaTeX tutorials](https://github.com/gxstorer/research-tutorials/tree/main/04-write-in-latex)
+#### [LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
 A library of small examples that break down document elements one at a time,
 so you can see exactly how each command changes the compiled output.
 :::
 ::: {}
-#### [GitHub + Overleaf workflow](https://github.com/gxstorer/research-tutorials/tree/main/05-git-and-overleaf)
+#### [GitHub + Overleaf workflow](https://github.com/gxstorer/research_tutorials/tree/main/05-git-and-overleaf)
 How to keep an Overleaf paper in sync with a GitHub repository so co-authors
 and code live in one place.
 :::
@@ -62,16 +62,16 @@ and code live in one place.
 Reusable do-file starters for analysis, graphs, and table export.
 :::
 ::: {}
-#### [Stata → LaTeX automation](https://github.com/gxstorer/research-tutorials/tree/main/03-tables-and-figures)
+#### [Stata → LaTeX automation](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
 Do-files that write complete LaTeX tables for both papers and Beamer slides,
 export figures as vector and raster images, and keep local output in sync with
 the draft on Overleaf.
 :::
 ::: {}
-#### [Field experiments with KoboToolbox](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/household-survey)
+#### [Field experiments with KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey)
 How I built a household survey plus a lab-in-the-field experiment (3 randomized
 games × 60 rounds) in KoboToolbox, with paper backups to catch entry errors, and
-prototyped it first in [Google Sheets](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/experiment-prototype).
+prototyped it first in [Google Sheets](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/experiment-prototype).
 :::
 :::
 
