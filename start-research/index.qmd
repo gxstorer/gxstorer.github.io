@@ -25,6 +25,9 @@ paper updates. No more copying numbers by hand.
 [All tutorials](../resources/index.qmd)
 :::
 
+If you have only used Excel, go through [From Excel to code](https://github.com/gxstorer/research_tutorials/tree/main/00-start-here)
+first.
+
 ::: {.steps}
 
 ::: {.step}
@@ -67,6 +70,7 @@ each folder path once, so no other line has a hard-coded path.
 ::: {.jump}
 [Do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
 [Stata data cleaning examples](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
+[Stata refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
 :::
 :::
 

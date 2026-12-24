@@ -38,6 +38,11 @@ GitHub, in the order of a research project.
 
 ::: {.card-grid}
 ::: {}
+#### [From Excel to code](https://github.com/gxstorer/research_tutorials/tree/main/00-start-here)
+New to all of this? Find the mistakes in a small spreadsheet using Excel, and
+then fix them with your first Stata script.
+:::
+::: {}
 #### [Research data management](https://github.com/gxstorer/project_template)
 A ready-to-clone project skeleton with organized folders, a master do-file, and
 LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
@@ -46,6 +51,11 @@ LaTeX formatting presets for tables and papers. Click **Use this template** on G
 #### [Stata data cleaning](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
 A worked example of finding and fixing mistakes in a dataset, plus a practice
 dataset to try on your own.
+:::
+::: {}
+#### [Stata refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
+For when you used to know Stata. One do-file goes through nearly every cleaning
+step I use, on a very messy dataset, with an answer key.
 :::
 ::: {}
 #### [LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
