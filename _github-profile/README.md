@@ -14,9 +14,8 @@ a pre-doc RA at the Inter-American Development Bank. MS, University of San Franc
 - 🎓 MS thesis: [*Sweet and Timely Insurance*](https://repository.usfca.edu/cgi/viewcontent.cgi?article=2624&context=thes) (honors)
 
 **Tutorials & templates**
-- [LaTeX-Tutorials](https://github.com/gxstorer/LaTeX-Tutorials): small examples showing what each LaTeX command actually does
+- [research-tutorials](https://github.com/gxstorer/research-tutorials): Stata, LaTeX, and Overleaf tutorials in the order of a research project
 - [project_template](https://github.com/gxstorer/project_template): Stata + LaTeX research project skeleton
-- [GitHub_Overleaf_Demonstration](https://github.com/gxstorer/GitHub_Overleaf_Demonstration): keeping Overleaf and GitHub in sync
 
 **Other interests:** personal finance · macroeconomic data · personal health analytics · philosophy · specialty coffee (former roaster at Caffe Ladro)
 

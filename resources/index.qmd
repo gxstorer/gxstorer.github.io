@@ -33,6 +33,9 @@ Every Google Sheet I've built, with the question each one answers.
 
 ## Tutorials
 
+The tutorials are all in one place, [research-tutorials](https://github.com/gxstorer/research-tutorials) on
+GitHub, in the order of a research project.
+
 ::: {.card-grid}
 ::: {}
 #### [Research data management](https://github.com/gxstorer/project_template)
@@ -40,28 +43,29 @@ A ready-to-clone project skeleton with organized folders, a master do-file, and
 LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
 :::
 ::: {}
-#### [Stata data cleaning](https://github.com/gxstorer/examples/tree/main/STATA/Data%20Cleaning)
-Worked examples of cleaning raw survey and administrative data in Stata.
+#### [Stata data cleaning](https://github.com/gxstorer/research-tutorials/tree/main/02-clean-data)
+A worked example of finding and fixing mistakes in a dataset, plus a practice
+dataset to try on your own.
 :::
 ::: {}
-#### [LaTeX tutorials](https://github.com/gxstorer/LaTeX-Tutorials)
+#### [LaTeX tutorials](https://github.com/gxstorer/research-tutorials/tree/main/04-write-in-latex)
 A library of small examples that break down document elements one at a time,
 so you can see exactly how each command changes the compiled output.
 :::
 ::: {}
-#### [GitHub + Overleaf workflow](https://github.com/gxstorer/GitHub_Overleaf_Demonstration)
+#### [GitHub + Overleaf workflow](https://github.com/gxstorer/research-tutorials/tree/main/05-git-and-overleaf)
 How to keep an Overleaf paper in sync with a GitHub repository so co-authors
 and code live in one place.
 :::
 ::: {}
-#### [Do-file templates](https://github.com/gxstorer/STATA)
-Reusable do-file starters for cleaning, analysis, and table export.
+#### [Do-file templates](https://github.com/gxstorer/project_template/tree/main/data/code)
+Reusable do-file starters for analysis, graphs, and table export.
 :::
 ::: {}
-#### Stata → LaTeX automation
+#### [Stata → LaTeX automation](https://github.com/gxstorer/research-tutorials/tree/main/03-tables-and-figures)
 Do-files that write complete LaTeX tables for both papers and Beamer slides,
 export figures as vector and raster images, and keep local output in sync with
-the draft on Overleaf. <!-- PLACEHOLDER: link your "page of examples" from the CV -->
+the draft on Overleaf.
 :::
 ::: {}
 #### Field experiments with KoboToolbox

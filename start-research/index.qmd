@@ -65,20 +65,19 @@ anyone can rerun it from the raw data. The top of the do-file template sets
 each folder path once, so no other line has a hard-coded path.
 
 ::: {.jump}
-[Do-file templates](https://github.com/gxstorer/STATA)
-[Stata data cleaning examples](https://github.com/gxstorer/examples/tree/main/STATA/Data%20Cleaning)
+[Do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
+[Stata data cleaning examples](https://github.com/gxstorer/research-tutorials/tree/main/02-clean-data)
 :::
 :::
 
 ```stata
 * Set Project Folder Paths
-global data_dir    "data\original_data\"
-global work_dir    "data\working_data\"
-global table_dir   "project\tables\"
-global figure_dir  "project\figures\"
+global data_dir    "data/original_data"
+global work_dir    "data/working_data"
+global table_dir   "project/tables"
+global figure_dir  "project/figures"
 ```
 
-![The top of `template_demo.do` in Stata's do-file editor: one place for every path.](images/do-file-paths.jpg){fig-alt="Stata do-file editor showing global macros for the data, working data, tables, and figures folders"}
 :::
 
 ::: {.step}
@@ -90,9 +89,9 @@ Regressions, summary statistics, and balance tables export as LaTeX files into
 set once at the top, so every table matches.
 
 ::: {.jump}
-[See the demo do-file](https://github.com/gxstorer/project_template/blob/main/project_template/data/code/template_demo.do)
+[See the demo do-file](https://github.com/gxstorer/project_template/blob/main/data/code/template_demo.do)
+[More table examples](https://github.com/gxstorer/research-tutorials/tree/main/03-tables-and-figures)
 :::
-<!-- PLACEHOLDER: link your "page of examples" for Stata → LaTeX automation here -->
 :::
 
 ```stata
@@ -101,7 +100,7 @@ global stars  "star(* .10 ** .05 *** .01)"
 eststo clear
 eststo: reg dependent_var ///
     independent_var control_var1
-esttab using "$table_dir\reg_prices", ///
+esttab using "$table_dir/reg_prices", ///
     $reg_format $reg_decimal
 ```
 
@@ -117,7 +116,7 @@ in with one line. My tutorials change one command at a time, so you can see
 exactly what each one does.
 
 ::: {.jump}
-[LaTeX tutorials](https://github.com/gxstorer/LaTeX-Tutorials)
+[LaTeX tutorials](https://github.com/gxstorer/research-tutorials/tree/main/04-write-in-latex)
 :::
 :::
 
@@ -141,7 +140,7 @@ Keep the Overleaf paper in sync with a GitHub repository, so the code and the
 paper live in one place and co-authors always edit the latest version.
 
 ::: {.jump}
-[GitHub + Overleaf workflow](https://github.com/gxstorer/GitHub_Overleaf_Demonstration)
+[GitHub + Overleaf workflow](https://github.com/gxstorer/research-tutorials/tree/main/05-git-and-overleaf)
 :::
 :::
 
@@ -158,12 +157,12 @@ co-authors  →  edit in Overleaf
 ### Use the template
 
 On GitHub, click **Use this template** to start a new project with all of the
-above already set up. The `Instructions` folder has a step-by-step tutorial
-with screenshots.
+above already set up. The guide with screenshots shows how to connect it to
+Overleaf.
 
 ::: {.jump}
 [Use the template](https://github.com/gxstorer/project_template){.primary}
-[Tutorial (PDF)](https://github.com/gxstorer/project_template/blob/main/project_template/Instructions/Tutorial.pdf)
+[Guide with screenshots](https://github.com/gxstorer/research-tutorials/blob/main/05-git-and-overleaf/connect-overleaf-to-github.md)
 :::
 :::
 :::
