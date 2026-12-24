@@ -50,8 +50,10 @@ project_template/
 │   ├── original_data/
 │   ├── working_data/
 │   └── code/
-│       ├── do_file_template.do
-│       └── template_demo.do
+│       ├── 00_master.do
+│       ├── 01_clean.do
+│       ├── 02_analysis.do
+│       └── do_file_template.do
 └── project/
     ├── sections/
     ├── tables/
@@ -64,18 +66,19 @@ project_template/
 ### Clean your data with do-files
 
 Write every cleaning step in a do-file instead of clicking through menus, so
-anyone can rerun it from the raw data. The top of the do-file template sets
-each folder path once, so no other line has a hard-coded path.
+anyone can rerun it from the raw data. The master do-file sets each folder path
+once, finds the project on each coauthor's computer, and runs everything in order.
 
 ::: {.jump}
-[Do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
+[Master do-file](https://github.com/gxstorer/project_template/blob/main/data/code/00_master.do)
+[Cleaning do-file](https://github.com/gxstorer/project_template/blob/main/data/code/01_clean.do)
 [Data cleaning examples (Stata or R)](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
 [Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
 :::
 :::
 
 ```stata
-* Set Project Folder Paths
+* Every other path starts from the project folder
 global data_dir    "data/original_data"
 global work_dir    "data/working_data"
 global table_dir   "project/tables"
@@ -93,7 +96,8 @@ Regressions, summary statistics, and balance tables export as LaTeX files into
 set once at the top, so every table matches.
 
 ::: {.jump}
-[See the demo do-file](https://github.com/gxstorer/project_template/blob/main/data/code/template_demo.do)
+[See the example do-file](https://github.com/gxstorer/project_template/blob/main/data/code/02_analysis.do)
+[Blank do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
 [More table examples](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
 :::
 :::
