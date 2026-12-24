@@ -72,10 +72,9 @@ and code live in one place.
 Reusable do-file starters for analysis, graphs, and table export.
 :::
 ::: {}
-#### [Stata → LaTeX automation](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
-Do-files that write complete LaTeX tables for both papers and Beamer slides,
-export figures as vector and raster images, and keep local output in sync with
-the draft on Overleaf.
+#### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
+Let Stata make your tables and graphs, for Word or LaTeX, so you never copy
+numbers by hand. When the data changes, run the do-file again and they all update.
 :::
 ::: {}
 #### [Field experiments with KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey)
