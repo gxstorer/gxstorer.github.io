@@ -78,7 +78,7 @@ once, finds the project on each coauthor's computer, and runs everything in orde
 :::
 
 ```stata
-* Every other path starts from the project folder
+* Set the folder paths
 global data_dir    "data/original_data"
 global work_dir    "data/working_data"
 global table_dir   "project/tables"
