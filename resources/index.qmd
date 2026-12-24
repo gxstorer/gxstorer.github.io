@@ -73,8 +73,8 @@ Reusable do-file starters for analysis, graphs, and table export.
 :::
 ::: {}
 #### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
-Let Stata make your tables and graphs, for Word or LaTeX, so you never copy
-numbers by hand. When the data changes, run the do-file again and they all update.
+Let Stata or R make your tables and graphs, for Word or LaTeX, so you never copy
+numbers by hand. When the data changes, run the script again and they all update.
 :::
 ::: {}
 #### [Field experiments with KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey)
