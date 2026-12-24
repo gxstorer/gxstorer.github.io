@@ -53,8 +53,8 @@ A worked example of finding and fixing mistakes in a dataset, plus a practice
 dataset to try on your own.
 :::
 ::: {}
-#### [Stata refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
-For when you used to know Stata. One do-file goes through nearly every cleaning
+#### [Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
+For when you used to know Stata or R. One script goes through nearly every cleaning
 step I use, on a very messy dataset, with an answer key.
 :::
 ::: {}
