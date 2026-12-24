@@ -91,11 +91,14 @@ indicator comes from public series such as FRED and is scored for or against.
 
 [Experiment prototype]{.chip} [Game design]{.chip}
 
-#### [Can a field experiment run in a spreadsheet first?](../research/index.qmd#fieldwork)
+#### [Can a field experiment run in a spreadsheet first?](https://docs.google.com/spreadsheets/d/1nGMtZyvtBopXmbq2ZMBXDpU2Kci7pQbSLy3U_5mMZ_k/edit?usp=sharing)
 **Side-selling game prototype.** Before fielding a lab-in-the-field experiment
 with 275 coffee producers in Chiapas (three games of 60 rounds each), I built a
 working version of the whole experiment in Google Sheets to test the games
 before taking them to the field.
+
+[How it works](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/experiment-prototype)
+· [The fieldwork behind it](../research/index.qmd#fieldwork)
 :::
 
 <!-- PLACEHOLDER — Billing Database card (delete these comment markers to publish)

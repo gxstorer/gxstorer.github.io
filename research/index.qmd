@@ -137,22 +137,26 @@ it, I built a working prototype of the experiment entirely in Google Sheets.
 
 ![](../sheets/images/experiment-prototype.jpg){.wide-shot fig-alt="Google Sheets prototype of the Coffee Harvest Game: each year a player sees coffee for sale and two buyer offers, records how much they sold to each buyer, and sees the resulting income, with color-coded columns"}
 
+See how they were built: [household survey](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/household-survey) ·
+[experiment prototype](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/experiment-prototype)
+
 Write-up: [The Value of Relationships: Lessons Learned While Working With Tzeltal
 Mayan Coffee Farmers](../writing/blog/posts/the-value-of-relationships-chiapas-coffee-trip/index.qmd)
 
 ## Geospatial work
 
 **Coffee leaf rust and forest cover in Chiapas.** A Google Earth Engine project
-using Landsat 5 imagery from 2015–2016 to compare deforestation and degradation
+using Landsat 8 imagery from 2015–2016 to compare deforestation and degradation
 on coffee farms affected by coffee leaf rust in the Chiapas highlands. I used
 Spectral Mixture Analysis to build a Normalized Difference Fraction Index (NDFI)
 and compared it with changes in NDVI.
 
 ![](../images/gee-chiapas-ndvi.jpg){.wide-shot fig-alt="Google Earth Engine code editor with NDVI script above a satellite map of the Chiapas highlands, where pink patches mark vegetation change classified by threshold and a layer list shows NDVI, NBR, and NDFI layers"}
 
+[Read the script on GitHub](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/forest-change-map) ·
 [Open the Earth Engine repository](https://code.earthengine.google.com/?accept_repo=users/gxstorer_coffee/chiapas)
 
-[Sign in to your own Earth Engine account first, or the link won't open.]{.meta}
+[The Earth Engine link only opens if you're signed in to your own Earth Engine account.]{.meta}
 
 **Mapping the field sites.** An ArcGIS map of the experiment locations across
 the Yomol A'tel cooperative regions north of Ocosingo, with each site's symbol

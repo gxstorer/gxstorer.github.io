@@ -68,11 +68,10 @@ export figures as vector and raster images, and keep local output in sync with
 the draft on Overleaf.
 :::
 ::: {}
-#### Field experiments with KoboToolbox
+#### [Field experiments with KoboToolbox](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/household-survey)
 How I built a household survey plus a lab-in-the-field experiment (3 randomized
 games × 60 rounds) in KoboToolbox, with paper backups to catch entry errors, and
-prototyped it first in Google Sheets.
-<!-- PLACEHOLDER: link README-ODK or a write-up -->
+prototyped it first in [Google Sheets](https://github.com/gxstorer/research-tutorials/tree/main/examples-from-my-research/experiment-prototype).
 :::
 :::
 
