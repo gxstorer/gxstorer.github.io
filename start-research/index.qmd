@@ -69,8 +69,8 @@ each folder path once, so no other line has a hard-coded path.
 
 ::: {.jump}
 [Do-file template](https://github.com/gxstorer/project_template/blob/main/data/code/do_file_template.do)
-[Stata data cleaning examples](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
-[Stata refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
+[Data cleaning examples (Stata or R)](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
+[Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
 :::
 :::
 
