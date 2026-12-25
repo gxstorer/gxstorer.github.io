@@ -59,6 +59,15 @@ For when you used to know Stata or R. One script goes through nearly every clean
 step I use, on a very messy dataset, with an answer key.
 :::
 ::: {}
+#### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
+Let Stata or R make your tables and graphs, for Word or LaTeX, so you never copy
+numbers by hand. When the data changes, run the script again and they all update.
+:::
+::: {}
+#### [Do-file templates](https://github.com/gxstorer/project_template/tree/main/data/code)
+Reusable do-file starters for analysis, graphs, and table export.
+:::
+::: {}
 #### [LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
 A library of small examples that break down document elements one at a time,
 so you can see exactly how each command changes the compiled output.
@@ -69,13 +78,9 @@ How to keep an Overleaf paper in sync with a GitHub repository so co-authors
 and code live in one place.
 :::
 ::: {}
-#### [Do-file templates](https://github.com/gxstorer/project_template/tree/main/data/code)
-Reusable do-file starters for analysis, graphs, and table export.
-:::
-::: {}
-#### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
-Let Stata or R make your tables and graphs, for Word or LaTeX, so you never copy
-numbers by hand. When the data changes, run the script again and they all update.
+#### [Manage citations](https://github.com/gxstorer/research_tutorials/tree/main/06-manage-citations)
+Keep all of your sources in one file, and LaTeX builds the bibliography for you
+in the style you need, such as APA.
 :::
 ::: {}
 #### [Checklist before you share](https://github.com/gxstorer/research_tutorials/blob/main/checklist.md)
@@ -137,7 +142,7 @@ DESCRIBE THE BUDGET TEMPLATE HERE.
 
 ## Spreadsheet tools
 
-The portfolio model, the N1 dataset, the Economic Indicators Dashboard, and more
+The portfolio model, the n1 dataset, the Economic Indicators Dashboard, and more
 are collected on the [Spreadsheets](../sheets/index.qmd) page.
 
 <!-- PLACEHOLDER — Book recommendations (delete these comment markers to publish)

@@ -21,7 +21,7 @@ Where the biases came from was from reading about Jefferson from Washington and 
 
 **Consistency within inconsistency.**
 
-In my post on George Washington ([https://grantxstorer.com/2014/04/washington-a-life/](https://grantxstorer.com/2014/04/washington-a-life/ "Washington: A Life")) I talked about the duality of motives held in the hand of George Washington, where he balanced vanity with humility; here, I found how Thomas Jefferson balanced philosophy with politics.
+In my post on George Washington ([Washington: A Life](../washington-a-life/index.qmd)) I talked about the duality of motives held in the hand of George Washington, where he balanced vanity with humility; here, I found how Thomas Jefferson balanced philosophy with politics.
 
 Thomas Jefferson seems like a walking contradiction: He wanted to be great, but took criticism straight to his heart. He was a towering leader, but resisted standing up to make a proclamation. He was meticulous about measuring his every action, but yet always overspent his budget. He was a powerful communicator, but wrote instead of spoke whenever possible. He was a philospher, but also a politician.
 

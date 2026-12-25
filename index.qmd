@@ -58,7 +58,7 @@ Use the menu above to learn more about my academic research, books I'm writing, 
 - **251** Page book written
 - **2** Mobile apps in development
 - **91** blog posts, 2014–2022
-- **7** free tutorials and templates
+- **11** free tutorials and templates
 :::
 
 ## What I'm working on {#featured}
@@ -99,9 +99,9 @@ A plain-language textbook, from the true price of college to choosing an iPhone.
 ::: {}
 ![](sheets/images/n1-analysis.jpg){.top-left fig-alt="N1 Analysis tab comparing metrics on days with 40 grams of coffee or less against all days"}
 
-[Dataset + iOS app]{.chip} [App in progress]{.chip .draft}
+[Dataset + iOS app]{.chip} [App in beta]{.chip .live}
 
-#### [N1 Personal Analysis](projects/index.qmd#n1-personal-analysis)
+#### [n1 Personal Study](projects/index.qmd#n1-personal-analysis)
 Nearly four years of daily sleep, fitness, and mood data. Pick a condition
 and see how every other metric shifts.
 :::

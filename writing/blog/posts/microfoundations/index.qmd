@@ -36,7 +36,7 @@ The problem with our \$20 is that it doesn’t carry enough value, thus we shoul
 1.  Extract more value from the \$20. We find organizations like Charity: Water that can put 100% of the donation into the field and that \$20 can be used to provide a person with clean drinking water for a whole year statistically, or we can wait for a GoFundMe campaign where your \$20 is combined with a bunch of other donations towards a specific cause that you help reach completion.
 2.  The other option is to grow the value of that \$20. We can take that \$20 and leverage it to being \$100 or maybe even \$1,000.
 
-I have spent a lot of time focusing on that first component over the years, and wrote a lengthy post about how I personally try to stretch the value of my donations <https://grantxstorer.com/2016/desensationalized-giving-the-beginning-of-social-investing/>, but I’m now looking at the second component and trying to find ways to grow the nominal value as well.  
+I have spent a lot of time focusing on that first component over the years, and wrote a lengthy post about how I personally try to stretch the value of my donations [Desensationalized Giving: The Beginning of Social Investing](../desensationalized-giving-the-beginning-of-social-investing/index.qmd), but I’m now looking at the second component and trying to find ways to grow the nominal value as well.  
 
 Perpetual Value of \$20  
 

@@ -32,13 +32,22 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ## Apps
 
 ::: {.entry #n1-personal-analysis}
-![](files/AppIcon.png){.app-icon fig-alt="N1 app icon: a white line chart on a blue background"} **N1 Personal Analysis**
+![](files/AppIcon.png){.app-icon fig-alt="n1 app icon: a white line chart on a blue background"} **n1 Personal Study**
 
 ::: {.app-shots}
-![](files/n1-screenshot-day.jpeg){.app-shot fig-alt="N1 day view for Wednesday, December 2: mood 7, energy 7, productivity 8, and morning entries such as out of bed at 5:58 am and 25 g of coffee"}
+![](files/n1-screenshot-day.jpeg){.app-shot fig-alt="n1 day view for Wednesday, December 2: mood 7, energy 7, productivity 8, and morning entries such as out of bed at 5:58 am and 25 g of coffee"}
 
-![](files/n1-screenshot.jpeg){.app-shot fig-alt="N1 Analysis screen: cards for one-factor and two-factor comparisons, what might be influencing an outcome, and experiments to test whether a change helps"}
+![](files/n1-screenshot.jpeg){.app-shot fig-alt="n1 Analysis screen: cards for one-factor and two-factor comparisons, what might be influencing an outcome, and experiments to test whether a change helps"}
 :::
+
+::: {.jump}
+[Try the beta](https://testflight.apple.com/join/xKfXJs5P){.primary}
+[Support and privacy](https://grantxstorer.com/app-n1/)
+:::
+
+[iPhone and Apple Watch · iOS 27 or later · In beta testing]{.meta}
+<!-- PLACEHOLDER: when the app launches, change "Try the beta" above to
+[App Store](PASTE-APP-STORE-LINK){.primary} and update this line -->
 
 Become an expert in you! \
 
@@ -98,7 +107,6 @@ This app is your personal trainer who not only identifies where to train, but ac
 supports you as you make positive changes.
 
 [June 2021 – March 2025 · 1,392 tracked days · [Explore the dataset](https://docs.google.com/spreadsheets/d/1xjFooDqCyQsutXXFxetE_0bQoM91VPzUiSHUHxXwdG8/edit?usp=sharing)]{.meta}
-<!-- PLACEHOLDER: add " · [App Store](PASTE-APP-STORE-LINK)" inside the brackets above when the app launches -->
 
 [Medication, body measurements, location, and personal notes were removed before publishing.]{.meta}
 
@@ -107,10 +115,6 @@ supports you as you make positive changes.
 | Date | Post |
 |---|---|
 | Aug 2015 | [Sleep: Quantified](../writing/blog/posts/sleep-quantified/index.qmd) |
-
-[iOS · In beta testing]{.meta}
-<!-- PLACEHOLDER: when the app launches, change the line above to
-[iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta} -->
 :::
 :::
 
