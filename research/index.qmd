@@ -68,7 +68,7 @@ honey-producers that then adopted honey afterwards.
 ::: {.entry}
 **Unpacking Side-Selling: Experimental Evidence from Rural Mexico**
 
-With Stephen Pitts and Chris M. Boyd
+With [Stephen Pitts](https://spittssj.github.io) and Chris M. Boyd
 
 [*Agricultural Economics*, 2025 · [Journal version](https://doi.org/10.1111/agec.70051) · [Replication package](https://github.com/spittssj/ChiapasExperimentReplication)]{.meta}
 

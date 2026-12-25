@@ -311,6 +311,34 @@ main :not(pre) > code:not(.sourceCode) {
 }
 .photo-tag strong { color: var(--heading); font-weight: 500; }
 
+/* Credentials under the hero: ::: {.creds}  - [Label]{}One short line  ::: */
+.creds ul {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0 2rem;
+  list-style: none; padding: 1.1rem 0 0; margin: 2rem 0 0; border-top: 1px solid var(--line);
+}
+.creds li { margin: 0; padding: .35rem 0; font-size: .92rem; line-height: 1.5; }
+.creds li > span:first-child {
+  display: block; margin-bottom: .15rem; font-family: "IBM Plex Mono", monospace; font-size: .74rem;
+  text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+}
+
+/* "Follow the coffee" trail: ::: {.trail} holding ::: {.stop} rows of picture + story */
+.trail-intro { display: block; max-width: 42rem; font-size: 1.1rem; }
+.trail { display: grid; gap: clamp(2.2rem, 5vw, 3.8rem); margin: 2.2rem 0 1rem; }
+.stop { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem clamp(1.5rem, 4vw, 3.2rem); align-items: center; }
+.stop > * { min-width: 0; margin: 0; }
+.stop:nth-child(even) > :first-child { order: 2; }
+.stop img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); }
+.stop h3 {
+  font-family: "Archivo", sans-serif; font-weight: 700; font-size: clamp(1.35rem, 2.6vw, 1.75rem); line-height: 1.18;
+  letter-spacing: -.015em; margin: .3rem 0 .6rem; color: var(--heading);
+}
+.stop h3 .anchorjs-link { display: none; }
+.stop .kicker { margin: 0; }
+a.next { display: inline-block; margin-right: 1.3rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--hl); }
+a.next::after { content: " \2192"; }
+a.next:hover, a.next:focus-visible { border-bottom-color: currentColor; }
+
 .home-body { max-width: 1080px; margin: 0 auto 3rem; }
 .home-cols { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: clamp(1.5rem, 4vw, 3.5rem); }
 
@@ -331,7 +359,8 @@ main :not(pre) > code:not(.sourceCode) {
 .now-list li span { display: block; font-family: "IBM Plex Mono", monospace; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 
 @media (max-width: 760px) {
-  .hero, .home-cols { grid-template-columns: 1fr; }
+  .hero, .home-cols, .stop { grid-template-columns: 1fr; }
+  .stop:nth-child(even) > :first-child { order: 0; }
   .hero { margin-top: 1.2rem; }
   .hero-photo { max-width: 340px; }
   .photo-tag { left: .5rem; }

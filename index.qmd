@@ -10,6 +10,7 @@ page-layout: full
   • [text](link) makes a link. Leave a blank line between paragraphs.
   • [Word]{.chip} makes a small label; add .draft or .live to color it,
     e.g. [Draft 3.0]{.chip .draft}  [Free]{.chip .live}
+  • [text](link){.next} makes the arrow links in "Follow the coffee".
   • Commit your change and the site rebuilds itself in about 2 minutes.
 -->
 
@@ -35,13 +36,6 @@ Use the menu above to learn more about my academic research, books I'm writing, 
 [[]{.bi .bi-github} GitHub](https://github.com/gxstorer)
 [[]{.bi .bi-file-earmark-text} CV](cv/index.qmd)
 :::
-
-<!-- Offerings row: pill buttons to the things only you make -->
-::: {.hero-links}
-[Read my book](writing/value-of-your-life/index.qmd){.primary}
-[Use my spreadsheets](sheets/index.qmd)
-[Use my research template](start-research/index.qmd)
-:::
 :::
 
 ::: {.hero-photo}
@@ -53,162 +47,163 @@ Use the menu above to learn more about my academic research, books I'm writing, 
 
 ::: {.home-body}
 
-::: {.stats}
-- **1** Research paper published
-- **251** Page book written
-- **2** Mobile apps in development
-- **91** blog posts, 2014–2022
-- **11** free tutorials and templates
+<!-- CREDENTIALS: one short line for each. Keep these current. -->
+::: {.creds}
+- [Research]{}Published in [*Agricultural Economics*](research/index.qmd#published), with a [second paper](research/index.qmd#working-papers) under review
+- [Teaching]{}Adjunct Professor of Economics at [Seattle Pacific University](teaching/index.qmd)
+- [Education]{}MS in International and Development Economics, University of San Francisco
+- [Work]{}Staff Accountant at the YMCA of Greater Seattle. Before that, pre-doctoral research assistant at the [Inter-American Development Bank](research/index.qmd#research-assistance)
 :::
 
-## What I'm working on {#featured}
+## Follow the coffee {#follow-the-coffee}
 
-::: {.card-grid}
-::: {}
-![](images/chiapas-coffee-canopy.jpg){fig-alt="Shade trees and banana leaves over a coffee farm in Chiapas, Mexico"}
+[It started with [a paper I wrote in college](writing/blog/posts/direct-trade-coffee-and-product-differentiation-in-the-coffee-market/index.qmd)
+about direct trade coffee. Then I spent four years as a barista and roaster in
+Seattle, because I wanted to learn everything I could about coffee, but every
+answer has led me to another question.]{.trail-intro}
 
-[Research]{.chip} [Published 2025]{.chip .live}
+<!--
+  THE TRAIL: each stop is one picture and one short story that ends in a link.
+  To add a stop, copy everything from "::: {.stop}" to its last ":::".
+  The pictures switch sides by themselves.
+-->
+::: {.trail}
 
-#### [Unpacking Side-Selling](research/index.qmd)
-Why coffee farmers sometimes sell outside the cooperative built to get them
-better prices. A lab-in-the-field experiment in *Agricultural Economics*.
-:::
-
-::: {}
-![](writing/value-of-your-life/cover-banner.jpg){fig-alt="Book cover of The Value of Your Life by Grant X. Storer: a person paddles a small wooden boat across a choppy lake under storm clouds"}
-
-[Book]{.chip} [Draft 3.0]{.chip .draft}
-
-#### [Personal finance you can actually apply](writing/value-of-your-life/index.qmd)
-*The Value of Your Life*: investing, debt, budgeting, and giving, explained
-so you can act on it.
-:::
+::: {.stop}
+![](images/trail-road.jpg){fig-alt="View over the roof of a pickup truck on a dirt road through green mountains in Chiapas, Mexico"}
 
 ::: {}
-::: {.cover-band .cover-jade}
-[Knowledge Logging: Economics]{.cover-title}
-[Textbook · In progress]{.cover-meta}
+[Chiapas, Mexico]{.kicker}
+
+### Two hours up a mountain in a pickup truck
+In 2022 I went to Chiapas to prepare an experiment with a cooperative of Tzeltal
+Mayan coffee farmers. I had a plan for the week, but it didn't include the four
+lessons I came home with.
+
+[Read about the trip](writing/blog/posts/the-value-of-relationships-chiapas-coffee-trip/index.qmd){.next}
+:::
 :::
 
-[Textbook]{.chip} [In progress]{.chip .draft}
-
-#### [Microeconomics through everyday choices](writing/index.qmd#knowledge-logging)
-A plain-language textbook, from the true price of college to choosing an iPhone.
-:::
+::: {.stop}
+![](images/trail-ping-pong.jpg){fig-alt="Seven small burlap bags and a box of numbered ping pong balls lined up on a wooden table, each with a yellow note saying what it holds"}
 
 ::: {}
-![](sheets/images/n1-analysis.jpg){.top-left fig-alt="N1 Analysis tab comparing metrics on days with 40 grams of coffee or less against all days"}
+[The experiment]{.kicker}
 
-[Dataset + iOS app]{.chip} [App in beta]{.chip .live}
+### The spreadsheet worked, so we switched to ping pong balls
+I built the whole experiment in Google Sheets, ready to run on a tablet. Then we
+realized that not everyone would be comfortable reading it, so we wrote the
+harvests and prices on ping pong balls and had people draw them out of a bag.
 
-#### [n1 Personal Study](projects/index.qmd#n1-personal-analysis)
-Nearly four years of daily sleep, fitness, and mood data. Pick a condition
-and see how every other metric shifts.
+[Play the spreadsheet version](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/experiment-prototype){.next}
 :::
+:::
+
+::: {.stop}
+![](images/trail-farm.jpg){fig-alt="A person walking between tall coffee plants under shade trees on a farm in Chiapas, Mexico"}
 
 ::: {}
-![](sheets/images/portfolio-allocation-model.jpg){.top-left fig-alt="Portfolio Allocation Model sheet with target and current percentages for 13 ETFs"}
+[What we found]{.kicker}
 
-[Google Sheets]{.chip} [Free to copy]{.chip .live}
+### Would you leave your cooperative for a better price?
+In our game, farmers sold an average of 82% of their harvest to the buyer with the
+guaranteed price, and it hardly mattered what the other buyer offered. I wrote the paper with Stephen Pitts and Chris Boyd.
 
-#### [Spreadsheets that answer real questions](sheets/index.qmd)
-A portfolio rebalancer with live prices, a self-tracking dataset, an economic
-dashboard, and a field experiment prototyped in Sheets.
+[See the paper](research/index.qmd#published){.next}
+[Can honey help too?](research/index.qmd#working-papers){.next}
 :::
+:::
+
+::: {.stop}
+![](images/trail-satellite.jpg){fig-alt="Satellite map of the Chiapas highlands with town names, and pink patches where the vegetation changed"}
 
 ::: {}
-![](start-research/images/overleaf-table.jpg){fig-alt="Overleaf file tree next to a compiled regression table produced by Stata"}
+[From above]{.kicker}
 
-[Template]{.chip} [Free]{.chip .live}
+### Can you see a coffee disease from space?
+Coffee leaf rust makes coffee trees lose their leaves. I compared satellite
+images of Chiapas from 2015 and 2016 to look for what was changing in the forest
+around the farms.
 
-#### [Research project template](start-research/index.qmd)
-Folders, a master do-file, and LaTeX presets that send Stata output straight
-into your paper. Start a project in one click.
+[Look at the maps](research/index.qmd#geospatial-work){.next}
 :::
 :::
 
-## Start here {#start-here}
+::: {.stop}
+![](images/trail-coffee-world.jpg){fig-alt="Coffee World app screen listing rounds: supply and demand, shifts versus movements, and elasticity, when frost hits Brazil and the coffee price jumps to 210 dollars"}
+
+::: {}
+[Your turn]{.kicker}
+
+### Frost hits Brazil. What do you do?
+I'm turning the coffee supply chain into a game for economics classes. You run
+the farm, the exporter, the roaster, or the coffee shop, and try to stay in
+business while the market changes around you.
+
+[See Coffee World](projects/index.qmd#coffee-world){.next}
+:::
+:::
+:::
+
+## Or pick a question {#questions}
+
+Not everything I work on is about coffee.
 
 ::: {.card-grid .paths}
 ::: {}
-#### [Visit here to check out the various ways I manage data in Google Sheets](sheets/index.qmd)
-Every Sheet in one place, with the question each one answers.
+[App in beta]{.chip .live}
+
+#### [Do I really feel better on days with less coffee?](projects/index.qmd#n1-personal-analysis)
+I've tracked myself for years to answer questions like this one. Now I'm
+building an app so you can study yourself too.
 :::
 
 ::: {}
-#### [For those planning on starting a research project](start-research/index.qmd)
-Six steps: folders, do-files, Stata to LaTeX, Overleaf, and a template.
+[Book draft]{.chip .draft}
+
+#### [We know we should invest, so why don't we?](writing/value-of-your-life/index.qmd)
+A book about how to actually use what you learn about money.
 :::
 
 ::: {}
-#### [For those who'd like to learn about how to get started with investing](writing/value-of-your-life/index.qmd)
-Start with my book draft, then copy the portfolio model I use myself.
-:::
-:::
+[Dashboard]{.chip}
 
-::: {.home-cols}
-::: {}
-## About
-
-I'm an applied development economist with an accounting background. I hold an
-MS in International and Development Economics from the University of San
-Francisco (2023), where my thesis on honey production as insurance against
-food insecurity was accepted with honors, and a BA in Development Economics,
-Social Enterprise, and Accounting from Seattle Pacific University.
-
-Coffee was a job before it was research: I spent four years as a barista and
-assistant roaster at Caffe Ladro in Seattle before graduate school. I collaborate
-with [Stephen Pitts SJ](https://spittssj.github.io) and Chris Boyd.
-
-Outside research I build and write about personal finance, macroeconomic data,
-personal health analytics, and philosophy, and I publish
-[tutorials](resources/index.qmd) for researchers getting started with LaTeX and Stata.
-
-[All research →](research/index.qmd)
+#### [Are households keeping up only by working more and borrowing?](projects/index.qmd#economics-dashboard)
+I'm testing the idea one step at a time with public data.
 :::
 
 ::: {}
-## Now
+[Textbook draft]{.chip .draft}
 
-::: {.now-list}
-- [Work]{}Staff Accountant, YMCA of Greater Seattle
-- [Teaching]{}Adjunct Professor of Economics, Seattle Pacific University
-- [Previously]{}Pre-Doctoral Research Assistant, Inter-American Development Bank
-- [Based in]{}Seattle, Washington
+#### [What is the true price of college?](writing/index.qmd#knowledge-logging)
+Microeconomics in plain language, built around choices you already make.
 :::
 
-## Contact
+::: {}
+[Blog]{.chip}
 
-::: {.now-list}
-- [Email]{}[gxstorer@gmail.com](mailto:gxstorer@gmail.com)
-- [Google Scholar]{}[Grant X. Storer](https://scholar.google.com/citations?user=J0ukUO4AAAAJ&hl=en)
-- [GitHub]{}[gxstorer](https://github.com/gxstorer)
-- [LinkedIn]{}[gxstorer](https://www.linkedin.com/in/gxstorer/)
-- [Twitter]{}[@grantxstorer](https://twitter.com/grantxstorer)
-- [CV]{}[Curriculum vitae](cv/index.qmd)
+#### [What if you could turn $20 a month into a foundation?](writing/blog/posts/microfoundations/index.qmd)
+An idea from 2018 about giving in a way that never runs out.
 :::
 
-::: {.field-tag}
-[Field site · Chiapas]{.ft-head}
+::: {}
+[Free template]{.chip .live}
 
-Region
-: Chiapas highlands, Mexico
-
-Partner
-: Capeltic coffee cooperative
-
-Producers
-: 275 Tzeltal Mayan households
-
-Design
-: Lab-in-the-field games, 3 × 60 rounds
-
-Funding
-: $25,000, UMN CIFAP
-
-Year
-: 2022
+#### [How do you start a research project?](start-research/index.qmd)
+Six steps, and a template with the folders already set up.
 :::
 :::
+
+There is more in [my spreadsheets](sheets/index.qmd), [my tutorials](resources/index.qmd),
+and [the blog](writing/blog/index.qmd).
+
+## Get in touch {#contact}
+
+If you work on coffee, cooperatives, or food security, or you have a question
+about anything here, I'd like to hear from you.
+
+::: {.jump}
+[Email me](mailto:gxstorer@gmail.com){.primary}
+[See my CV](cv/index.qmd)
 :::
 :::
