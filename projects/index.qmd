@@ -125,8 +125,8 @@ supports you as you make positive changes.
 ![](files/coffee-world-screenshot.jpeg){.app-shot fig-alt="Coffee World setup screen: a round calendar where rounds cover gains from trade, supply and demand, shifts versus movements, elasticity, and price controls"}
 
 ::: {.jump}
-[Try the beta](https://coffee-world-microeconomics.web.app){.primary}
-[Instructor guide](https://coffee-world-microeconomics.web.app/teach)
+[Try the beta](https://coffeeworld.grantxstorer.com){.primary}
+[Instructor guide](https://coffeeworld.grantxstorer.com/teach)
 :::
 
 Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interactive classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played in solo or multiplayer modes.
