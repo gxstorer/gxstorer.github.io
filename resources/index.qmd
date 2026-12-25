@@ -50,7 +50,8 @@ LaTeX formatting presets for tables and papers. Click **Use this template** on G
 ::: {}
 #### [Data cleaning in Stata or R](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
 A worked example of finding and fixing mistakes in a dataset, plus a practice
-dataset to try on your own.
+dataset to try on your own. There is also a short example of how to
+[combine two datasets](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/merge).
 :::
 ::: {}
 #### [Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
@@ -75,6 +76,11 @@ Reusable do-file starters for analysis, graphs, and table export.
 #### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
 Let Stata or R make your tables and graphs, for Word or LaTeX, so you never copy
 numbers by hand. When the data changes, run the script again and they all update.
+:::
+::: {}
+#### [Checklist before you share](https://github.com/gxstorer/research_tutorials/blob/main/checklist.md)
+One page to go through before you send a paper to anyone. It helps you make sure
+that your data is clean and private, and that someone else can run your code.
 :::
 ::: {}
 #### [Field experiments with KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey)

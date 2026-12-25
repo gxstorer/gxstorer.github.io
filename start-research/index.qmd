@@ -73,6 +73,7 @@ once, finds the project on each coauthor's computer, and runs everything in orde
 [Master do-file](https://github.com/gxstorer/project_template/blob/main/data/code/00_master.do)
 [Cleaning do-file](https://github.com/gxstorer/project_template/blob/main/data/code/01_clean.do)
 [Data cleaning examples (Stata or R)](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
+[Combine two datasets](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/merge)
 [Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
 :::
 :::
@@ -166,11 +167,12 @@ co-authors  →  edit in Overleaf
 
 On GitHub, click **Use this template** to start a new project with all of the
 above already set up. The guide with screenshots shows how to connect it to
-Overleaf.
+Overleaf. When your paper is done, go through the checklist before you share it.
 
 ::: {.jump}
 [Use the template](https://github.com/gxstorer/project_template){.primary}
 [Guide with screenshots](https://github.com/gxstorer/research_tutorials/blob/main/05-git-and-overleaf/connect-overleaf-to-github.md)
+[Checklist before you share](https://github.com/gxstorer/research_tutorials/blob/main/checklist.md)
 :::
 :::
 :::
