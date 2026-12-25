@@ -59,6 +59,14 @@ quotas; and costs of production through the Cobb-Douglas production function.
 ::: {.jump}
 [Read the draft](https://drive.google.com/file/d/1jZ_FIkKKQr5qClsR3ypEE2fM7TQsZSjs/view?usp=sharing){.primary}
 :::
+
+::: {.keep-going}
+[Keep going]{.kicker}
+
+[What about the choices you make with your own money?](value-of-your-life/index.qmd)
+
+*The Value of Your Life* is my guide to using what you learn about money.
+:::
 :::
 :::
 

@@ -121,3 +121,11 @@ We had three volunteers from Bats’il Maya participate in the pilot, and we pla
 While it was a challenging spring break, this experience has taught me important lessons that will help me be better prepared for when our full team returns to Chiapas this summer to conduct our official experiment. 
 
 This blog was originally posted on the [USF Economics Blog](https://usfblogs.usfca.edu/economics/2022/04/14/the-value-of-relationships-four-lessons-learned-while-working-with-tzeltal-mayan-coffee-farmers-in-chiapas-mexico/). Click here to learn more about the Jesuit parent organization [Yomol A’Tel.](http://yomolatel.org) Click on the following names to learn about the following brands: [Capeltic Nuestro Café](https://www.capeltic.org/home), [Chabtic Honey](https://www.facebook.com/MielChabtic/), [Xapontic Soaps](https://www.xapontic.org/quienes_somos.php).
+
+::: {.keep-going}
+[Keep going]{.kicker}
+
+[We went back that summer and ran the experiment. What did the farmers choose?](../../../../research/index.qmd#published)
+
+The results are in our paper in *Agricultural Economics*.
+:::

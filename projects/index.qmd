@@ -134,6 +134,14 @@ and help conceptualize how things like marginal costs and breakeven points occur
 [iOS · In beta testing]{.meta}
 <!-- PLACEHOLDER: when the app launches, change the line above to
 [iOS · [App Store](PASTE-APP-STORE-LINK)]{.meta} -->
+
+::: {.keep-going}
+[Keep going]{.kicker}
+
+[Want to know the economics behind the game?](../writing/index.qmd#knowledge-logging)
+
+My microeconomics textbook explains the same ideas in plain language.
+:::
 :::
 
 
