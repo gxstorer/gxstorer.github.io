@@ -181,5 +181,5 @@ restricted data.
 
 [What if you were the one running the farm?](../projects/index.qmd#coffee-world)
 
-Coffee World turns this supply chain into a game for economics classes.
+Coffeeland turns this supply chain into a game for economics classes.
 :::

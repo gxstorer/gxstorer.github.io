@@ -120,13 +120,13 @@ supports you as you make positive changes.
 
 
 ::: {.entry #coffee-world}
-![](files/coffee-world.png){.app-icon fig-alt="Coffee World app icon: a brown coffee seedling on a blue background"}**Coffee World: Microeconomics Simulation**
+![](files/coffee-world.png){.app-icon fig-alt="Coffeeland app icon: a brown coffee seedling on a blue background"}**Coffeeland: Microeconomics Simulation**
 
-![](files/coffee-world-screenshot.jpeg){.app-shot fig-alt="Coffee World setup screen: a round calendar where rounds cover gains from trade, supply and demand, shifts versus movements, elasticity, and price controls"}
+![](files/coffeeland-home.jpeg){.app-shot fig-alt="Coffeeland home screen: a drawn coffee valley above buttons to join a class or play solo as a farm, co-op, roaster, or coffee shop"}
 
 ::: {.jump}
-[Try the beta](https://coffeeworld.grantxstorer.com){.primary}
-[Instructor guide](https://coffeeworld.grantxstorer.com/teach)
+[Try the beta](https://coffeeland.grantxstorer.com){.primary}
+[Instructor guide](https://coffeeland.grantxstorer.com/teach)
 :::
 
 Experience living in the supply chain of coffee! Choose to be either a coffee farmer, local cooperative/exporter, coffee roaster/importer, or coffee shop, and experience first-hand the economic forces that affect your decision-making to keep your operation profitable. Designed as an interactive classroom program that professors can implement in their courses to enhance the learning experience of microeconomic principles through the lens of the coffee industry, but this can also be played in solo or multiplayer modes.

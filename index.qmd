@@ -130,7 +130,7 @@ around the farms.
 :::
 
 ::: {.stop}
-![](images/trail-coffee-world.jpg){fig-alt="Coffee World app screen listing rounds: supply and demand, shifts versus movements, and elasticity, when frost hits Brazil and the coffee price jumps to 210 dollars"}
+![](images/trail-coffeeland.jpg){fig-alt="Coffeeland mission called Survive the frost: frost hits Brazil, and the coffee price jumps to about 210 dollars"}
 
 ::: {}
 [Your turn]{.kicker}
@@ -140,7 +140,7 @@ I'm turning the coffee supply chain into a game for economics classes. You run
 the farm, the exporter, the roaster, or the coffee shop, and try to stay in
 business while the market changes around you.
 
-[See Coffee World](projects/index.qmd#coffee-world){.next}
+[See Coffeeland](projects/index.qmd#coffee-world){.next}
 :::
 :::
 :::

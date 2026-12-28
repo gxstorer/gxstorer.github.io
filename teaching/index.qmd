@@ -21,7 +21,7 @@ title: "Teaching"
 - **ECN 2101: Principles of Microeconomics**, Autumn 2025
 
 <!-- PLACEHOLDER — course materials (delete these comment markers to publish any line)
-- Class simulation: [Coffee World](../projects/index.qmd#coffee-world)
+- Class simulation: [Coffeeland](../projects/index.qmd#coffee-world)
 - [Syllabus (PDF)](files/ECN2101-syllabus.pdf)
 - [Class slides](PASTE-LINK)
 - [Class experiments](PASTE-LINK)
