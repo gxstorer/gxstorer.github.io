@@ -22,11 +22,12 @@ paper updates. No more copying numbers by hand.
 
 ::: {.jump}
 [Use the template on GitHub](https://github.com/gxstorer/project_template){.primary}
-[All tutorials](../resources/index.qmd)
+[All tutorials on GitHub](https://github.com/gxstorer/research_tutorials)
 :::
 
 If you have only used Excel, go through [From Excel to code](https://github.com/gxstorer/research_tutorials/tree/main/00-start-here)
-first.
+first. If you're collecting your own data, see
+[how I built a household survey and field experiment in KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey).
 
 ::: {.steps}
 
@@ -126,6 +127,7 @@ exactly what each one does.
 
 ::: {.jump}
 [LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
+[Manage citations](https://github.com/gxstorer/research_tutorials/tree/main/06-manage-citations)
 :::
 :::
 

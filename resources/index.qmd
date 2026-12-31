@@ -10,6 +10,9 @@ title: "Tutorials & Templates"
   • Plain text and **bold** / *italic* are the words on the page: edit freely.
   • Lines starting with ::: are layout boxes. Keep them in matching pairs.
   • [text](link) makes a link. Leave a blank line between paragraphs.
+  • Each ::: {.preview} box is one section: the first ::: {} box is the title,
+    summary, and buttons; the picture or code block after it shows beside it.
+  • The full lists live on their own pages: start-research/ and sheets/.
   • Hidden placeholders start with the word PLACEHOLDER. To publish one,
     delete the comment markers at its start and end, then fill in the details.
   • Commit your change and the site rebuilds itself in about 2 minutes.
@@ -18,81 +21,55 @@ title: "Tutorials & Templates"
 Tutorials, templates, and tools I've built or rely on. Everything here is free
 to use and adapt.
 
-::: {.card-grid .paths}
+::: {.preview}
 ::: {}
-#### ["I'm starting my first research project."](../start-research/index.qmd)
-Start here: the six steps from an empty folder to a finished paper, using the
-tutorials below in order.
+## Research tutorials {#research-tutorials}
+
+Six steps that take you from an empty folder to a finished paper, with a
+tutorial for each one: organizing your files, cleaning data in Stata or R,
+exporting tables and figures, writing in LaTeX, and working with co-authors. If
+you've only ever used Excel, there's a place to start for that too.
+
+::: {.jump}
+[See the six steps](../start-research/index.qmd){.primary}
+[All tutorials on GitHub](https://github.com/gxstorer/research_tutorials)
+:::
 :::
 
+```text
+project_template/
+├── main.tex
+├── data/
+│   ├── original_data/
+│   ├── working_data/
+│   └── code/
+│       ├── 00_master.do
+│       ├── 01_clean.do
+│       ├── 02_analysis.do
+│       └── do_file_template.do
+└── project/
+    ├── sections/
+    ├── tables/
+    └── figures/
+```
+:::
+
+::: {.preview}
 ::: {}
-#### ["I heard you do cool things with spreadsheets."](../sheets/index.qmd)
-Every Google Sheet I've built, with the question each one answers.
+## Spreadsheets {#spreadsheets}
+
+Google Sheets that each answer a real question: how many shares to buy to
+rebalance a portfolio, whether I feel better on days with less coffee, and
+whether households are keeping up only by borrowing more. Open any of them, or
+make a copy and use it yourself.
+
+::: {.jump}
+[See the spreadsheets](../sheets/index.qmd){.primary}
+[Portfolio template](https://grantxstorer.com/portfolio)
 :::
 :::
 
-## Tutorials
-
-The tutorials are all in one place, [research_tutorials](https://github.com/gxstorer/research_tutorials) on
-GitHub, in the order of a research project.
-
-::: {.card-grid}
-::: {}
-#### [From Excel to code](https://github.com/gxstorer/research_tutorials/tree/main/00-start-here)
-New to all of this? Find the mistakes in a small spreadsheet using Excel, and
-then fix them with your first script, in Stata or R.
-:::
-::: {}
-#### [Research data management](https://github.com/gxstorer/project_template)
-A ready-to-clone project skeleton with organized folders, a master do-file, and
-LaTeX formatting presets for tables and papers. Click **Use this template** on GitHub.
-:::
-::: {}
-#### [Data cleaning in Stata or R](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data)
-A worked example of finding and fixing mistakes in a dataset, plus a practice
-dataset to try on your own. There is also a short example of how to
-[combine two datasets](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/merge).
-:::
-::: {}
-#### [Stata and R refresher](https://github.com/gxstorer/research_tutorials/tree/main/02-clean-data/refresher)
-For when you used to know Stata or R. One script goes through nearly every cleaning
-step I use, on a very messy dataset, with an answer key.
-:::
-::: {}
-#### [Tables and figures](https://github.com/gxstorer/research_tutorials/tree/main/03-tables-and-figures)
-Let Stata or R make your tables and graphs, for Word or LaTeX, so you never copy
-numbers by hand. When the data changes, run the script again and they all update.
-:::
-::: {}
-#### [Do-file templates](https://github.com/gxstorer/project_template/tree/main/data/code)
-Reusable do-file starters for analysis, graphs, and table export.
-:::
-::: {}
-#### [LaTeX tutorials](https://github.com/gxstorer/research_tutorials/tree/main/04-write-in-latex)
-A library of small examples that break down document elements one at a time,
-so you can see exactly how each command changes the compiled output.
-:::
-::: {}
-#### [GitHub + Overleaf workflow](https://github.com/gxstorer/research_tutorials/tree/main/05-git-and-overleaf)
-How to keep an Overleaf paper in sync with a GitHub repository so co-authors
-and code live in one place.
-:::
-::: {}
-#### [Manage citations](https://github.com/gxstorer/research_tutorials/tree/main/06-manage-citations)
-Keep all of your sources in one file, and LaTeX builds the bibliography for you
-in the style you need, such as APA.
-:::
-::: {}
-#### [Checklist before you share](https://github.com/gxstorer/research_tutorials/blob/main/checklist.md)
-One page to go through before you send a paper to anyone. It helps you make sure
-that your data is clean and private, and that someone else can run your code.
-:::
-::: {}
-#### [Field experiments with KoboToolbox](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/household-survey)
-How I built a household survey plus a lab-in-the-field experiment (3 randomized
-games × 60 rounds) in KoboToolbox, with paper backups to catch entry errors, and
-prototyped it first in [Google Sheets](https://github.com/gxstorer/research_tutorials/tree/main/examples-from-my-research/experiment-prototype).
-:::
+![](../sheets/images/portfolio-allocation-model.jpg){fig-alt="Portfolio Allocation Model sheet: balances, a color legend, and 13 ETFs with their target and current percentages"}
 :::
 
 <!-- PLACEHOLDER — Templates (delete these comment markers to publish)
@@ -106,44 +83,6 @@ A LaTeX CV template you can copy into Overleaf and fill in.
 [LaTeX · [Open the template](PASTE-REPOSITORY-LINK)]{.meta}
 :::
 -->
-
-## Finance
-
-::: {.entry #portfolio}
-**All Weather Antifragile Portfolio**
-
-My model portfolio: 90% built on the All Weather idea of balancing risk across
-economic regimes (ESG equities, nominal and inflation-protected Treasuries,
-green bonds, gold, and commodities), and 10% in tail-risk hedges designed to
-pay off if that model breaks. Each of the 13 ETFs is listed with its risk
-weight, portfolio weight, and the conditions it performs well and poorly in.
-
-[Model allocation · 13 ETFs · [View the strategy (PDF)](files/all-weather-antifragile-portfolio.pdf)]{.meta}
-
-To replicate it, use the **Portfolio Allocation Model** template: enter your
-balance, cash, and current shares, and it shows how far each ETF sits from its
-target and how many shares to buy or trim to rebalance. Share prices update
-live from Google Finance. You can also swap in different funds.
-
-[Template · Google Sheets · [Open the template](https://grantxstorer.com/portfolio) · [Download the template (PDF)](files/portfolio-allocation-model-template.pdf)]{.meta}
-
-[This is my personal strategy, shared for educational purposes. It isn't investment advice.]{.meta}
-:::
-
-<!-- PLACEHOLDER — Budget template (delete these comment markers to publish)
-::: {.entry}
-**Budget template**
-
-DESCRIBE THE BUDGET TEMPLATE HERE.
-
-[Google Sheets · [Open the template](PASTE-GOOGLE-DRIVE-LINK)]{.meta}
-:::
--->
-
-## Spreadsheet tools
-
-The portfolio model, the n1 dataset, the Economic Indicators Dashboard, and more
-are collected on the [Spreadsheets](../sheets/index.qmd) page.
 
 <!-- PLACEHOLDER — Book recommendations (delete these comment markers to publish)
 ## Book recommendations

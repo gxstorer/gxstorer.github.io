@@ -37,6 +37,10 @@ Share prices update live from Google Finance, and the sheet shows how far each
 of 13 ETFs sits from its target and how many shares to buy or trim. You can
 swap in your own funds.
 
+The model is 90% All Weather, which balances risk across economic regimes with
+stocks, Treasuries, green bonds, gold, and commodities, and 10% tail-risk hedges
+designed to pay off if that breaks.
+
 [The strategy behind it (PDF)](../resources/files/all-weather-antifragile-portfolio.pdf)
 · [Template (PDF)](../resources/files/portfolio-allocation-model-template.pdf)
 
