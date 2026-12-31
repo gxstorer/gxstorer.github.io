@@ -35,19 +35,19 @@ templates and tutorials are under [Tutorials](../resources/index.qmd).
 ![](files/AppIcon.png){.app-icon fig-alt="n1 app icon: a white line chart on a blue background"} **n1 Personal Study**
 
 ::: {.app-shots}
-![](files/n1-screenshot-day.jpeg){.app-shot fig-alt="n1 day view for Wednesday, December 2: mood 7, energy 7, productivity 8, and morning entries such as out of bed at 5:58 am and 25 g of coffee"}
+![](files/n1-better-days.webp){.app-shot fig-alt="See what goes with your better days. The n1 Influences screen with example data: 40% of days after falling asleep before 12 am had energy of 7 or more, against 21% of the other days"}
 
-![](files/n1-screenshot.jpeg){.app-shot fig-alt="n1 Analysis screen: cards for one-factor and two-factor comparisons, what might be influencing an outcome, and experiments to test whether a change helps"}
+![](files/n1-two-factors.webp){.app-shot fig-alt="How do sleep and exercise combine? The n1 Two factors screen with example data: a grid of average energy by hours of sleep and whether you worked out, with the number of days in each square"}
+
+![](files/n1-rate-your-day.webp){.app-shot fig-alt="Rate your day in seconds. The n1 rating screens on iPhone and Apple Watch, with buttons from 1 to 10 for mood, energy, and productivity"}
 :::
 
 ::: {.jump}
-[Try the beta](https://testflight.apple.com/join/xKfXJs5P){.primary}
+[Download on the App Store](https://apps.apple.com/app/n1-personal-study/id6846853698){.primary}
 [Support and privacy](https://grantxstorer.com/app-n1/)
 :::
 
-[iPhone and Apple Watch · iOS 27 or later · In beta testing]{.meta}
-<!-- PLACEHOLDER: when the app launches, change "Try the beta" above to
-[App Store](PASTE-APP-STORE-LINK){.primary} and update this line -->
+[Free · iPhone and Apple Watch · iOS 27 or later]{.meta}
 
 Become an expert in you! \
 

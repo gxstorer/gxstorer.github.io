@@ -151,11 +151,11 @@ Not everything I work on is about coffee.
 
 ::: {.card-grid .paths}
 ::: {}
-[App in beta]{.chip .live}
+[Free iPhone app]{.chip .live}
 
 #### [Do I really feel better on days with less coffee?](projects/index.qmd#n1-personal-analysis)
-I've tracked myself for years to answer questions like this one. Now I'm
-building an app so you can study yourself too.
+I've tracked myself for years to answer questions like this one. Now I've made
+an app so you can study yourself too.
 :::
 
 ::: {}
